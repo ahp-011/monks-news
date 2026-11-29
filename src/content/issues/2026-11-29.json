@@ -1,0 +1,576 @@
+{
+  "number": 4,
+  "date": "2026-11-29",
+  "headline": "DeepMind Gemini Leaps, Svelte Updates, and Code-Driven AI Design",
+  "dontMiss": [
+    "Install the UI UX Pro Max skill to inspect Flutter and SwiftUI design rules across component states.",
+    "Run the Vercel agent-skills package to audit client Next.js front-ends for rendering and caching issues.",
+    "Test Josh Comeau's Web Audio button sound snippet inside active prototype interactions."
+  ],
+  "brief": [
+    {
+      "story": "google-deepmind-attributes-model-capability-leaps-to-self-im",
+      "title": "Google DeepMind credits self-improvement for Gemini leaps.",
+      "text": "DeepMind leadership attributed recent Gemini model capability gains to advancements in recursive self-improvement research."
+    },
+    {
+      "story": "svelte-compiler-updates-surgically-optimize-web-application-",
+      "title": "Svelte updates surgical DOM rendering compiler.",
+      "text": "The Svelte framework team updated its compiler architecture to optimize declarative UI component compilation into surgical DOM updates."
+    },
+    {
+      "story": "code-driven-llm-visual-reasoning-outpaces-dedicated-image-mo",
+      "title": "Code-driven visual models outperform static image generators.",
+      "text": "Frontier models writing programmatic 2D images and 3D assets yield higher visual reasoning accuracy than dedicated image generation tools."
+    },
+    {
+      "story": "google-requires-mcp-servers-for-ai-workspace-integration-sta",
+      "title": "Google mandates MCP servers for AI Workspace integrations.",
+      "text": "Starting in February, Google will require AI assistants to connect to Workspace applications via MCP servers instead of direct REST APIs."
+    },
+    {
+      "story": "ui-ux-pro-max-delivers-native-ui-guidelines-for-flutter-and-",
+      "title": "UI UX Pro Max expands mobile framework support.",
+      "text": "The design skill library published guidelines for 22 application frameworks, adding full specifications for Flutter and SwiftUI."
+    }
+  ],
+  "stories": [
+    {
+      "id": "google-deepmind-attributes-model-capability-leaps-to-self-im",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Google DeepMind attributes model capability leaps to self-improvement research",
+      "summary": "Google DeepMind leadership credited recursive self-improvement research for recent performance leaps across four Gemini model releases. The lab stated that these training methodology adjustments restored its competitive position in frontier AI development.",
+      "why": "Understanding frontier training shifts helps agency leads anticipate upcoming multimodal and reasoning capabilities in client platforms.",
+      "forTeam": "Review existing client AI feature roadmaps to plan for higher visual reasoning accuracy in upcoming model updates.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261129/p2#a261129p2"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on techmeme.com",
+          "url": "https://www.techmeme.com/261129/p2#a261129p2"
+        }
+      ]
+    },
+    {
+      "id": "svelte-compiler-updates-surgically-optimize-web-application-",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Svelte compiler updates surgically optimize web application DOM updates",
+      "summary": "The open-source Svelte web framework released compiler updates designed to convert declarative UI components into vanilla JavaScript. The build step bypasses virtual DOM overhead to update actual DOM nodes directly.",
+      "why": "Provides front-end developers with lightweight, highly performant component compilation alternatives for client web apps.",
+      "forTeam": "Benchmark Svelte compilation output against standard React bundles on interaction-heavy dashboard components.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sveltejs/svelte"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/sveltejs/svelte"
+        }
+      ]
+    },
+    {
+      "id": "code-driven-llm-visual-reasoning-outpaces-dedicated-image-mo",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": true,
+      "title": "Code-driven LLM visual reasoning outpaces dedicated image models",
+      "summary": "Analysis by Simon Willison highlights how frontier LLMs excel at generating programmatic 2D illustrations and 3D models via code outputs rather than visual diffusion models. The code-first approach yields visually precise, easily editable outputs.",
+      "why": "Generating SVG vector graphics or 3D scene code using LLMs produces cleaner, production-ready assets than static PNG pixels.",
+      "forTeam": "Prompt LLMs to output SVG code for icons and visual UI illustrations instead of generating static image assets.",
+      "published": "2026-11-28",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261128/p11#a261128p11"
+        }
+      ]
+    },
+    {
+      "id": "google-requires-mcp-servers-for-ai-workspace-integration-sta",
+      "section": "industry",
+      "team": "dev",
+      "featured": false,
+      "title": "Google requires MCP servers for AI Workspace integration starting February",
+      "summary": "Google announced that AI agents must access Gmail and Workspace applications using Model Context Protocol (MCP) servers rather than direct REST APIs. The policy shift takes effect in February and replaces legacy direct access methods.",
+      "why": "Client SaaS projects integrating with Google Workspace will break if they rely on standard REST endpoints for agent actions.",
+      "forTeam": "Audit current client Workspace API integrations and begin transitioning custom connection logic to MCP servers.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261128/p9#a261128p9"
+        }
+      ]
+    },
+    {
+      "id": "safety-evaluation-of-deepseek-v4-pro-finds-limited-autonomou",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Safety evaluation of DeepSeek V4 Pro finds limited autonomous replication",
+      "summary": "A third-party evaluation by Concordia AI assessed DeepSeek V4 Pro for safety risks. The consultancy reported that the model demonstrated limited ability to self-replicate or deceive creators during structured testing.",
+      "why": "Provides verified baseline safety metrics for teams evaluating open-weight Chinese LLMs for client deployments.",
+      "forTeam": "Reference third-party safety reports when presenting open-weight model architectures to security-conscious clients.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261129/p5#a261129p5"
+        }
+      ]
+    },
+    {
+      "id": "ux-case-study-highlights-progressive-disclosure-for-complex-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "UX case study highlights progressive disclosure for complex user data",
+      "summary": "A design breakdown of the Numa mobile application detailed how progressive disclosure and calm visual hierarchy clear up complex user inputs. The system uses plain-language microcopy to prevent user overwhelm on dense screens.",
+      "why": "FinTech and HealthTech client dashboards often fail due to visual clutter and overly dense technical terminology.",
+      "forTeam": "Apply plain-language microcopy and multi-step progressive disclosure to complex health or financial web forms.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@miniora.world/turning-confusing-lab-reports-into-plain-english-a-ux-breakdown-of-numa-a25c9ed92318?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "human-in-the-loop-interfaces-optimize-automated-financial-re",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Human-in-the-loop interfaces optimize automated financial review workspaces",
+      "summary": "An operational UI analysis of the CounterSign refund review system detailed interface design patterns for AI-assisted human oversight. The layout focuses on displaying confidence indicators and quick manual overrides for financial operators.",
+      "why": "Building effective AI tools requires clear UX patterns that keep human operators in control of critical decisions.",
+      "forTeam": "Design visual manual-override controls and explicit confidence scores into client administrative workflows.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@miniora.world/designing-for-doubt-why-ai-products-need-human-in-the-loop-interfaces-35189dfb35a9?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max-delivers-native-ui-guidelines-for-flutter-and-",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "UI UX Pro Max delivers native UI guidelines for Flutter and SwiftUI",
+      "summary": "The UI UX Pro Max project published human interface design guidelines covering 22 frameworks. Unlike web-centric design repositories, the release includes component layout rules and interaction standards tailored for Flutter and SwiftUI.",
+      "why": "Cross-platform mobile projects suffer when web design paradigms are forced onto native mobile UI components.",
+      "forTeam": "Use the framework guidelines when validating mobile component layouts across iOS and Android apps.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mahamadaliyevbotirjon184/ui-ux-pro-max-the-152k-star-design-skill-that-actually-knows-flutter-and-swiftui-4a1f0a86e70c?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "automated-checks-keep-cross-screen-design-system-variations-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Automated checks keep cross-screen design system variations aligned",
+      "summary": "An engineering write-up outlined how automated code checks enforce design system decisions across varied user screens. The framework standardizes table components, selections, and error states while letting designers govern structural rules.",
+      "why": "Prevents visual component fragmentation across large product suites designed by multiple team members.",
+      "forTeam": "Set up automated visual regression checks to verify that modified UI components hold up across partial failure states.",
+      "published": "2026-11-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/how-agents-can-maintain-your-design-system-8605deca200d?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "design-guidelines-improve-accessibility-in-health-data-infog",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Design guidelines improve accessibility in health data infographics",
+      "summary": "A practical design guide outlined steps for making complex health infographics accessible and visually engaging. The guide focuses on contrast ratios, readable typographic scaling, and structured visual hierarchies.",
+      "why": "Ensures design deliverables meet strict web accessibility standards required by health and wellness clients.",
+      "forTeam": "Audit client data visualization components against WCAG contrast standards and readable text scale hierarchies.",
+      "published": "2026-11-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/health-infographics-how-to-make-them-appealing-and-accessible-4da352b7be7b?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "kurppa-hosk-designs-dark-mode-visual-system-for-beatport-reb",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Kurppa Hosk designs dark-mode visual system for Beatport rebrand",
+      "summary": "Kurppa Hosk created a new brand identity for electronic music platform Beatport. The design pairs a dark-mode DJ application interface with high-contrast acid-green visual accents, sub-genre print poster layouts, and stark physical stationery.",
+      "why": "Offers inspiration for high-contrast, dark-mode design systems in desktop and mobile software.",
+      "forTeam": "Study the visual balance between dark background UI containers and bright accent colors for media applications.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/beatport-electronic-music-brand-identity-kurppa-hosk/"
+        }
+      ]
+    },
+    {
+      "id": "line-collective-designs-thanh-ho-a-fc-identity-around-custom",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "LINE COLLECTIVE designs Thanh Hóa FC identity around custom typography",
+      "summary": "LINE COLLECTIVE updated the Thanh Hóa FC visual identity using a modernized crest, a custom font named Lam Sơn, and a signature Flame Yellow color. The system relies on high-contrast black background pairings and distinct typographic treatments.",
+      "why": "Demonstrates how combining custom display fonts with limited color palettes creates memorable identity systems.",
+      "forTeam": "Test pairing a single high-visibility accent color with custom headline typography in upcoming branding client pitches.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-thanh-hoa-fc-brand-identity-line-collective/"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-creates-variable-font-and-brand-identity-for-firax",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram creates variable font and brand identity for Firaxis Games",
+      "summary": "Pentagram overhauled the brand identity for Firaxis Games around a four-pointed spark motif, a carved wordmark, and a custom variable font modeled on fire. The visual identity standardizes digital and physical game branding touchpoints.",
+      "why": "Variable typography offers dynamic brand expression across responsive digital touchpoints.",
+      "forTeam": "Explore variable font weight and width axes when designing dynamic header typography on client websites.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/firaxis-games-brand-identity-inside-pentagrams-new-system/"
+        }
+      ]
+    },
+    {
+      "id": "jquery-releases-version-4-0-0-with-updated-branch-support-st",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "jQuery releases version 4.0.0 with updated branch support structure",
+      "summary": "jQuery 4.0.0 is officially released, with main development shifting to the 4.x branch. The maintenance policy transitions version 3.x to critical-only security patches while sunsetting 1.x and 2.x support completely.",
+      "why": "Legacy client websites running older jQuery versions require security updates or framework migrations.",
+      "forTeam": "Identify legacy client web projects using jQuery 1.x or 2.x and schedule upgrades to version 4.0.0.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jquery/jquery"
+        }
+      ]
+    },
+    {
+      "id": "deck-gl-framework-delivers-gpu-accelerated-webgl2-and-webgpu",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "deck.gl framework delivers GPU-accelerated WebGL2 and WebGPU graphics",
+      "summary": "The open-source deck.gl framework updated its GPU-powered visualization library. Built on WebGL2 and WebGPU, it allows front-end developers to compose modular layers for rendering large data sets efficiently in the browser.",
+      "why": "Enables complex, performant data visualization for FinTech and logistics dashboards without custom canvas shaders.",
+      "forTeam": "Use deck.gl layer compositions when building high-density data visualizations for client platforms.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/visgl/deck.gl"
+        }
+      ]
+    },
+    {
+      "id": "windows-mica-backdrop-customizer-launches-for-desktop-applic",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Windows Mica Backdrop Customizer launches for desktop application UI",
+      "summary": "An open-source C# desktop application was released for Windows 11 to customize Mica, Acrylic, and system backdrop effects on Win32 software. It lets developers tweak translucency and blur properties across desktop windows.",
+      "why": "Useful for developers crafting native Windows desktop experiences with modern surface treatments.",
+      "forTeam": "Test Mica and Acrylic backdrop layer settings when designing native Windows desktop tools.",
+      "published": "2026-11-27",
+      "buzz": "1.8k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+        }
+      ]
+    },
+    {
+      "id": "reloc-location-simulator-enables-local-loopback-debugging-fo",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Reloc location simulator enables local loopback debugging for iOS apps",
+      "summary": "Reloc released an open-source Swift tool that simulates accessory-level location inputs over local loopback using iAP2, MFi-v3, and NMEA protocols. It provides local hardware GPS simulation directly inside development environments.",
+      "why": "Simplifies testing location-based mobile applications without needing manual field testing or external mock hardware.",
+      "forTeam": "Incorporate Reloc into travel and fitness mobile app build suites to automate location testing routines.",
+      "published": "2026-11-28",
+      "buzz": "2.8k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Reukix/Reloc"
+        }
+      ]
+    },
+    {
+      "id": "ponytail-skill-cuts-coding-agent-token-usage-and-execution-t",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Ponytail skill cuts coding agent token usage and execution time",
+      "summary": "The Ponytail 5 skill harness for Claude Code reduces generated code volume by 53%, execution time by 41%, cost by 26%, and token consumption by 45%. Benchmarks showed 98% of critical logic shipped with associated tests.",
+      "why": "Minimizes API usage costs and reduces code bloating when using coding agents on agency repositories.",
+      "forTeam": "Add the Ponytail skill to your Claude Code harness to enforce concise code generation and automatic test creation.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ]
+    },
+    {
+      "id": "mastra-typescript-framework-connects-ai-agents-with-react-an",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Mastra TypeScript framework connects AI agents with React and Next.js",
+      "summary": "Mastra published a modern TypeScript framework designed to take AI applications from prototype to production. It integrates directly with React, Next.js, and Node stacks, bundling workflow primitives and agent routing utilities.",
+      "why": "Streamlines full-stack TypeScript implementation when building AI features into Next.js SaaS products.",
+      "forTeam": "Use Mastra workflows to bridge React front-ends with backend agent capabilities in Next.js projects.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mastra-ai/mastra"
+        }
+      ]
+    },
+    {
+      "id": "codegraph-provides-local-pre-indexed-code-knowledge-graph-fo",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "CodeGraph provides local pre-indexed code knowledge graph for agents",
+      "summary": "CodeGraph released a 100% local indexing tool for Claude Code, Cursor, and Codex. It maintains an auto-syncing code knowledge graph across repository changes, reducing context token requirements and tool calls.",
+      "why": "Accelerates agent execution speeds while cutting token usage costs across local developer environments.",
+      "forTeam": "Install CodeGraph locally to speed up agent repository search operations without sending extra context tokens.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/colbymchenry/codegraph"
+        }
+      ]
+    },
+    {
+      "id": "google-stitch-releases-open-agent-skills-repository-for-desi",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Google Stitch releases open Agent Skills repository for design tools",
+      "summary": "Google Labs released a repository of agent skills formatted according to the Agent Skills open standard. The skills run via the Stitch MCP server and integrate with Cursor, Claude Code, and Gemini CLI.",
+      "why": "Standardized skills allow design and development agents to collaborate on interface generation tasks.",
+      "forTeam": "Connect Google Stitch skills to your local agent runner to test automated design-to-code conversions.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ]
+    },
+    {
+      "id": "openai-releases-codex-plugin-for-inline-claude-code-reviews",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenAI releases Codex plugin for inline Claude Code reviews",
+      "summary": "OpenAI published an official plugin allowing developers to invoke Codex directly within Claude Code terminal sessions. Commands include `/codex:review` for standard static code analysis and `/codex:adversarial-review` for challenge tests.",
+      "why": "Enables multi-model code review workflows without leaving the command line prompt.",
+      "forTeam": "Run `/codex:review` inside Claude Code sessions to double-check complex front-end state management logic.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/openai/codex-plugin-cc"
+        }
+      ]
+    },
+    {
+      "id": "piccalilli-features-web-audio-button-sounds-and-crt-visual-e",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Piccalilli features Web Audio button sounds and CRT visual effects",
+      "summary": "The latest Piccalilli index highlights front-end development techniques by Josh Comeau, detailing sound synthesis techniques for web UI button clicks and retro CRT visual shader effects.",
+      "why": "Micro-interactions and tactile audio feedback enhance overall visual polish for consumer web applications.",
+      "forTeam": "Implement low-latency Web Audio API sound triggers on primary call-to-action buttons in web prototypes.",
+      "published": "2026-11-27",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/the-index/208/?ref=main-rss-feed"
+        }
+      ]
+    },
+    {
+      "id": "developers-express-concern-over-google-publishing-physical-a",
+      "section": "social",
+      "team": "dev",
+      "featured": false,
+      "title": "Developers express concern over Google publishing physical addresses",
+      "summary": "Google confirmed plans to make physical developer addresses publicly visible on Android store pages. The developer community voiced privacy concerns regarding sole proprietors operating from home offices.",
+      "why": "Mobile app developers must prepare administrative compliance setups to protect personal privacy before public enforcement.",
+      "forTeam": "Set up a corporate virtual business address in Google Play Console prior to the mandatory public address rollout.",
+      "published": "2026-11-28",
+      "buzz": "166 points on Hacker News",
+      "sources": [
+        {
+          "name": "engadget.com",
+          "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (117 comments)",
+          "url": "https://news.ycombinator.com/item?id=50678026"
+        }
+      ]
+    },
+    {
+      "id": "luciole-mono-terminal-font-focuses-on-low-vision-reader-legi",
+      "section": "trends",
+      "team": "both",
+      "featured": false,
+      "title": "Luciole Mono terminal font focuses on low-vision reader legibility",
+      "summary": "Luciole Mono released as an accessible monospaced typeface optimized for visually impaired developers. Derived from the Luciole font project created by Laurent Bourcellier and Jonathan Perez, it emphasizes clear character distinction.",
+      "why": "High-legibility monospaced typography reduces cognitive strain during long code review sessions.",
+      "forTeam": "Test Luciole Mono in your code editor to verify legibility across high-contrast color themes.",
+      "published": "2026-11-28",
+      "buzz": "167 points on Hacker News",
+      "sources": [
+        {
+          "name": "scriptor-pro.github.io",
+          "url": "https://scriptor-pro.github.io/luciole-mono/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (67 comments)",
+          "url": "https://news.ycombinator.com/item?id=50677091"
+        }
+      ]
+    },
+    {
+      "id": "hands-on-task-connect-claude-to-local-terminal-and-file-diff",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Hands-on task: Connect Claude to local terminal and file diffing via MCP",
+      "summary": "DesktopCommanderMCP released an open-source MCP server that gives Claude direct terminal execution, file search, and diff-based file editing capabilities using host client subscriptions instead of external API tokens.",
+      "why": "Empowers agents to perform local refactoring tasks without incurring per-token API platform costs.",
+      "forTeam": "Set up DesktopCommanderMCP on your local dev environment and assign Claude a refactoring task on a dummy branch.",
+      "published": "2026-11-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-google-stitch-skills",
+      "name": "Google Stitch Skills",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "Open-standard agent skills repository designed for the Google Stitch MCP server, compatible with Claude Code and Cursor.",
+      "for": "Designers and developers building AI-assisted UI workflows.",
+      "url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "id": "tool-desktopcommandermcp",
+      "name": "DesktopCommanderMCP",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "MCP server giving Claude local terminal control, file system search, and file diff editing capabilities.",
+      "for": "Developers automating multi-file code editing using subscription desktop clients.",
+      "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+    },
+    {
+      "id": "tool-ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Design system skill providing human interface guidelines and component specifications across 22 application frameworks.",
+      "for": "Designers creating component libraries for mobile platforms like Flutter and SwiftUI.",
+      "url": "https://medium.com/@mahamadaliyevbotirjon184/ui-ux-pro-max-the-152k-star-design-skill-that-actually-knows-flutter-and-swiftui-4a1f0a86e70c?source=rss------ui_design-5"
+    },
+    {
+      "id": "tool-deck-gl",
+      "name": "deck.gl",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "GPU-powered visual rendering framework using WebGL2 and WebGPU to present massive datasets cleanly in web browsers.",
+      "for": "Front-end developers building high-performance data dashboards.",
+      "url": "https://github.com/visgl/deck.gl"
+    },
+    {
+      "id": "tool-codex-plugin-for-claude-code",
+      "name": "Codex Plugin for Claude Code",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Terminal plugin enabling inline Codex peer reviews and adversarial challenge tests directly inside Claude Code sessions.",
+      "for": "Developers conducting multi-model code audits inside their terminal workflow.",
+      "url": "https://github.com/openai/codex-plugin-cc"
+    }
+  ]
+}

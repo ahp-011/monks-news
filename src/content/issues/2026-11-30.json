@@ -1,0 +1,558 @@
+{
+  "number": 5,
+  "date": "2026-11-30",
+  "headline": "Structuring design systems and codebases for AI coding agents",
+  "dontMiss": [
+    "Add a single DESIGN.md file to your project root so Cursor and Claude Code generate branded UI instead of generic components.",
+    "Clean up Figma frame names and Auto Layout structures before feeding designs into Claude Code to prevent broken React components.",
+    "Install Vercel's agent-skills repository to automate cost, performance, and caching audits directly inside your coding agent."
+  ],
+  "brief": [
+    {
+      "story": "making-your-design-system-agent-ready",
+      "title": "Design systems require specific structuring for AI agents.",
+      "text": "Structuring Figma libraries with strict naming and token definitions ensures AI assistants accurately interpret UI components."
+    },
+    {
+      "story": "optimizing-figma-to-react-workflows-with-claude-code",
+      "title": "Claude Code UI conversion breaks on unorganized Figma frames.",
+      "text": "Passing single, properly formatted frames to Claude Code prevents structural failures in generated React components."
+    },
+    {
+      "story": "vercel-releases-agent-skills-framework-for-ai-coding-assista",
+      "title": "Vercel releases open-source agent skills repository.",
+      "text": "The repository provides packaged instructions and scripts for agents to audit Vercel projects for performance and cost."
+    },
+    {
+      "story": "eliminate-generic-ai-interfaces-with-a-project-design-md-fil",
+      "title": "A single design brief file prevents generic AI interface outputs.",
+      "text": "Adding a structured DESIGN.md file gives Cursor and Claude Code explicit styling guidelines before code generation."
+    },
+    {
+      "story": "analyzing-onboarding-screen-structures-that-retain-users",
+      "title": "Analyzing onboarding screen structures that retain users.",
+      "text": "High-converting mobile onboarding flows limit each screen to a single promise, visible progress metrics, clear skip actions, and contextual permission…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "making-your-design-system-agent-ready",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Making your design system agent-ready",
+      "summary": "Properly structuring Figma libraries enables AI tools to correctly map components and design tokens during code generation. Explicit naming and clean layer hierarchies prevent AI tools from misinterpreting layout intentions.",
+      "why": "Clients expect fast handoffs, but messy Figma files lead to broken code when parsed by coding agents.",
+      "forTeam": "Audit active Figma component libraries today to ensure layers and token variables follow standard semantic names.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "designsystemscollective.com",
+          "url": "https://www.designsystemscollective.com/making-your-design-system-agent-ready-c35765d745ef?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on designsystemscollective.com",
+          "url": "https://www.designsystemscollective.com/making-your-design-system-agent-ready-c35765d745ef?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "optimizing-figma-to-react-workflows-with-claude-code",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Optimizing Figma to React workflows with Claude Code",
+      "summary": "Claude Code processes Figma files by reading individual frames directly, but handoffs fail when entire multi-screen pages are passed at once. Cleaning frame structures and passing one artboard at a time resolves four primary conversion bottlenecks.",
+      "why": "Frontend developers often struggle with erratic layouts when feeding entire Figma boards into AI assistants.",
+      "forTeam": "Isolate target UI frames in Figma and clear unnecessary nested groups before running Claude Code generation scripts.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "levelup.gitconnected.com",
+          "url": "https://levelup.gitconnected.com/my-figma-to-react-workflow-with-claude-code-and-the-4-places-it-still-breaks-40bf425ba286?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: Making your Design System Agent Ready",
+          "url": "https://www.designsystemscollective.com/making-your-design-system-agent-ready-c35765d745ef?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "vercel-releases-agent-skills-framework-for-ai-coding-assista",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Vercel releases agent-skills framework for AI coding assistants",
+      "summary": "Vercel released an open-source collection of packaged skills designed for AI coding agents. The vercel-optimize skill audits projects for performance, billing opportunities, function usage, and caching configuration.",
+      "why": "Automating infrastructure and performance checks within agent workflows reduces manual review overhead for SaaS client projects.",
+      "forTeam": "Clone the vercel-skills repo and integrate the optimization skill into your Cursor or Claude Code setup.",
+      "published": "2026-11-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        }
+      ]
+    },
+    {
+      "id": "eliminate-generic-ai-interfaces-with-a-project-design-md-fil",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Eliminate generic AI interfaces with a project DESIGN.md file",
+      "summary": "AI-generated user interfaces often look generic because agents lack explicit design context. Adding a single-page DESIGN.md file to the repository gives Claude Code and Cursor strict rules regarding visual hierarchy, spacing, and brand tokens.",
+      "why": "Standardizing prompt context at the repository level keeps generated UI consistent across developers.",
+      "forTeam": "Create a DESIGN.md template containing color tokens, typography scales, and component constraints, then commit it to your active sprint repository.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@koriigami/your-ai-made-ui-looks-generic-because-it-never-got-a-brief-97b6eff20289?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "analyzing-onboarding-screen-structures-that-retain-users",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Analyzing onboarding screen structures that retain users",
+      "summary": "High-converting mobile onboarding flows limit each screen to a single promise, visible progress metrics, clear skip actions, and contextual permission requests. Analysis of ten production flows shows requesting permissions at the exact moment of use yields higher completion rates.",
+      "why": "Mobile app onboarding drop-off remains a key metric for client product launches in FinTech and health.",
+      "forTeam": "Review app onboarding flows to defer permission prompts until the user triggers a relevant feature.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@kishansheth21/anatomy-of-an-onboarding-screen-people-actually-finish-fa35ef024f90?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "managing-nudge-fatigue-in-health-and-habit-applications",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Managing nudge fatigue in health and habit applications",
+      "summary": "Data from two clinical diabetes trials demonstrates that engagement notifications lose effectiveness rapidly over repeated exposures. System notifications must adapt dynamically to user actions rather than relying on static timed reminders.",
+      "why": "Fitness and health client applications rely heavily on habit retention strategies that risk alienating users if overused.",
+      "forTeam": "Map out notification cadence in active health prototypes to cap repetitive reminders and trigger behavioral prompts based on actual activity.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-nudge-half-life-what-two-diabetes-trials-teach-about-habit-apps-3367f06d890e?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-grant-boundaries-for-autonomous-agent-transactions",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing grant boundaries for autonomous agent transactions",
+      "summary": "Defining user permission models for AI agents requires separating single action approvals from recurring operational grants. Systems must clearly present the scope and future conditions of a grant before an agent executes transactions independently.",
+      "why": "FinTech and SaaS dashboards increasingly incorporate autonomous features that demand clear permission UI.",
+      "forTeam": "Design explicit permission boundary modals that distinguish one-time actions from ongoing automated permissions.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/what-is-a-grant-in-your-product-7899fab003bf?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "automating-token-pipelines-from-figma-to-css-variables",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Automating token pipelines from Figma to CSS variables",
+      "summary": "Establishing an automated token pipeline extracts multi-brand design tokens directly from a single Figma source into theme-specific CSS variables. This pipeline removes manual variable entry and ensures cross-brand style parity.",
+      "why": "Multi-tenant SaaS products require synchronized design tokens across web and mobile frontend builds.",
+      "forTeam": "Set up a script to pull updated Figma design tokens directly into your CSS build step.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@alexdev82/building-an-automated-multi-brand-token-pipeline-from-figma-to-css-6cd70481710d?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "triaging-ai-built-prototypes-created-by-non-technical-stakeh",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Triaging AI-built prototypes created by non-technical stakeholders",
+      "summary": "Non-technical stakeholders frequently use AI coding tools to build unarchitected feature prototypes. Product teams must evaluate these prototypes for underlying UX logic and usability while discarding bloated, unmaintainable agent code.",
+      "why": "Client founders often present working AI prototypes that need restructuring before production development.",
+      "forTeam": "Establish a intake checklist to extract core UX requirements from client AI prototypes prior to starting backend development.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/surviving-the-ai-built-prototype-part-1-how-to-triage-chaos-when-the-boss-vibe-codes-996a557352ca?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "play-studio-releases-bold-identity-for-healthcare-provider-m",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Play Studio releases bold identity for healthcare provider Midi",
+      "summary": "Play Studio designed a brand identity for women's healthcare provider Midi using vibrant typographic layouts and high-contrast visuals. The identity relies on bold graphic elements designed to stand out in digital and print spaces.",
+      "why": "Modern healthcare branding is shifting away from muted clinical aesthetics toward strong visual statements.",
+      "forTeam": "Explore high-contrast typography and expressive color pairs when pitching branding concepts for health startups.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/play-studio-unveils-midi-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "base-design-updates-visa-visual-identity-with-custom-typogra",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Base Design updates Visa visual identity with custom typography",
+      "summary": "Base Design refreshed the Visa brand identity by highlighting a standalone V mark, introducing a bespoke Visa Sans typeface, and incorporating a flexible progress bar element. The core wordmark remains static while supporting identity assets adapt.",
+      "why": "Large scale financial identity redesigns prioritize subtle typography adjustments to maintain brand recognition.",
+      "forTeam": "Study how Visa isolates sub-branding elements around a fixed primary logo when designing system extensions for FinTech clients.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/visa-brand-identity-masterclass-restraint/"
+        }
+      ]
+    },
+    {
+      "id": "verve-creates-illustrative-brand-identity-for-sales-platform",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Verve creates illustrative brand identity for sales platform Zero",
+      "summary": "Verve designed the identity for Helsinki AI sales platform Zero by contrasting hand-drawn illustrations with a geometric mascot named Zorb. The visual system contrasts raw line work with clean digital UI components.",
+      "why": "Combining hand-drawn expressive art with clean UI helps AI SaaS products feel approachable.",
+      "forTeam": "Experiment with pairing custom hand-drawn spot illustrations against dark-mode UI interfaces for tech branding concepts.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/how-verve-reimagined-zero-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "framing-ux-case-studies-as-product-arguments",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Framing UX case studies as product arguments",
+      "summary": "Hiring managers and clients prioritize design decision rationale over polished screen renders now that AI generates quick layouts. Effective portfolio case studies detail research trade-offs, constraints, and business reasoning alongside final visuals.",
+      "why": "Client pitches succeed when designers clearly articulate the business case behind visual layout choices.",
+      "forTeam": "Annotate key portfolio screens with explicit trade-off decisions rather than displaying standalone mockups.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/your-case-study-is-an-argument-not-a-gallery-16b4c87d578c?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "the-shift-back-from-conversational-chat-to-structured-interf",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "The shift back from conversational chat to structured interfaces",
+      "summary": "While industry discourse predicted conversational chat would replace visual UI, tools like Claude are expanding chat interfaces into full desktop applications. Structured visual layouts remain essential for complex productivity tasks.",
+      "why": "SaaS applications require rich control panels rather than pure text boxes to support user workflows.",
+      "forTeam": "Focus dashboard designs on direct visual manipulation elements rather than relying solely on conversational input boxes.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/ai-killed-the-ui-the-ui-is-back-9e9453872383?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "johannes-van-ginkel-designs-horizontal-linear-progress-clock",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Johannes van Ginkel designs horizontal linear progress clock",
+      "summary": "Danish engineer Johannes van Ginkel created the Linear Clock, representing a 24-hour period as a horizontal bar divided into 48 segments of 30 minutes each. Time advances visually like a software progress bar.",
+      "why": "Reimagining classic real-world indicators into linear progress components provides fresh interaction patterns for dashboards.",
+      "forTeam": "Consider linear segment indicators instead of circular dials for tracking daily progress in health and productivity apps.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "fastcompany.com",
+          "url": "https://www.fastcompany.com/91644896/linear-clock-johannes-van-ginkel?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+        }
+      ]
+    },
+    {
+      "id": "picomatch-provides-fast-glob-matching-without-dependencies",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Picomatch provides fast glob matching without dependencies",
+      "summary": "Picomatch is a lightweight, zero-dependency JavaScript glob matcher supporting standard Bash features, extended globs, POSIX brackets, and regular expressions. It serves as the matching engine behind tools like Astro, Storybook, and Jest.",
+      "why": "High-performance file matching modules reduce build script overhead in web applications.",
+      "forTeam": "Use picomatch in custom front-end build tools and file-watching scripts to optimize matching logic.",
+      "published": "2026-11-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/micromatch/picomatch"
+        }
+      ]
+    },
+    {
+      "id": "twenty-provides-open-source-architecture-tailored-for-ai-int",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Twenty provides open-source architecture tailored for AI integration",
+      "summary": "Twenty offers a customizable open-source CRM codebase built with modular TypeScript components. The application architecture allows developers to version control business logic and seamlessly attach AI automation agents.",
+      "why": "Clients frequently request custom internal portals and CRM tools with native AI extensibility.",
+      "forTeam": "Evaluate Twenty's open-source repository as a starter kit when building multi-tenant SaaS dashboards.",
+      "published": "2026-11-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/twentyhq/twenty"
+        }
+      ]
+    },
+    {
+      "id": "nullfar-enables-zero-setup-webrtc-video-calls-in-browser",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Nullfar enables zero-setup WebRTC video calls in browser",
+      "summary": "Nullfar facilitates instant browser-to-browser video calling using encrypted WebRTC connections without requiring user accounts or third-party client installation.",
+      "why": "Integrating quick peer-to-peer communication tools into client web apps can be achieved without complex backend services.",
+      "forTeam": "Test Nullfar's WebRTC implementation patterns when building real-time collaboration features for web client applications.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "producthunt.com",
+          "url": "https://www.producthunt.com/products/nullfar"
+        }
+      ]
+    },
+    {
+      "id": "velocity-cms-brings-on-page-editing-to-astro-sites",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Velocity CMS brings on-page editing to Astro sites",
+      "summary": "Velocity CMS is an open-source content management system built specifically for Astro, incorporating on-page editing tools and integrated customer management capabilities.",
+      "why": "Astro sites benefit from light CMS integration that grants clients direct editing power without heavy server overhead.",
+      "forTeam": "Consider Velocity CMS for marketing websites built on Astro that require inline client content management.",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "name": "producthunt.com",
+          "url": "https://www.producthunt.com/products/velocity-cms"
+        }
+      ]
+    },
+    {
+      "id": "inkworks-agent-skill-renders-interactive-3d-technical-diagra",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "Inkworks agent skill renders interactive 3D technical diagrams",
+      "summary": "Inkworks is an agent skill for Three.js that generates interactive 3D how-it-works product pages styled like classical engineering blueprints.",
+      "why": "Interactive technical explainers elevate landing page engagement for technical SaaS tools.",
+      "forTeam": "Use the inkworks-skill package to rapidly prototype 3D technical visualizers in client landing page builds.",
+      "published": "2026-11-25",
+      "buzz": "667 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Moh4696/inkworks-skill"
+        }
+      ]
+    },
+    {
+      "id": "ecc-optimizes-agent-harness-performance-across-coding-platfo",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "ECC optimizes agent harness performance across coding platforms",
+      "summary": "ECC is an open-source performance optimization framework for coding agents like Claude Code, Cursor, and Codex. It manages skill execution, memory persistence, and security controls across multiple runtime harnesses.",
+      "why": "Standardizing memory and context rules across different developer agent setups reduces hallucinated code output.",
+      "forTeam": "Configure ECC context rules across team development environments for consistent agent performance.",
+      "published": "2026-11-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/affaan-m/ECC"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: michael-denyer/pstack-claude",
+          "url": "https://github.com/michael-denyer/pstack-claude"
+        }
+      ]
+    },
+    {
+      "id": "superpowers-framework-introduces-composable-agent-skill-pipe",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Superpowers framework introduces composable agent skill pipelines",
+      "summary": "Superpowers defines a structured development methodology for coding agents using composable skills and initial verification instructions across Claude Code, Cursor, and Devin.",
+      "why": "Enforcing pre-flight check instructions prevents coding agents from skipping test runs or breaking existing code.",
+      "forTeam": "Adopt Superpowers skill structures to automate test execution before AI agent code commits.",
+      "published": "2026-11-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        }
+      ]
+    },
+    {
+      "id": "ai-coding-assistants-highlight-existing-codebase-structural-",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "AI coding assistants highlight existing codebase structural issues",
+      "summary": "Deploying AI coding tools exposes underlying architectural flaws, tight coupling, and missing test suites in legacy codebases. Teams must clean code architecture before AI tools can accurately generate functional feature code.",
+      "why": "AI assistants amplify codebase quality; poorly organized projects produce fragile generated output.",
+      "forTeam": "Refactor complex backend and front-end module dependencies into smaller files so AI agents can isolate context accurately.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@kamlesh90/ai-didnt-fix-our-code-it-just-showed-us-how-bad-it-already-was-ba3317ab408b?source=rss------vibe_coding-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Simon Willison: Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        }
+      ]
+    },
+    {
+      "id": "simon-willison-discusses-engineering-shifts-driven-by-coding",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Simon Willison discusses engineering shifts driven by coding agents",
+      "summary": "Developer Simon Willison outlined how widespread adoption of coding agents has shifted software development priorities over the past year. As code generation speeds up, engineering effort shifts toward system architecture, code evaluation, and prompt specification.",
+      "why": "Developer responsibilities are moving from manual syntax writing toward rapid architecture validation.",
+      "forTeam": "Focus code review sessions on modular system design and API contracts rather than routine syntax inspection.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        }
+      ]
+    },
+    {
+      "id": "re-evaluating-ai-tool-adoption-when-output-quality-takes-pri",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Re-evaluating AI tool adoption when output quality takes priority",
+      "summary": "Mandating AI tool usage across design and engineering teams can backfire if metrics favor raw generation volume over product craft. Evaluation frameworks should balance speed gains against code reliability and UI consistency.",
+      "why": "Agency project success depends on shipping refined, bug-free applications rather than high volumes of generated code.",
+      "forTeam": "Assess sprint outputs to ensure AI generation tools are used for fast scaffolding while manual polish guarantees final quality.",
+      "published": "2026-11-25",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/as-the-credits-roll/?ref=main-rss-feed"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-viddo-ai-remote-mcp-server",
+      "name": "Viddo AI Remote MCP Server",
+      "kind": "ai",
+      "team": "both",
+      "rating": 8,
+      "text": "Connects 76 video, image, and audio models directly into ChatGPT, Claude, Cursor, and Gemini via Model Context Protocol.",
+      "for": "Designers and developers generating multimedia assets directly inside their primary workspace.",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNcVZWLVFpc21KQ0JmbkgtWFVib0NaeVBsTmdRYWM1eDlBd3dGdTQzMXhUdm9INDdnVTI4aG1XOVp1UGpteDBDSEQwMFNaOGxGUGZjOW5aNHE5NVp5UUE1N29wZG9zdzM4eG5tSndXMFhvZm5Lc1hKcjIwR3pXTGF5Y1NjWHd4d29YNnYyU0l5Zm9CalZlRk5MOS1WTUtRN2FrZHlDTDlEcE9wbFN0YlcxWWdsTlU0dzRRdWNscXVJMXBqZ3hsN3k1QkJ1QkJ0QTgwTk1XZElZSi13OTN3bE1EeXBhdXFzTnNpcGVnNk9JeW1uWjRrZmtHcERTU1YzZ0VlTl8tMzFGYnI1cUtGb0M2elR0RTc?oc=5"
+    },
+    {
+      "id": "tool-cozyclay",
+      "name": "CozyClay",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 9,
+      "text": "Browser-based 3D previs software that lets creators block scenes, pose character models, and export camera cuts directly into AI video pipelines.",
+      "for": "UI and motion designers drafting scene layouts before running generative video tools.",
+      "url": "https://github.com/HaD0Yun/CozyClay"
+    },
+    {
+      "id": "tool-edgeever",
+      "name": "EdgeEver",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "AI-native note app offering cross-platform sync, web clipping, mind maps, and MCP integration, deployed via Cloudflare or Docker.",
+      "for": "Teams organizing design research, clippings, and project documentation with AI assistance.",
+      "url": "https://github.com/tianma-if/edgeever"
+    },
+    {
+      "id": "tool-captae",
+      "name": "Captae",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "Desktop media downloader and library featuring a browser extension and an MCP server for AI assistants.",
+      "for": "Developers and designers collecting reference video and image assets via AI commands.",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "id": "tool-waifu2x-image-upscaler",
+      "name": "Waifu2x Image Upscaler",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 7,
+      "text": "Open-source Windows image upscaler and photo denoiser powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "for": "Designers upscaling low-resolution client imagery and vector renders offline.",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+name: Morning clock
+
+# GitHub's cron starts scheduled runs hours late, so this workflow is the alarm clock.
+# Each run waits (up to ~5h40m) inside a running job, so it wakes up on time, then:
+#   1. if it is 06:00 Dhaka or later and today's issue is not published, starts "Daily issue";
+#   2. starts the next "Morning clock" run, so one clock is always waiting.
+# The repo is public, so these runner minutes are free. The schedule below only restarts
+# the clock if the chain ever breaks; a newer clock run replaces an older one.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/clock.yml']
+  schedule:
+    - cron: '30 */6 * * *'
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: morning-clock
+  cancel-in-progress: true
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: Wait for 06:00 Dhaka (or ~5h40m), then start today's issue if it is missing
+        run: |
+          kick() {
+            today=$(TZ=Asia/Dhaka date +%F); hour=$(TZ=Asia/Dhaka date +%-H)
+            if [ "$hour" -ge 6 ] && ! gh api "repos/$REPO/contents/src/content/issues/$today.json" --silent 2>/dev/null; then
+              echo "No issue for $today yet: starting Daily issue."
+              gh workflow run daily.yml --repo "$REPO" --ref main
+            else
+              echo "Nothing to do ($today, $hour:00 Dhaka)."
+            fi
+          }
+          kick
+          now=$(date -u +%s)
+          next=$(date -u -d "$(date -u +%F) 00:00" +%s); [ "$next" -le "$now" ] && next=$((next + 86400))
+          wait=$((next - now)); max=$((340 * 60))
+          [ "$wait" -gt "$max" ] && wait=$max
+          echo "Sleeping $((wait / 60)) minutes."
+          sleep "$wait"
+          kick
+
+      - name: Start the next clock
+        if: ${{ !cancelled() }}
+        run: gh workflow run clock.yml --repo "$REPO" --ref main

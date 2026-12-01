@@ -1,4 +1,4 @@
-// Records today's DM Bytes paper turning its pages and saves a looping GIF for the morning email.
+// Records today's DM Bytes paper turning through all its pages and saves a looping GIF for the morning email.
 //   node scripts/email/flip.cjs --date 2026-11-28 --out public/email/2026-11-28.gif [--site dist]
 const { chromium } = require('playwright');
 const { execFileSync } = require('node:child_process');
@@ -35,10 +35,15 @@ const server = http.createServer((req, res) => {
   await p.evaluate(() => document.fonts.ready);
   await p.waitForTimeout(2600);
   const start = (Date.now() - t0) / 1000 - 1.2;     // 1.2 s of the closed cover first
-  for (let i = 0; i < 2; i++) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(1500); }
+  // turn through every page of the issue (stopping on the last open spread), quickly
+  const leaves = await p.evaluate(() => document.querySelectorAll('#scaler .leaf, .leaf').length);
+  const turns = Math.max(2, leaves - 1);
+  let r = null; // crop box: the open paper (widest state) plus a margin of table
+  for (let i = 0; i < turns; i++) {
+    await p.keyboard.press('ArrowRight'); await p.waitForTimeout(i === turns - 1 ? 1600 : 1250);
+    if (!r) r = await p.evaluate(() => { const s = document.getElementById('scaler').getBoundingClientRect(); return { x: s.x, y: s.y, w: s.width, h: s.height }; });
+  }
   const end = (Date.now() - t0) / 1000;
-  // crop box: the paper plus a margin of table
-  const r = await p.evaluate(() => { const s = document.getElementById('scaler').getBoundingClientRect(); return { x: s.x, y: s.y, w: s.width, h: s.height }; });
   await ctx.close(); await b.close(); server.close();
   const video = fs.readdirSync(tmp).find((f) => f.endsWith('.webm'));
   const pad = 26, cx = Math.max(0, Math.round(r.x - pad)), cy = Math.max(0, Math.round(r.y - pad));

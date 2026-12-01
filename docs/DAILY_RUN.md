@@ -4,6 +4,8 @@ Designers and developers at Design Monks and Dev Monks start work at 9:00 in Dha
 
 It runs by itself in **GitHub Actions** (`.github/workflows/daily.yml`). Nobody needs to do anything.
 
+**What starts it on time.** GitHub's own schedule often starts runs hours late (7–8 hours in late November 2026), so a **Vercel Cron** (`vercel.json` → `api/morning.js`) starts the workflow at 06:00–06:59 and again at 07:00–07:59 Dhaka. The GitHub schedule below stays as a backup. Needs two Vercel environment variables: `CRON_SECRET` (any long random string) and `GH_DISPATCH_TOKEN` (a GitHub fine-grained token for this repo with Actions: read and write).
+
 | Dhaka time | What happens |
 |---|---|
 | 06:07 | Main run: collect, write, validate, publish (~5 minutes). Vercel deploys within ~2 minutes. |

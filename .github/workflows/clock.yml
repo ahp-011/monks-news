@@ -34,6 +34,8 @@ jobs:
         run: |
           kick() {
             today=$(TZ=Asia/Dhaka date +%F); hour=$(TZ=Asia/Dhaka date +%-H)
+            busy=$(gh run list --repo "$REPO" --workflow daily.yml --json status --jq '[.[]|select(.status!="completed")]|length' -L 5 2>/dev/null || echo 0)
+            if [ "$busy" != 0 ]; then echo "A daily run is already going."; return; fi
             if [ "$hour" -ge 6 ] && ! gh api "repos/$REPO/contents/src/content/issues/$today.json" --silent 2>/dev/null; then
               echo "No issue for $today yet: starting Daily issue."
               gh workflow run daily.yml --repo "$REPO" --ref main

@@ -30,7 +30,10 @@ jobs:
     env:
       HAS_MAIL: ${{ secrets.MAIL_APP_PASSWORD != '' && secrets.MAIL_TO != '' }}
     steps:
+      # Always the newest main, so a run that waited in the queue sees an issue another run just published.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:

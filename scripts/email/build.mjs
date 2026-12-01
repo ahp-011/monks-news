@@ -145,5 +145,5 @@ const text = [`DM BYTES · ${NO} · ${longDate}`, '', `Turn the pages: ${paperUr
 mkdirSync(out, { recursive: true });
 writeFileSync(path.join(out, 'email.html'), html);
 writeFileSync(path.join(out, 'email.txt'), text);
-writeFileSync(path.join(out, 'subject.txt'), `DM Bytes ${NO}: ${cut(lead.title, 70)}`);
+writeFileSync(path.join(out, 'subject.txt'), `Your morning DM Bytes is here: ${cut(lead.title, 70)}`);
 console.log(`built ${out}/email.html (${Math.round(html.length / 1024)} KB), subject: ${readFileSync(path.join(out, 'subject.txt'), 'utf8')}`);

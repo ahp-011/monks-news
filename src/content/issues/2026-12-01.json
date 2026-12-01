@@ -1,0 +1,558 @@
+{
+  "number": 6,
+  "date": "2026-12-01",
+  "headline": "SpaceX rebrands Cursor to Grok Build while CSS gains text-box trim",
+  "dontMiss": [
+    "Test the new CSS text-box property in Chrome to trim leading whitespace above capital letters without custom line-height hacks.",
+    "Update JetBrains Copilot settings to test new model selection options and automated change reviews.",
+    "Prompt Claude Code to generate SVG keyframe animations directly for a rapid web banner prototype."
+  ],
+  "brief": [
+    {
+      "story": "cursor-rebrands-as-grok-build-following-acquisition",
+      "title": "SpaceX rebrands Cursor to Grok Build.",
+      "text": "The popular AI code editor has been renamed following its acquisition, bringing a faster interface while retaining multi-model support."
+    },
+    {
+      "story": "css-text-box-property-removes-vertical-lead-above-capital-le",
+      "title": "CSS text-box property removes leading space above typography.",
+      "text": "The new specification lets front-end developers trim historical lead block height above capital letters directly in CSS."
+    },
+    {
+      "story": "amazon-introduces-quick-ai-agents-for-docs-sheets-and-slides",
+      "title": "Amazon launches AI-native Quick agents for Docs, Sheets, and Slides.",
+      "text": "AWS has introduced productivity tools featuring built-in AI agents that take an active role in document creation and editing."
+    },
+    {
+      "story": "addressing-ui-friction-points-between-figma-files-and-flutte",
+      "title": "Figma to Flutter handoffs require explicit flex and padding alignment.",
+      "text": "Common UI implementation bugs stem from misaligned auto-layout constraints and unmapped font line heights."
+    },
+    {
+      "story": "github-copilot-deprecates-claude-opus-4-8-fast-model-option",
+      "title": "GitHub Copilot deprecates Claude Opus 4.8 fast model.",
+      "text": "Developers using Copilot Chat and inline editing must transition their configuration to active alternative models."
+    }
+  ],
+  "stories": [
+    {
+      "id": "cursor-rebrands-as-grok-build-following-acquisition",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Cursor rebrands as Grok Build following acquisition",
+      "summary": "SpaceX has rebranded the Cursor AI code editor to Grok Build. The update introduces a faster user interface while maintaining multi-model compatibility alongside Grok integration.",
+      "why": "Agency workflows relying on Cursor won't lose access to standard models, but interface updates change keyboard navigation and agent defaults.",
+      "forTeam": "Developers and product designers using AI editors should update their settings and verify model bindings in Grok Build.",
+      "published": "2026-12-01",
+      "buzz": "Covered by 3 outlets today",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE5RUnJaR1J3SnA1d0Y5TktxWXplUldQdkhLaExUUWdrcTFqaDRTUDFfS25HU0RCYkpMWHZqRm9CdEVkTDVPYlhldE9oYkh6OWhXa3JyQkw3bThsVmdTempZOTlvbjE4dWlUUFZtbUJubHo1X0h5OHlHQmxvMGNWc1FsN2F2UFViLWdPUjU4SkVJQlljdklja3hBX05sUQ?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Technology Org",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5"
+        },
+        {
+          "name": "Also covered by The Information",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanhfU19TWHBycXliTkE4WUVtenJzWVA2M3RDY3ZRZ1lfamZ3WlBBU2F3UDNFazVJSGYyUThmTjIzdUZDQ0pydWJJSFhlMVNNMF9oTi00Q0d6cWhHT1pSdF95SXk0R25ZZHk5X01WMHY1RllxM3VRZWh2RnJYTWhMbE1MRmVCRWpaOWF6NG1lZDEtcFdt?oc=5"
+        },
+        {
+          "name": "Engadget: Cursor Has Been Officially Grok-Ified",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBaU3FFZzd1eTNEbnNqdnQ0d1RfQXRvTWZZZXdCczRsNjAtVHVadXlaZVpkQWxseEF3VEEtTWg4VXdYaDF3ZmI0TjhxeTRhZ1FyaGdEbndGN0lydkw0bEpyMS1FR19HQlFvLVJ5VTk4VGJwd084V0U0X1ZBdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "css-text-box-property-removes-vertical-lead-above-capital-le",
+      "section": "development",
+      "team": "both",
+      "featured": true,
+      "title": "CSS text-box property removes vertical lead above capital letters",
+      "summary": "The upcoming CSS text-box property enables web developers to trim the extra space embedded above capital letters in digital typography. Historically inherited from physical metal type lead blocks, this inline spacing can now be truncated directly in CSS.",
+      "why": "Aligning text containers flush to visual containers previously required negative margins or fragile padding math.",
+      "forTeam": "Front-end developers should test text-box on heading components in design systems to ensure tight pixel alignment.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "carmenansio.com",
+          "url": "https://www.carmenansio.com/articles/text-box-trim/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on carmenansio.com",
+          "url": "https://www.carmenansio.com/articles/text-box-trim/"
+        }
+      ]
+    },
+    {
+      "id": "generating-animated-videos-directly-with-claude-code",
+      "section": "experiment",
+      "team": "both",
+      "featured": true,
+      "title": "Generating animated videos directly with Claude Code",
+      "summary": "Developers are using Claude Code to generate scripted motion graphic videos and vector animations instead of using traditional video editing tools like After Effects. The text-driven code execution creates clean rendering loops directly from prompts.",
+      "why": "Product design teams can quickly produce UI interaction demos and web motion graphic assets without opening complex video software.",
+      "forTeam": "Designers should test asking Claude Code to render a simple micro-interaction web animation using SVG or canvas script today.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFk3d19GNGFUMUpEX1ppTklLX0JfU0lPVERXOVlnbXNSVXRVOTJzelBncmoxRXFLc3BvdExoTWpIZUhYXzI1dUt1dF85OGlKUGJnRlF3bEtMaXdwSC15Zk1HZDFuX3plWXVkOWtBdFhpX19VX2pJWE56TjE2SWd1alhlSTE2a0Y2eExjVDBQcFdyUXFFbzV0Zks0WDJ4RFRaVEpZODFubEZIVmp5?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFk3d19GNGFUMUpEX1ppTklLX0JfU0lPVERXOVlnbXNSVXRVOTJzelBncmoxRXFLc3BvdExoTWpIZUhYXzI1dUt1dF85OGlKUGJnRlF3bEtMaXdwSC15Zk1HZDFuX3plWXVkOWtBdFhpX19VX2pJWE56TjE2SWd1alhlSTE2a0Y2eExjVDBQcFdyUXFFbzV0Zks0WDJ4RFRaVEpZODFubEZIVmp5?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "designing-user-interfaces-when-backend-data-dictates-layout",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing user interfaces when backend data dictates layout",
+      "summary": "Dynamic data structures require interfaces to adapt intelligently rather than relying on rigid static component grids. Designers must create responsive layout systems that accommodate unexpected data sizes and missing fields cleanly.",
+      "why": "SaaS dashboards and multi-tenant platforms frequently break when real client data deviates from Figma wireframes.",
+      "forTeam": "Designers should specify zero-state and maximum-length boundary conditions for all data-driven dashboard widgets.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@charitywachira.ux/designing-ui-when-the-data-decides-0a27c8b61453?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "candera-releases-figma-plugin-for-embedded-hmi-visual-develo",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Candera releases Figma plugin for embedded HMI visual development",
+      "summary": "Candera has launched a dedicated Figma plugin designed to streamline human-machine interface (HMI) creation. The tool bridges product design files directly with embedded display systems.",
+      "why": "Translating complex UI screens into specialized embedded UI frameworks often results in manual visual recreation.",
+      "forTeam": "Designers working on IoT, automotive, or hardware-connected interfaces can export Figma layouts directly into Candera tooling.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV25jNFlEOUFlWGxmLWl4TTVSOVIwcDM3ejZPTkZ4dXM0aUNOMmhXLTU4TGFNLW81QlB3dTRLT0Q4eGI0UWIyNlA4a2hJa1J4U0UyVVlaTEF5R1R5X2t6d0txRHJWRVNLRzg5R2J1Vmd4OWIxdkdqeUZhNklTcDk2ZWlRdVF3dGFuTDhwOU9LSUxSSkI5S29aMFVjaVZPWEVtNTVXS0VBTUFwVnFwd2s1WUw0OHFrWUl3R09hWEVkNk0tbUZEbWZxdVpYdnFUUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "addressing-ui-friction-points-between-figma-files-and-flutte",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Addressing UI friction points between Figma files and Flutter code",
+      "summary": "Converting visual vector mocks into mobile application layouts requires aligning Figma component constraints with Flutter layout widgets. Discrepancies usually stem from misconfigured auto-layout padding, flex box rules, and font line heights.",
+      "why": "Design handoffs fail when mobile developers have to guess responsiveness behaviors missing from static screens.",
+      "forTeam": "Designers and mobile developers should audit shared layout primitive rules before building new Flutter app screens.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "aashikbasnet.medium.com",
+          "url": "https://aashikbasnet.medium.com/from-figma-to-flutter-common-ui-implementation-mistakes-f2d5366b0341?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "presenting-design-rationale-to-prevent-live-meeting-redesign",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Presenting design rationale to prevent live meeting redesigns",
+      "summary": "Presenting raw interface screens invites stakeholders to focus on surface visuals rather than underlying decisions. Frame discussions around solved business logic, context, and user needs to keep review sessions focused.",
+      "why": "Client reviews often degrade into ad-hoc layout tweaks when design intent isn't explicitly articulated up front.",
+      "forTeam": "Designers should structure design presentations around problem statements and user goal trade-offs rather than screen walkthroughs.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/how-to-present-a-design-to-stakeholders-so-it-doesnt-get-redesigned-in-the-meeting-5212ed1fed38?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "addressing-cognitive-accessibility-needs-in-consumer-interfa",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Addressing cognitive accessibility needs in consumer interfaces",
+      "summary": "Consumer smart TVs and digital interfaces prioritize visual sensory features while neglecting cognitive guardrails and input protections. Without explicit restriction modes, interface complexity can create friction for users with sight loss or cognitive decline.",
+      "why": "Accessibility in client apps must expand beyond basic contrast ratios to include simplified navigation modes and accidental input guardrails.",
+      "forTeam": "UI designers should propose simplified interaction modes and focus traps for health and smart home interfaces.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-consumer-tvs-need-guided-access-dementia-sight-loss-and-the-hidden-cost-of-hotel-mode-79850ea00394?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "onboarding-users-to-conversational-ai-without-blank-prompt-s",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Onboarding users to conversational AI without blank prompt syndrome",
+      "summary": "Relying solely on an empty chat input prompt leaves users unsure of system capabilities. Combining structured preliminary questions with conversational interfaces improves user engagement and trust during onboarding.",
+      "why": "AI features in client apps fail to retain users when the entry point provides zero visual guidance.",
+      "forTeam": "Designers should replace blank initial AI prompt inputs with recommended action chips and guided starter questions.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/ask-first-then-chat-7d185cce8a9f?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "mother-design-crafts-refillable-glass-packaging-system-for-r",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Mother Design crafts refillable glass packaging system for Rollr",
+      "summary": "Mother Design developed a visual identity and packaging structure for Rollr that replaces single-use containers with fluted glass vessels and gemstone roller heads. Refillable sachets provide sustainable product replenishment.",
+      "why": "Physical packaging design strategies increasingly influence digital branding aesthetics and eco-focused product messaging.",
+      "forTeam": "Brand designers should study tactile material transitions when building visual identity packages for consumer physical products.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/rollr-refillable-deodorant-packaging-design-mother-design/"
+        }
+      ]
+    },
+    {
+      "id": "archive-for-space-employs-multi-layered-architectural-layout",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Archive for Space employs multi-layered architectural layout for web",
+      "summary": "Design studios Querida and APN created a web experience structured like architectural floor plans. Adjacent layers remain faintly visible behind active views rather than hiding content behind standard opaque page transitions.",
+      "why": "Spatial stacking and semi-transparent visual layering offer alternatives to flat single-page portfolio designs.",
+      "forTeam": "Web designers can incorporate low-opacity background visual layering in high-end client brand sites.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/archive-space-querida-apn-layered-web-design/"
+        }
+      ]
+    },
+    {
+      "id": "fintech-interface-patterns-that-establish-immediate-user-tru",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Fintech interface patterns that establish immediate user trust",
+      "summary": "Fintech products like Broex, Fintarget, and KEM rely on clear feedback loops, transparent transaction states, and visual precision to build trust. Reducing ambiguity in financial data displays directly reduces user drop-off.",
+      "why": "Fintech clients expect high-converting interfaces that feel secure without cluttering critical user flows.",
+      "forTeam": "UI designers should incorporate immediate status indicators and explicit verification steps across all payment screens.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "dribbble.com",
+          "url": "https://dribbble.com/stories/2026/11/30/fintech-app-design-case-studies"
+        }
+      ]
+    },
+    {
+      "id": "evolving-brand-identities-for-ai-platforms-one-year-post-lau",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Evolving brand identities for AI platforms one year post-launch",
+      "summary": "Solvd updated its brand design system one year after its initial rebrand to accommodate maturing product features. The refreshed identity balances futuristic tech visual cues with grounded design patterns.",
+      "why": "AI startup brands often outgrow initial tech-heavy visual tropes as their feature sets settle into enterprise products.",
+      "forTeam": "Brand designers should review early-stage client visual systems after one year to replace placeholder trends with scalable assets.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "dribbble.com",
+          "url": "https://dribbble.com/stories/2026/11/30/brand-design-for-ai-evolving-solvds-identity-one-year-after-its-rebrand"
+        }
+      ]
+    },
+    {
+      "id": "controlling-multiple-web-carousels-with-css-timeline-scope",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Controlling multiple web carousels with CSS timeline-scope",
+      "summary": "The CSS timeline-scope property lets a single scroll or view timeline drive animations across descendant and sibling elements. Developers can sync multiple independent carousel containers without writing custom JavaScript scroll handlers.",
+      "why": "Scroll-driven UI animations become lighter and more performant when delegated entirely to browser CSS layout engines.",
+      "forTeam": "Front-end developers should test timeline-scope on multi-card carousel components to remove JS scroll event listeners.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/"
+        }
+      ]
+    },
+    {
+      "id": "best-practices-for-typing-css-custom-properties-with-propert",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Best practices for typing CSS custom properties with @property",
+      "summary": "Explicitly declaring types for CSS variables using @property enables browser type-checking, default fallback values, and smooth CSS keyframe transitions. However, registering properties improperly can introduce unexpected inheritance behavior.",
+      "why": "Typed custom properties unlock CSS animations on variable values like colors and angles that were previously un-animatable.",
+      "forTeam": "Developers should register custom property types for animated variables while verifying syntax inheritance flags.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-board-supports-custom-backend-integrations",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Board supports custom backend integrations",
+      "summary": "Vercel has added support for bring-your-own-backend configurations within Vercel Board. Teams can now connect custom data infrastructure directly while utilizing Vercel frontend management tools.",
+      "why": "Frontend developers can connect agency web applications to custom client API setups without altering hosting workflows.",
+      "forTeam": "Developers should evaluate connecting existing client API endpoints to Vercel Board for upcoming SaaS builds.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/bring-your-own-backend-for-vercel-board"
+        }
+      ]
+    },
+    {
+      "id": "ui-sdk-provides-behavior-components-for-ai-generated-interfa",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "UI SDK provides behavior components for AI-generated interfaces",
+      "summary": "UI SDK offers a specialized library of visual behaviors designed for AI agents building and navigating user interfaces. It provides standardized interaction components that agents can programmatically drive.",
+      "why": "Building web interfaces for automated agent manipulation requires predictable accessibility trees and UI states.",
+      "forTeam": "Front-end engineers should inspect UI SDK component contracts when building agent-interactive web apps.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "ui-sdk.dev",
+          "url": "https://ui-sdk.dev/"
+        }
+      ]
+    },
+    {
+      "id": "modern-javascript-updates-and-core-practices-with-mat-marqui",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Modern JavaScript updates and core practices with Mat Marquis",
+      "summary": "Author Mat Marquis discusses major updates to the JavaScript ecosystem and modern execution standards. The Q&A highlights shifting patterns in client-side code and browser API integrations.",
+      "why": "Keeping agency JavaScript standards updated prevents technical debt across React, Next.js, and web application builds.",
+      "forTeam": "Developers should review modern vanilla JS features to simplify front-end client dependencies.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/another-q-and-a-with-javascript-for-everyone-author-mat-marquis/?ref=main-rss-feed"
+        }
+      ]
+    },
+    {
+      "id": "quill400-desktop-image-viewer-highlights-high-performance-c-",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Quill400 desktop image viewer highlights high-performance C++ UI",
+      "summary": "Quill400 released an open-source Windows desktop image viewer featuring fast photo browsing, basic editing, folder management, and media playback. Built in C++, it focuses on minimal latency and smooth desktop UI rendering.",
+      "why": "Studying native desktop media tools provides insights into responsive UI rendering, file management, and hardware acceleration.",
+      "forTeam": "Developers building cross-platform desktop UI tools can examine Quill400's rendering loop and layout management.",
+      "published": "2026-11-27",
+      "buzz": "2.0k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Quill400/windows-image-viewer"
+        }
+      ]
+    },
+    {
+      "id": "pstack-claude-ports-cursor-skill-stack-to-claude-code-and-co",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "pstack-claude ports Cursor skill stack to Claude Code and Copilot",
+      "summary": "The pstack-claude project translates Cursor agent workflow primitives for use with Claude Code, GitHub Copilot, Codex, and other AI coding harnesses. It standardizes rules and contextual prompts across different AI CLI tools.",
+      "why": "Agency developers using multiple AI coding assistants can maintain consistent project rules and linting behaviors across harnesses.",
+      "forTeam": "Developers should test pstack-claude to sync prompt skills between Cursor and Claude Code CLI environments.",
+      "published": "2026-12-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/michael-denyer/pstack-claude"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-for-jetbrains-adds-automated-workflows-and-mo",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot for JetBrains adds automated workflows and model options",
+      "summary": "GitHub Copilot's plugin for JetBrains IDEs has been updated with expanded model choices, automated execution features, and improved change review interfaces. Chat session reliability and settings navigation have also been updated.",
+      "why": "Improved code review UI and model selection inside JetBrains tools streamline dev team coding workflows.",
+      "forTeam": "Developers using JetBrains should update the Copilot plugin and test the expanded multi-model chat interface.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-deprecates-claude-opus-4-8-fast-model-option",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot deprecates Claude Opus 4.8 fast model option",
+      "summary": "GitHub has officially deprecated Claude Opus 4.8 (fast) across all Copilot experiences, including Copilot Chat, inline edits, and agent modes. Workflows referencing this model variant must transition to active alternative models.",
+      "why": "Automated scripts or agent setups relying on Opus 4.8 (fast) within GitHub Copilot will fail if not updated.",
+      "forTeam": "Developers should review Copilot settings in their IDEs to switch default models to active alternatives.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026"
+        }
+      ]
+    },
+    {
+      "id": "amazon-introduces-quick-ai-agents-for-docs-sheets-and-slides",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Amazon introduces Quick AI agents for Docs, Sheets, and Slides",
+      "summary": "AWS launched AI-native productivity tools for documents, spreadsheets, and presentations, featuring embedded agents named Quick. The agents play an active role in drafting, editing, and data manipulation.",
+      "why": "Native AI document workflows challenge traditional office suites and establish new visual patterns for collaborative AI editing.",
+      "forTeam": "Product designers should examine Quick's agent interaction cues for inspiration when designing AI-assisted workspace tools.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Product Hunt",
+          "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-shifts-product-focus-from-full-ai-agents-to-modula",
+      "section": "trends",
+      "team": "dev",
+      "featured": false,
+      "title": "Anthropic shifts product focus from full AI agents to modular skills",
+      "summary": "Industry analysis highlights a strategic pivot away from monolithic autonomous AI agents toward modular, task-specific AI skills. Building focused skill bundles provides higher reliability and lower failure rates than open-ended agents.",
+      "why": "Designing client AI architectures as modular skills rather than autonomous bots improves output quality and user control.",
+      "forTeam": "Developers should structure client LLM integrations into single-task skills rather than autonomous open-ended loops.",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "uxplanet.org",
+          "url": "https://uxplanet.org/anthropic-just-killed-ai-agents-becf2631dce8?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    },
+    {
+      "id": "a-visual-reference-guide-to-ai-agent-harness-architectures",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "A visual reference guide to AI agent harness architectures",
+      "summary": "A new architectural reference maps out how AI agent harnesses manage context windows, tool calling, execution loops, and error recovery. The visual guide breaks down structural differences between lightweight CLI harnesses and complex agent frameworks.",
+      "why": "Understanding harness design helps developers build reliable custom LLM agents and multi-tenant AI tools for clients.",
+      "forTeam": "AI developers should review the harness guide when designing state persistence and context routing for agent systems.",
+      "published": "2026-11-30",
+      "buzz": "320 points on Hacker News",
+      "sources": [
+        {
+          "name": "newsletter.maartengrootendorst.com",
+          "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (56 comments)",
+          "url": "https://news.ycombinator.com/item?id=50702171"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-grok-build",
+      "name": "Grok Build",
+      "kind": "ai",
+      "team": "both",
+      "rating": 9,
+      "text": "The rebranded Cursor IDE featuring faster interface response times and integrated AI agent workflows.",
+      "for": "Developers and designers building code using AI agents.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE5RUnJaR1J3SnA1d0Y5TktxWXplUldQdkhLaExUUWdrcTFqaDRTUDFfS25HU0RCYkpMWHZqRm9CdEVkTDVPYlhldE9oYkh6OWhXa3JyQkw3bThsVmdTempZOTlvbjE4dWlUUFZtbUJubHo1X0h5OHlHQmxvMGNWc1FsN2F2UFViLWdPUjU4SkVJQlljdklja3hBX05sUQ?oc=5"
+    },
+    {
+      "id": "tool-pstack-claude",
+      "name": "pstack-claude",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Ports opinionated Cursor skill stacks into primitives compatible with Claude Code, Codex, and Copilot.",
+      "for": "Developers using Claude Code or Copilot who want structured agent workflows.",
+      "url": "https://github.com/michael-denyer/pstack-claude"
+    },
+    {
+      "id": "tool-aulopolis-2-0",
+      "name": "Aulopolis 2.0",
+      "kind": "ai",
+      "team": "design",
+      "rating": 7,
+      "text": "Converts text ideas directly into interactive web presentations using AI.",
+      "for": "Designers creating quick interactive client pitches and web prototypes.",
+      "url": "https://www.producthunt.com/products/aulopolis-slides"
+    },
+    {
+      "id": "tool-github-copilot-for-jetbrains",
+      "name": "GitHub Copilot for JetBrains",
+      "kind": "ai",
+      "team": "dev",
+      "rating": 8,
+      "text": "Updated JetBrains extension introducing automated workflows, expanded model selection, and detailed change reviews.",
+      "for": "Developers working on desktop and Web UI in JetBrains IDEs.",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains"
+    },
+    {
+      "id": "tool-edgeever",
+      "name": "EdgeEver",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "AI-native note-taking workspace with web clipper, MCP integration, mind maps, and diagrams.",
+      "for": "Designers and developers organizing product requirements and research.",
+      "url": "https://github.com/tianma-if/edgeever"
+    }
+  ]
+}

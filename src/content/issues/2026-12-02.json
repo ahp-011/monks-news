@@ -1,0 +1,408 @@
+{
+  "number": 7,
+  "date": "2026-12-02",
+  "mode": "links",
+  "headline": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "dontMiss": [],
+  "brief": [
+    {
+      "story": "alesha-pro-llm-asm-qwen3-0-6b-inference-12-kb-bare-metal-boo",
+      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and….",
+      "text": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM…"
+    },
+    {
+      "story": "nexu-io-opengame-the-super-game-agent-ship-your-first-100k-g",
+      "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity &….",
+      "text": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…"
+    },
+    {
+      "story": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography.",
+      "text": "From Hacker News."
+    },
+    {
+      "story": "crowdgpt-a-collaboratively-trained-ai",
+      "title": "CrowdGPT – A Collaboratively Trained AI.",
+      "text": "From Hacker News."
+    },
+    {
+      "story": "spacex-renames-cursor-as-grok-build-with-a-3x-faster-agent-w",
+      "title": "SpaceX renames Cursor as Grok Build with a 3x faster agent window.",
+      "text": "From The Next Web."
+    }
+  ],
+  "stories": [
+    {
+      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "published": "2026-12-01",
+      "buzz": "781 points on Hacker News",
+      "sources": [
+        {
+          "name": "cirg.org",
+          "url": "https://cirg.org/statements/1/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (423 comments)",
+          "url": "https://news.ycombinator.com/item?id=50707834"
+        }
+      ]
+    },
+    {
+      "id": "crowdgpt-a-collaboratively-trained-ai",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "summary": "CrowdGPT – A Collaboratively Trained AI",
+      "published": "2026-12-01",
+      "buzz": "575 points on Hacker News",
+      "sources": [
+        {
+          "name": "crowdgpt.net",
+          "url": "https://www.crowdgpt.net/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (231 comments)",
+          "url": "https://news.ycombinator.com/item?id=50705136"
+        }
+      ]
+    },
+    {
+      "id": "spacex-renames-cursor-as-grok-build-with-a-3x-faster-agent-w",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "SpaceX renames Cursor as Grok Build with a 3x faster agent window",
+      "summary": "SpaceX renames Cursor as Grok Build with a 3x faster agent window",
+      "published": "2026-12-02",
+      "buzz": "Covered by 3 outlets today",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3hBYmZNYkdMTDJFSlBKcEhfOXV2a25sYjVFN1hOdEZtbHVGVFZ1VzRMZkU1a0JZT2lFSFlKMmJLbFJNYVNoYm1jbEVFaEx1aGpHQk5Cek9yNXBBbU9IVk9hS2dsQXk5QVFaRXVRSmVZNkh5aDR2dWpxMXloWEV2Zg?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Technology Org",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5"
+        },
+        {
+          "name": "Also covered by jawlah.co",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1jRXY3YXZSbW9HX0U2dDJTbVU0VWFEaUw5dGoxYXFtaXh5UlV5QWhBaFRvQ1RjcElnSzJUWlFtVQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "alesha-pro-llm-asm-qwen3-0-6b-inference-12-kb-bare-metal-boo",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer…",
+      "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (Assembly). Topics: assembly, avx2, bare-metal, llm, machine-learning, nasm",
+      "published": "2026-12-01",
+      "buzz": "4.5k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/alesha-pro/llm.asm"
+        }
+      ]
+    },
+    {
+      "id": "nexu-io-opengame-the-super-game-agent-ship-your-first-100k-g",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents…",
+      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).…",
+      "published": "2026-12-01",
+      "buzz": "4.5k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/nexu-io/opengame"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-suspended-us-in-the-most-critical-time-of-the-year",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic suspended us in the most critical time of the year",
+      "summary": "Anthropic suspended us in the most critical time of the year",
+      "published": "2026-12-01",
+      "buzz": "273 points on Hacker News",
+      "sources": [
+        {
+          "name": "weli.dev",
+          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (201 comments)",
+          "url": "https://news.ycombinator.com/item?id=50716345"
+        }
+      ]
+    },
+    {
+      "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust'",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261201/p39#a261201p39"
+        }
+      ]
+    },
+    {
+      "id": "ask-family-link-makes-managing-parental-controls-easier",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Ask Family Link makes managing parental controls easier",
+      "summary": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "Gemini",
+          "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+        }
+      ]
+    },
+    {
+      "id": "australia-is-one-of-figma-s-most-collaborative-and-ai-forwar",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
+      "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-egress-firewall-is-available-in-private-beta",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Egress Firewall is available in private beta",
+      "summary": "Vercel Egress Firewall is available in private beta",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+        }
+      ]
+    },
+    {
+      "id": "hkuds-cli-anything",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "HKUDS/CLI-Anything",
+      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ https://clianything.cc/ CLI-Anything: Making ALL Software Agent-Native Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install — browse, install, and manage all…",
+      "published": "2026-12-02",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/HKUDS/CLI-Anything"
+        }
+      ]
+    },
+    {
+      "id": "gift-guide-the-outdoor-enthusiast-edit",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Gift Guide: The Outdoor Enthusiast Edit",
+      "summary": "Trading pixel grids for backcountry ridges should never mean accepting hideous tactical gear. Here is our edit of trail objects that respect good design. Disclosure: Abduzeedo is reader-supported. Whe...",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/gift-guide-outdoor-enthusiast-edit/"
+        }
+      ]
+    },
+    {
+      "id": "make-three-postcards-lift-off-the-table",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Make three postcards lift off the table",
+      "summary": "Three postcards from summer look printed flat on the table. Continue reading on Medium »",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/make-three-postcards-lift-off-the-table-5a07c337ef82?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "alpha",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "alpha()",
+      "summary": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/almanac/functions/a/alpha/"
+        }
+      ]
+    },
+    {
+      "id": "abstract-class-nedir",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Abstract class nedir ?",
+      "summary": "Abstract class (soyut s&#x131;n&#x131;f), ba&#x15F;ka s&#x131;n&#x131;flara temel olmas&#x131; i&#xE7;in tan&#x131;mlan&#x131;r. Ortak kodu bir kez yazman&#x131; ve baz&#x131; i&#x15F;lerin nas&#x131;l yap&#x131;laca&#x11F;&#x131;n&#x131;&#x2026; Continue reading on Medium »",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@hedaguler25/abstract-class-nedir-c3c4dcc0f07a?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "building-a-board-game",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Building a Board Game",
+      "summary": "The holiday season is upon us! Nearly 5 years ago, I opened one of my holiday presents, The &#x201C;Foundation of Board Game Mechanics: A&#x2026; Continue reading on Medium »",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@sam.r.bobo/building-a-board-game-805b38efa67c?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "studio-dumbar-unveils-aithyra-brand-identity",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio Dumbar Unveils Aithyra Brand Identity",
+      "summary": "Studio Dumbar built the Aithyra brand identity from modular Elementaries, a poetic DNA that turns lab research into type and motion. Aithyra is a European research institute deploying AI to advance bi...",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/studio-dumbar-unveils-aithyra-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "fate-likes-repetitions-turning-borges-into-short-archive-fil",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
+      "summary": "An exercise in giving Borges's voice the images its words lead to, and what it taught me about friction.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/"
+        }
+      ]
+    },
+    {
+      "id": "building-a-personal-cross-browser-testing-checklist-from-har",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
+        }
+      ]
+    },
+    {
+      "id": "just-a-designer-marijana-pavlinic-on-brand-code-and-the-thin",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "Just a Designer: Marijana Pavlinić on Brand, Code and the Things She Collects",
+      "summary": "Vercel brand designer Marijana Pavlinić on code as one more tool, turning a brand’s instincts into a system, and why she would rather just be called a designer.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/01/marijana-pavlinic-just-a-designer/"
+        }
+      ]
+    },
+    {
+      "id": "a-little-magic-in-december-s-hustle-2026-wallpapers-edition",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+      "published": "2026-11-30",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
+        }
+      ]
+    }
+  ],
+  "tools": []
+}

@@ -241,6 +241,33 @@ async function writeWithGemini(cands) {
 }
 
 // ---------------------------------------------------------------- 3. assemble (shared by AI and fallback)
+// Some models answer in all lower case ("vercel ci now supports github"). Restore sentence case, taking the
+// casing of names (CSS, GitHub, Next.js, Vercel) from the story's own text.
+function sentenceCase(title, ...refs) {
+  if (!title || !/^[^A-Za-z]*[a-z]/.test(title)) return title; // already starts with a capital: leave the model's casing alone
+  const cased = new Map();
+  for (const ref of refs.filter(Boolean)) {
+    const words = ref.split(/\s+/);
+    const titleCase = words.filter((w) => /^[A-Z]/.test(w)).length > words.length * 0.6; // a headline in Title Case
+    words.forEach((w, i) => {
+      for (const bare of w.replace(/^[^\w]+|[^\w.+#]+$/g, '').replace(/\.$/, '').replace(/'s$/, '').split('-')) {
+        if (!/[A-Z]/.test(bare)) continue;
+        const inner = /[A-Z]/.test(bare.slice(1));
+        const startOfSentence = i === 0 || /[.!?:]$/.test(words[i - 1]);
+        if (inner || (!titleCase && !startOfSentence)) cased.set(bare.toLowerCase(), bare);
+      }
+    });
+  }
+  const fix = (t) => (cased.has(t.toLowerCase()) && t === t.toLowerCase() ? cased.get(t.toLowerCase()) : t);
+  const out = title.split(/(\s+)/).map((w) => {
+    const m = w.match(/^([^\w]*)([\w.+#-]*?)([^\w]*)$/);
+    if (!m) return w;
+    const core = cased.has(m[2]) ? cased.get(m[2]) : m[2].split('-').map(fix).join('-');
+    return m[1] + core + m[3];
+  }).join('');
+  return out.replace(/^([^A-Za-z]*)([a-z])/, (_, p, c) => p + c.toUpperCase());
+}
+
 function assemble(draft, cands, number, mode) {
   const byCid = new Map(cands.map((c) => [c.cid, c]));
   const ids = new Set();
@@ -263,7 +290,7 @@ function assemble(draft, cands, number, mode) {
     for (const d of s.deeper ?? []) { const x = byCid.get(d); if (x && x.url !== c.url && deeper.length < 3) deeper.push({ name: `${x.source}: ${cut(x.title, 70)}`, url: x.url }); }
     stories.push({
       id: uid(s.title || c.title), section, team: TEAMS.includes(s.team) ? s.team : c.team, featured: !!s.featured,
-      title: cut(strip(s.title || c.title), 120), summary: strip(s.summary || c.desc || c.title),
+      title: cut(sentenceCase(strip(s.title || c.title), s.summary, c.title, c.desc), 120), summary: strip(s.summary || c.desc || c.title),
       ...(s.why ? { why: strip(s.why) } : {}), ...(forTeam ? { forTeam } : {}),
       published: dhaka(Math.min(c.date, now)), ...(c.scoreLabel ? { buzz: c.scoreLabel } : {}),
       sources: [{ name: c.kind === 'repo' ? 'GitHub' : c.official ? c.source : host(c.url), url: c.url }],
@@ -285,7 +312,7 @@ function assemble(draft, cands, number, mode) {
   for (const s of stories.filter((x) => x.featured)) if (!s.deeper?.length) s.deeper = [{ name: `Read the full story on ${s.sources[0].name}`, url: s.sources[0].url }];
 
   const cidToId = new Map(stories.map((s) => [s._cid, s.id]));
-  let brief = (draft.brief ?? []).filter((b) => cidToId.has(b.cid)).slice(0, 5).map((b) => ({ story: cidToId.get(b.cid), title: strip(b.title), text: strip(b.text) }));
+  let brief = (draft.brief ?? []).filter((b) => cidToId.has(b.cid)).slice(0, 5).map((b) => ({ story: cidToId.get(b.cid), title: sentenceCase(strip(b.title), b.text, byCid.get(b.cid)?.title, byCid.get(b.cid)?.desc), text: strip(b.text) }));
   for (const s of stories) {
     if (brief.length >= 5) break;
     if (!brief.some((b) => b.story === s.id)) brief.push({ story: s.id, title: s.title.replace(/[.!?]?$/, '.'), text: cut(s.summary, 160) });

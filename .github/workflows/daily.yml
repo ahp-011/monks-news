@@ -72,13 +72,13 @@ jobs:
       # The morning email: only when this run published a new issue, and only once the
       # sender's login is saved as secrets (MAIL_APP_PASSWORD, MAIL_TO).
       - name: Record the paper flip for the email
-        if: steps.publish.outputs.date != '' && env.HAS_MAIL == 'true'
+        if: steps.publish.outputs.date != '' && env.HAS_MAIL == 'true' && !inputs.force
         run: |
           npx playwright install --with-deps chromium
           node scripts/email/flip.cjs --date ${{ steps.publish.outputs.date }} --out email-out/flip.gif
 
       - name: Send the morning email
-        if: steps.publish.outputs.date != '' && env.HAS_MAIL == 'true'
+        if: steps.publish.outputs.date != '' && env.HAS_MAIL == 'true' && !inputs.force
         env:
           MAIL_FROM: ${{ vars.MAIL_FROM || 'aman@designmonks.co' }}
           MAIL_APP_PASSWORD: ${{ secrets.MAIL_APP_PASSWORD }}

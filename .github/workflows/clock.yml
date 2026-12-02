@@ -3,6 +3,7 @@ name: Morning clock
 # GitHub's cron starts scheduled runs hours late, so this workflow is the alarm clock.
 # Each run waits (up to ~5h40m) inside a running job, so it wakes up on time, then:
 #   1. if it is 06:00 Dhaka or later and today's issue is not published, starts "Daily issue";
+#      if it was published links-only (the AI was down), asks for an AI rewrite (until 22:00);
 #   2. starts the next "Morning clock" run, so one clock is always waiting.
 # The repo is public, so these runner minutes are free. The schedule below only restarts
 # the clock if the chain ever breaks; a newer clock run replaces an older one.
@@ -36,11 +37,16 @@ jobs:
             today=$(TZ=Asia/Dhaka date +%F); hour=$(TZ=Asia/Dhaka date +%-H)
             busy=$(gh run list --repo "$REPO" --workflow daily.yml --json status --jq '[.[]|select(.status!="completed")]|length' -L 5 2>/dev/null || echo 0)
             if [ "$busy" != 0 ]; then echo "A daily run is already going."; return; fi
-            if [ "$hour" -ge 6 ] && ! gh api "repos/$REPO/contents/src/content/issues/$today.json" --silent 2>/dev/null; then
+            [ "$hour" -ge 6 ] || { echo "Before 06:00 Dhaka."; return; }
+            mode=$(gh api "repos/$REPO/contents/src/content/issues/$today.json" --jq '.content' 2>/dev/null | base64 -d 2>/dev/null | jq -r '.mode // "ai"' 2>/dev/null)
+            if [ -z "$mode" ]; then
               echo "No issue for $today yet: starting Daily issue."
               gh workflow run daily.yml --repo "$REPO" --ref main
+            elif [ "$mode" = links ] && [ "$hour" -lt 22 ]; then
+              echo "Today's issue is links-only (the AI was down): rewriting it with the AI."
+              gh workflow run daily.yml --repo "$REPO" --ref main -f force=true
             else
-              echo "Nothing to do ($today, $hour:00 Dhaka)."
+              echo "Today's issue is published ($mode)."
             fi
           }
           kick

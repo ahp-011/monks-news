@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/clock.yml']
+    paths: ['.github/workflows/clock.yml', 'scripts/daily/**']
   schedule:
     - cron: '30 */6 * * *'
 

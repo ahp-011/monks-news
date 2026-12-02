@@ -189,7 +189,10 @@ async function geminiModels(key) {
     const ver = (n) => parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || '0');
     const rank = (n) => (/flash/.test(n) && !/lite/.test(n) ? 3 : /pro/.test(n) ? 2 : /lite/.test(n) ? 1 : 0) * 100 + ver(n) * 10 - (/preview/.test(n) ? 5 : 0) - (/-\d{3,}$/.test(n) ? 1 : 0);
     ok.sort((a, b) => rank(b) - rank(a));
-    return [...new Set([...pref, ...ok])].slice(0, 5);
+    // one of each family first, so an overloaded Flash does not sink the day: best Flash, best Flash-Lite, best Pro, then the rest
+    const first = (re) => ok.find((n) => re.test(n));
+    const picks = [first(/flash(?!.*lite)/), first(/flash.*lite|lite/), first(/pro/), ...ok];
+    return [...new Set([...pref, ...picks.filter(Boolean), 'gemini-flash-latest', 'gemini-flash-lite-latest'])].slice(0, 7);
   } catch (e) {
     log('could not list Gemini models:', e.message);
     return [...pref, 'gemini-flash-latest', 'gemini-2.5-flash'];
@@ -203,30 +206,35 @@ async function writeWithGemini(cands) {
   if (!key) { log('GEMINI_API_KEY not set'); return null; }
   const lines = cands.map((c) => JSON.stringify({ cid: c.cid, source: c.source, kind: c.kind, title: c.title, text: c.desc, age_hours: Math.max(0, Math.round((now - c.date) / H)), score: c.scoreLabel || undefined, outlets: c.coverage > 1 ? c.coverage : undefined, hint: `${c.section}/${c.team}` }));
   let prompt = `${BRIEF}\n\nToday in Dhaka is ${TODAY}.\n\n${SHAPE}\n\nCandidates (one JSON object per line):\n${lines.join('\n')}`;
-  for (const model of await geminiModels(key)) {
-    for (let attempt = 1; attempt <= 3; attempt++) {
-      try {
-        log(`writing with ${model} (attempt ${attempt})`);
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
-          method: 'POST', headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.4, maxOutputTokens: 32768 } }),
-          signal: AbortSignal.timeout(240000),
-        });
-        if (r.status === 429 || r.status >= 500) { log(`${model}: HTTP ${r.status}`); await sleep(attempt * 20000); continue; }
-        if (!r.ok) { log(`${model}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`); break; }
-        const data = await r.json();
-        const raw = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') ?? '';
-        const json = JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, ''));
-        if (Array.isArray(json.stories) && json.stories.length >= 8) {
-          const n = (secs) => json.stories.filter((x) => secs.includes(x.section)).length;
-          const short = [n(['design-ux', 'branding', 'inspiration']) < 7 && 'design', n(['development']) < 5 && 'development', n(['industry', 'ai-engineering', 'tools']) < 5 && 'AI'].filter(Boolean);
-          if (!short.length || attempt === 3) { if (short.length) log(`${model}: still short on ${short.join(', ')}; using it`); return json; }
-          log(`${model}: too few ${short.join(', ')} stories; asking again`);
-          prompt = prompt.replace(/\n\nNOTE:.*$/s, '') + `\n\nNOTE: your last draft had too few ${short.join(' and ')} stories. Replace off-topic or weaker picks with ${short.join(' and ')} items from the candidates.`;
-          continue;
-        }
-        log(`${model}: too few stories (${json.stories?.length ?? 0})`);
-      } catch (e) { log(`${model}: ${e.message}`); await sleep(5000); }
+  let models = await geminiModels(key);
+  // Up to 4 rounds over the models; a busy model (429/5xx) passes to the next one at once, with a pause between rounds.
+  for (let round = 1; round <= 4 && models.length; round++) {
+    if (round > 1) { log(`all models busy; waiting ${round * 45} s before round ${round}`); await sleep(round * 45000); }
+    for (const model of [...models]) {
+      for (let ask = 1; ask <= 3; ask++) {
+        try {
+          log(`writing with ${model} (round ${round}${ask > 1 ? `, ask ${ask}` : ''})`);
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`, {
+            method: 'POST', headers: { 'content-type': 'application/json' },
+            body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', temperature: 0.4, maxOutputTokens: 32768 } }),
+            signal: AbortSignal.timeout(240000),
+          });
+          if (r.status === 429 || r.status >= 500) { log(`${model}: HTTP ${r.status}, trying the next model`); break; }
+          if (!r.ok) { log(`${model}: HTTP ${r.status} ${(await r.text()).slice(0, 200)}`); models = models.filter((m) => m !== model); break; }
+          const data = await r.json();
+          const raw = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') ?? '';
+          const json = JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, ''));
+          if (Array.isArray(json.stories) && json.stories.length >= 8) {
+            const n = (secs) => json.stories.filter((x) => secs.includes(x.section)).length;
+            const short = [n(['design-ux', 'branding', 'inspiration']) < 7 && 'design', n(['development']) < 5 && 'development', n(['industry', 'ai-engineering', 'tools']) < 5 && 'AI'].filter(Boolean);
+            if (!short.length || ask === 3) { if (short.length) log(`${model}: still short on ${short.join(', ')}; using it`); return json; }
+            log(`${model}: too few ${short.join(', ')} stories; asking again`);
+            prompt = prompt.replace(/\n\nNOTE:.*$/s, '') + `\n\nNOTE: your last draft had too few ${short.join(' and ')} stories. Replace off-topic or weaker picks with ${short.join(' and ')} items from the candidates.`;
+            continue;
+          }
+          log(`${model}: too few stories (${json.stories?.length ?? 0})`); break;
+        } catch (e) { log(`${model}: ${e.message}`); break; }
+      }
     }
   }
   return null;

@@ -343,6 +343,9 @@ function validate() {
 async function main() {
   const file = new URL(`${TODAY}.json`, ISSUES);
   if (existsSync(file) && !process.env.FORCE) { log(`issue for ${TODAY} already exists; nothing to do`); return; }
+  // A late GitHub schedule can fire after midnight Dhaka; the morning issue is made from 05:00 on, so it has the night's news.
+  const hourDhaka = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Dhaka', hour: '2-digit', hour12: false }).format(now);
+  if (hourDhaka < 5 && !process.env.FORCE && !process.env.ISSUE_DATE) { log(`too early in Dhaka (${hourDhaka}:00); the morning clock publishes at 06:00`); return; }
   const prev = readdirSync(ISSUES).filter((f) => f.endsWith('.json') && f !== `${TODAY}.json`).map((f) => JSON.parse(readFileSync(new URL(f, ISSUES), 'utf8')));
   const number = Math.max(0, ...prev.map((p) => p.number)) + 1;
   const recentUrls = new Set(prev.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3).flatMap((p) => p.stories.flatMap((s) => s.sources.map((x) => x.url))));

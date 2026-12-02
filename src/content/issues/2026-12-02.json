@@ -2,147 +2,45 @@
   "number": 7,
   "date": "2026-12-02",
   "mode": "links",
-  "headline": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+  "headline": "Anthropic suspended us in the busiest week of the year",
   "dontMiss": [],
   "brief": [
     {
-      "story": "alesha-pro-llm-asm-qwen3-0-6b-inference-12-kb-bare-metal-boo",
-      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and….",
-      "text": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM…"
+      "story": "gary23w-f-ck-data-brokers-f-ck-data-brokers-py-is-a-free-ope",
+      "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script….",
+      "text": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (Python). Topics: ccpa,…"
     },
     {
-      "story": "nexu-io-opengame-the-super-game-agent-ship-your-first-100k-g",
-      "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity &….",
-      "text": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix.…"
-    },
-    {
-      "story": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography.",
+      "story": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
+      "title": "Anthropic suspended us in the busiest week of the year.",
       "text": "From Hacker News."
     },
     {
-      "story": "crowdgpt-a-collaboratively-trained-ai",
-      "title": "CrowdGPT – A Collaboratively Trained AI.",
+      "story": "sol1560-captae-local-media-downloader-and-library-for-macos-",
+      "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a….",
+      "text": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants (Rust). Topics:…"
+    },
+    {
+      "story": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses.",
       "text": "From Hacker News."
     },
     {
-      "story": "spacex-renames-cursor-as-grok-build-with-a-3x-faster-agent-w",
-      "title": "SpaceX renames Cursor as Grok Build with a 3x faster agent window.",
-      "text": "From The Next Web."
+      "story": "squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues.",
+      "text": "From Hacker News."
     }
   ],
   "stories": [
     {
-      "id": "initial-assessment-of-anthropic-s-findings-on-lattice-crypto",
+      "id": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
       "section": "social",
       "team": "both",
       "featured": true,
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "summary": "Anthropic suspended us in the busiest week of the year",
       "published": "2026-12-01",
-      "buzz": "781 points on Hacker News",
-      "sources": [
-        {
-          "name": "cirg.org",
-          "url": "https://cirg.org/statements/1/"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Discussion on Hacker News (423 comments)",
-          "url": "https://news.ycombinator.com/item?id=50707834"
-        }
-      ]
-    },
-    {
-      "id": "crowdgpt-a-collaboratively-trained-ai",
-      "section": "social",
-      "team": "both",
-      "featured": true,
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "CrowdGPT – A Collaboratively Trained AI",
-      "published": "2026-12-01",
-      "buzz": "575 points on Hacker News",
-      "sources": [
-        {
-          "name": "crowdgpt.net",
-          "url": "https://www.crowdgpt.net/"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Discussion on Hacker News (231 comments)",
-          "url": "https://news.ycombinator.com/item?id=50705136"
-        }
-      ]
-    },
-    {
-      "id": "spacex-renames-cursor-as-grok-build-with-a-3x-faster-agent-w",
-      "section": "tools",
-      "team": "both",
-      "featured": true,
-      "title": "SpaceX renames Cursor as Grok Build with a 3x faster agent window",
-      "summary": "SpaceX renames Cursor as Grok Build with a 3x faster agent window",
-      "published": "2026-12-02",
-      "buzz": "Covered by 3 outlets today",
-      "sources": [
-        {
-          "name": "news.google.com",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNc3hBYmZNYkdMTDJFSlBKcEhfOXV2a25sYjVFN1hOdEZtbHVGVFZ1VzRMZkU1a0JZT2lFSFlKMmJLbFJNYVNoYm1jbEVFaEx1aGpHQk5Cek9yNXBBbU9IVk9hS2dsQXk5QVFaRXVRSmVZNkh5aDR2dWpxMXloWEV2Zg?oc=5"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Also covered by Technology Org",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5"
-        },
-        {
-          "name": "Also covered by jawlah.co",
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1jRXY3YXZSbW9HX0U2dDJTbVU0VWFEaUw5dGoxYXFtaXh5UlV5QWhBaFRvQ1RjcElnSzJUWlFtVQ?oc=5"
-        }
-      ]
-    },
-    {
-      "id": "alesha-pro-llm-asm-qwen3-0-6b-inference-12-kb-bare-metal-boo",
-      "section": "open-source",
-      "team": "dev",
-      "featured": false,
-      "title": "alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer…",
-      "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies. (Assembly). Topics: assembly, avx2, bare-metal, llm, machine-learning, nasm",
-      "published": "2026-12-01",
-      "buzz": "4.5k GitHub stars in its first week",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/alesha-pro/llm.asm"
-        }
-      ]
-    },
-    {
-      "id": "nexu-io-opengame-the-super-game-agent-ship-your-first-100k-g",
-      "section": "open-source",
-      "team": "dev",
-      "featured": false,
-      "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents…",
-      "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).…",
-      "published": "2026-12-01",
-      "buzz": "4.5k GitHub stars in its first week",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/nexu-io/opengame"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-suspended-us-in-the-most-critical-time-of-the-year",
-      "section": "social",
-      "team": "both",
-      "featured": false,
-      "title": "Anthropic suspended us in the most critical time of the year",
-      "summary": "Anthropic suspended us in the most critical time of the year",
-      "published": "2026-12-01",
-      "buzz": "273 points on Hacker News",
+      "buzz": "457 points on Hacker News",
       "sources": [
         {
           "name": "weli.dev",
@@ -151,29 +49,171 @@
       ],
       "deeper": [
         {
-          "name": "Discussion on Hacker News (201 comments)",
+          "name": "Discussion on Hacker News (339 comments)",
           "url": "https://news.ycombinator.com/item?id=50716345"
         }
       ]
     },
     {
-      "id": "amazon-releases-its-first-open-weight-model-ergo-to-protect-",
-      "section": "industry",
+      "id": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost",
+      "section": "social",
       "team": "both",
-      "featured": false,
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise exhaust'",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "featured": true,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "published": "2026-12-01",
+      "buzz": "361 points on Hacker News",
       "sources": [
         {
-          "name": "techcrunch.com",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          "name": "requesty.ai",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
         }
       ],
       "deeper": [
         {
-          "name": "Also covered by Techmeme",
-          "url": "https://www.techmeme.com/261201/p39#a261201p39"
+          "name": "Discussion on Hacker News (162 comments)",
+          "url": "https://news.ycombinator.com/item?id=50717029"
+        }
+      ]
+    },
+    {
+      "id": "squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "summary": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "published": "2026-12-01",
+      "buzz": "217 points on Hacker News",
+      "sources": [
+        {
+          "name": "lkml.iu.edu",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (184 comments)",
+          "url": "https://news.ycombinator.com/item?id=50713966"
+        }
+      ]
+    },
+    {
+      "id": "gary23w-f-ck-data-brokers-f-ck-data-brokers-py-is-a-free-ope",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion…",
+      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (Python). Topics: ccpa, cli, data-brokers, data-deletion, gdpr, lgpd",
+      "published": "2026-12-02",
+      "buzz": "3.8k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/gary23w/f-ck_data_brokers"
+        }
+      ]
+    },
+    {
+      "id": "sol1560-captae-local-media-downloader-and-library-for-macos-",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP…",
+      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants (Rust). Topics: browser-extension, downloader, mcp, media-library, rust, tauri",
+      "published": "2026-12-02",
+      "buzz": "1.7k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sol1560/Captae"
+        }
+      ]
+    },
+    {
+      "id": "spacex-rebrands-cursor-as-grok-build-expands-ai-coding-push",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "SpaceX Rebrands Cursor as Grok Build, expands AI coding push",
+      "summary": "SpaceX Rebrands Cursor as Grok Build, expands AI coding push",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmR6WmRRN3BkVkxUWlA3Y3daZHpoWm96a2FFeGh4c3BhUmJhdTBmVnBjUm80bkw3SGtNcndadTA3RGhaREgxdlBrdXBQa1FLdDRXdG9OZFQwRzlzOFRuVTR6a2VRYnZ3aUFTRWVHUnZDLTZSWkNWLWQyUU1UMHBvcGdSamNoeFZJQnZKbDB1dy03dHJMYnNoalhvNA?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Technology Org",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "ex-canva-trio-raise-13-3m-seed-for-ai-pricing-startup-wield",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Ex-Canva trio raise $13.3M seed for AI pricing startup Wield",
+      "summary": "Ex-Canva trio raise $13.3M seed for AI pricing startup Wield",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2pza0Exc2R0NDdRM3pJQ1p0YmhMX1ZndHR6YTFpTFJFRFlJTllYZ1N6aHJENHlVOVVJRmpYRWktM2dJUElCVGw2WkpYMHZqbU9ZRTY4UHl6bm1lbWNEVmVHbG11T1A4MlowT202Z0F6QTdlNWI1c2QwdEhoUEx1U0U1cGNwR2QyMzZicnVGeU1XemIxTGVEaw?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Business News Australia",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTFd6eWQycGtfX2FBVnY1dk1ONU95UnlKWXdHR1JPM1ZNYTVaOHYtUnRRdlZ0Z1loMEtuUURra1pabGlva1ZGeHhMYUdLN1BBM2U2c1dpR3Fjam9zanJtbF9FS3dob1FHN2hvV2pWM3pCRGEwX1dyVnhfVEhDdGxGMENYMmNaeFRQM0lRX0F6ZU1TaWp2Z2p4bVJIbi1Qa0hOUS1zZVgtdTduR0hCcU1SbENjVXQ5YUhtVUQ2U2F2VjFSZGRENVlxcldBbXJMZnVjUzlfTHpYUDdRc3pNTjhR0gHrAUFVX3lxTFBIajc3bUIybTllVHFaVHlXdG00YWZkbjA1c3FCblJlRGxYbTMzRnhwSzV1MUlJcmdlMnktd3BWTURXc3lUY1kyaUlDYXJtRFRTTkxmTzBLSGk1NFVTVnU1RS1tRkdrVEkzdkVVcjlULXVYTktwYjFFSzhhTnN6RzFhRWtsajlsdVdpYThkZktjQ3pzUWl5Q3RWOEJPRVBaUmdJdW45WVI0eTdhUi1BOW1WWHc1LUoweENNOC1fSTBMeGdjcC1Gd0RWZHVieEQ0UU9qVmpvUnVKM3dhQmRtLUJSZ0U4RXF3dzFZcGs?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "targeted-organization-model-rules-are-closing-down",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Targeted organization model rules are closing down",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-ci-now-supports-public-github-repositories",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel CI now supports public GitHub repositories",
+      "summary": "Vercel CI now supports public GitHub repositories",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories"
+        }
+      ]
+    },
+    {
+      "id": "streamlined-domain-setup-and-overview-page",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Streamlined domain setup and overview page",
+      "summary": "Streamlined domain setup and overview page",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/new-domain-pages-for-setup-traffic-and-dns"
         }
       ]
     },
@@ -193,6 +233,21 @@
       ]
     },
     {
+      "id": "openai-and-aws-expand-partnership-at-re-invent",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        }
+      ]
+    },
+    {
       "id": "australia-is-one-of-figma-s-most-collaborative-and-ai-forwar",
       "section": "design-ux",
       "team": "design",
@@ -208,138 +263,78 @@
       ]
     },
     {
-      "id": "vercel-egress-firewall-is-available-in-private-beta",
-      "section": "development",
-      "team": "dev",
-      "featured": false,
-      "title": "Vercel Egress Firewall is available in private beta",
-      "summary": "Vercel Egress Firewall is available in private beta",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "Vercel",
-          "url": "https://vercel.com/changelog/vercel-egress-firewall-is-available-in-private-beta"
-        }
-      ]
-    },
-    {
-      "id": "claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "section": "tools",
-      "team": "dev",
-      "featured": false,
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "GitHub changelog",
-          "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
-        }
-      ]
-    },
-    {
-      "id": "hkuds-cli-anything",
+      "id": "cursor-plugins",
       "section": "open-source",
       "team": "dev",
       "featured": false,
-      "title": "HKUDS/CLI-Anything",
-      "summary": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ https://clianything.cc/ CLI-Anything: Making ALL Software Agent-Native Today's Software Serves Humans👨‍💻. Tomorrow's Users will be Agents🤖. CLI-Anything: Bridging the Gap Between AI Agents and the World's Software 🌐 CLI-Hub : pip install cli-anything-hub then cli-hub install — browse, install, and manage all…",
+      "title": "cursor/plugins",
+      "summary": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) teaching Teaching Cursor Utilities Skill mapping, practice plans, and learning…",
       "published": "2026-12-02",
       "buzz": "Trending on GitHub today",
       "sources": [
         {
           "name": "GitHub",
-          "url": "https://github.com/HKUDS/CLI-Anything"
+          "url": "https://github.com/cursor/plugins"
         }
       ]
     },
     {
-      "id": "gift-guide-the-outdoor-enthusiast-edit",
-      "section": "branding",
-      "team": "design",
+      "id": "how-to-make-money-with-an-ai-coding-agent-in-2026-three-ways",
+      "section": "ai-engineering",
+      "team": "both",
       "featured": false,
-      "title": "Gift Guide: The Outdoor Enthusiast Edit",
-      "summary": "Trading pixel grids for backcountry ridges should never mean accepting hideous tactical gear. Here is our edit of trail objects that respect good design. Disclosure: Abduzeedo is reader-supported. Whe...",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "abduzeedo.com",
-          "url": "https://abduzeedo.com/gift-guide-outdoor-enthusiast-edit/"
-        }
-      ]
-    },
-    {
-      "id": "make-three-postcards-lift-off-the-table",
-      "section": "design-ux",
-      "team": "design",
-      "featured": false,
-      "title": "Make three postcards lift off the table",
-      "summary": "Three postcards from summer look printed flat on the table. Continue reading on Medium »",
+      "title": "How to make money with an AI coding agent in 2026: three ways, and what each one takes",
+      "summary": "EZO Labs runs make.fun, a competition platform where people and their AI agents earn cash rewards on coding bounties. Continue reading on Medium »",
       "published": "2026-12-02",
       "sources": [
         {
           "name": "medium.com",
-          "url": "https://medium.com/@shinojcm01/make-three-postcards-lift-off-the-table-5a07c337ef82?source=rss------ui_design-5"
+          "url": "https://medium.com/@makedotfun/how-to-make-money-with-an-ai-coding-agent-in-2026-three-ways-and-what-each-one-takes-178ac65b4cea?source=rss------vibe_coding-5"
         }
       ]
     },
     {
-      "id": "alpha",
-      "section": "development",
-      "team": "dev",
-      "featured": false,
-      "title": "alpha()",
-      "summary": "The CSS alpha() function takes a relative color and adds transparency to it. alpha() originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "css-tricks.com",
-          "url": "https://css-tricks.com/almanac/functions/a/alpha/"
-        }
-      ]
-    },
-    {
-      "id": "abstract-class-nedir",
-      "section": "ai-engineering",
-      "team": "both",
-      "featured": false,
-      "title": "Abstract class nedir ?",
-      "summary": "Abstract class (soyut s&#x131;n&#x131;f), ba&#x15F;ka s&#x131;n&#x131;flara temel olmas&#x131; i&#xE7;in tan&#x131;mlan&#x131;r. Ortak kodu bir kez yazman&#x131; ve baz&#x131; i&#x15F;lerin nas&#x131;l yap&#x131;laca&#x11F;&#x131;n&#x131;&#x2026; Continue reading on Medium »",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "medium.com",
-          "url": "https://medium.com/@hedaguler25/abstract-class-nedir-c3c4dcc0f07a?source=rss------vibe_coding-5"
-        }
-      ]
-    },
-    {
-      "id": "building-a-board-game",
-      "section": "ai-engineering",
-      "team": "both",
-      "featured": false,
-      "title": "Building a Board Game",
-      "summary": "The holiday season is upon us! Nearly 5 years ago, I opened one of my holiday presents, The &#x201C;Foundation of Board Game Mechanics: A&#x2026; Continue reading on Medium »",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "medium.com",
-          "url": "https://medium.com/@sam.r.bobo/building-a-board-game-805b38efa67c?source=rss------vibe_coding-5"
-        }
-      ]
-    },
-    {
-      "id": "studio-dumbar-unveils-aithyra-brand-identity",
+      "id": "flamengo-brand-identity-ana-couto-s-sportainment-system",
       "section": "branding",
       "team": "design",
       "featured": false,
-      "title": "Studio Dumbar Unveils Aithyra Brand Identity",
-      "summary": "Studio Dumbar built the Aithyra brand identity from modular Elementaries, a poetic DNA that turns lab research into type and motion. Aithyra is a European research institute deploying AI to advance bi...",
-      "published": "2026-12-01",
+      "title": "Flamengo Brand Identity: Ana Couto's Sportainment System",
+      "summary": "Ana Couto reimagines the Flamengo brand identity as a sportainment platform, built to carry the club beyond the 90 minutes. Flamengo is one of the biggest brands in Brazil, with more than 40 million f...",
+      "published": "2026-12-02",
       "sources": [
         {
           "name": "abduzeedo.com",
-          "url": "https://abduzeedo.com/studio-dumbar-unveils-aithyra-brand-identity/"
+          "url": "https://abduzeedo.com/flamengo-brand-identity-ana-coutos-sportainment-system/"
+        }
+      ]
+    },
+    {
+      "id": "quantum-error-correction-is-now-a-classical-systems-problem-",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Quantum Error Correction is Now a Classical Systems Problem: What can you do about it",
+      "summary": "For years, quantum news has sounded like physics, it was all about more qubits, lower gate errors, colder fridges. Recently, it starts to&#x2026; Continue reading on Medium »",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@glanzz/quantum-error-correction-is-now-a-classical-systems-problem-what-can-you-do-about-it-02a96b844ba0?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "together-s-visual-identity-for-sphere-decodes-tax-law",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Together’s Visual Identity for Sphere Decodes Tax Law",
+      "summary": "London studio Together builds Sphere’s visual identity around a 24-segment decoding device, Cambon serif type, and clear tax platform UI. Open the matte-black Annual Report 2026 binder and the first s...",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/togethers-visual-identity-sphere-decodes-tax-law/"
         }
       ]
     },
@@ -355,6 +350,21 @@
         {
           "name": "tympanus.net",
           "url": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/"
+        }
+      ]
+    },
+    {
+      "id": "creating-beveled-corners-with-corner-shape",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "summary": "The new “corner-shape” CSS property is incredibly useful, but if we really want to get the most out of it, we need to use some surprisingly-sophisticated tricks. In this post, I’ll share how I’ve used this new property to create a retro-sci-fi aesthetic with diagonal corners everywhere. 📐",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "joshwcomeau.com",
+          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
         }
       ]
     },
@@ -385,21 +395,6 @@
         {
           "name": "tympanus.net",
           "url": "https://tympanus.net/codrops/2026/12/01/marijana-pavlinic-just-a-designer/"
-        }
-      ]
-    },
-    {
-      "id": "a-little-magic-in-december-s-hustle-2026-wallpapers-edition",
-      "section": "learning",
-      "team": "both",
-      "featured": false,
-      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
-      "published": "2026-11-30",
-      "sources": [
-        {
-          "name": "smashingmagazine.com",
-          "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"
         }
       ]
     }

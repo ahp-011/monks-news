@@ -1,214 +1,118 @@
 {
   "number": 7,
   "date": "2026-12-02",
-  "mode": "links",
-  "headline": "Anthropic suspended us in the busiest week of the year",
-  "dontMiss": [],
+  "headline": "Morning Brief: CSS corner-shape, Solid 2.0, and agent design systems",
+  "dontMiss": [
+    "Test the new CSS corner-shape property to build retro-sci-fi diagonal container corners without complex pseudo-element hacks.",
+    "Inspect your AI coding agent's default component configurations to avoid shipping uniform, generic component outputs.",
+    "Review your pre-submission checklists against the latest 128 App Store and Google Play rejection patterns."
+  ],
   "brief": [
     {
-      "story": "gary23w-f-ck-data-brokers-f-ck-data-brokers-py-is-a-free-ope",
-      "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script….",
-      "text": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (Python). Topics: ccpa,…"
+      "story": "creating-beveled-corners-with-the-new-corner-shape-css-prope",
+      "title": "CSS corner-shape unlocks custom bevels.",
+      "text": "Josh W. Comeau details how the new corner-shape CSS property creates sophisticated beveled and diagonal corners natively."
     },
     {
-      "story": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
-      "title": "Anthropic suspended us in the busiest week of the year.",
-      "text": "From Hacker News."
+      "story": "solid-2-0-embraces-a-system-built-on-strict-constraints",
+      "title": "Solid 2.0 shifts focus to constraint systems.",
+      "text": "Frontend Masters highlights Solid 2.0, emphasizing that strict architectural constraints lead to cleaner reactive code."
     },
     {
-      "story": "sol1560-captae-local-media-downloader-and-library-for-macos-",
-      "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a….",
-      "text": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants (Rust). Topics:…"
+      "story": "why-every-ai-built-app-looks-the-same-and-how-to-fix-it",
+      "title": "Fixing the generic look of AI-built apps.",
+      "text": "Medium UI design insights note that changing five specific default settings in standard component kits eliminates uniform AI aesthetics."
     },
     {
-      "story": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost",
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses.",
-      "text": "From Hacker News."
+      "story": "open-playbook-tracks-app-store-compliance-and-rejection-patt",
+      "title": "New guard against mobile store rejections.",
+      "text": "A trending repository provides an open playbook of 128 documented App Store and Google Play rejection patterns."
     },
     {
-      "story": "squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues.",
-      "text": "From Hacker News."
+      "story": "astral-type-checker-ty-hits-version-1-0-for-python",
+      "title": "Astral type checker hits version 1.0.",
+      "text": "Astral's fast Python type checker, ty, reaches 1.0 with built-in Django support and major internal performance speedups."
     }
   ],
   "stories": [
     {
-      "id": "anthropic-suspended-us-in-the-busiest-week-of-the-year",
-      "section": "social",
-      "team": "both",
-      "featured": true,
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "summary": "Anthropic suspended us in the busiest week of the year",
-      "published": "2026-12-01",
-      "buzz": "457 points on Hacker News",
-      "sources": [
-        {
-          "name": "weli.dev",
-          "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Discussion on Hacker News (339 comments)",
-          "url": "https://news.ycombinator.com/item?id=50716345"
-        }
-      ]
-    },
-    {
-      "id": "claude-5-minute-prompt-cache-vs-gpt-30-minute-cache-the-cost",
-      "section": "social",
-      "team": "both",
-      "featured": true,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "published": "2026-12-01",
-      "buzz": "361 points on Hacker News",
-      "sources": [
-        {
-          "name": "requesty.ai",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Discussion on Hacker News (162 comments)",
-          "url": "https://news.ycombinator.com/item?id=50717029"
-        }
-      ]
-    },
-    {
-      "id": "squashfs-fix-a-lot-of-ai-issues-and-ai-style-issues",
-      "section": "social",
-      "team": "both",
-      "featured": true,
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "summary": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "published": "2026-12-01",
-      "buzz": "217 points on Hacker News",
-      "sources": [
-        {
-          "name": "lkml.iu.edu",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
-        }
-      ],
-      "deeper": [
-        {
-          "name": "Discussion on Hacker News (184 comments)",
-          "url": "https://news.ycombinator.com/item?id=50713966"
-        }
-      ]
-    },
-    {
-      "id": "gary23w-f-ck-data-brokers-f-ck-data-brokers-py-is-a-free-ope",
-      "section": "open-source",
+      "id": "creating-beveled-corners-with-the-new-corner-shape-css-prope",
+      "section": "development",
       "team": "dev",
-      "featured": false,
-      "title": "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion…",
-      "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. (Python). Topics: ccpa, cli, data-brokers, data-deletion, gdpr, lgpd",
-      "published": "2026-12-02",
-      "buzz": "3.8k GitHub stars in its first week",
+      "featured": true,
+      "title": "creating beveled corners with the new corner-shape css property",
+      "summary": "Josh W. Comeau explores the new corner-shape CSS property, demonstrating how developers can use it to build sophisticated retro-sci-fi aesthetics with diagonal corners everywhere. The property simplifies layout styling without relying on heavy clipping masks or nested wrapper elements.",
+      "why": "It replaces messy image assets and clip-path workarounds for modern UI geometry.",
+      "forTeam": "Try applying corner-shape on your next dashboard card component to test browser rendering.",
+      "published": "2026-12-01",
       "sources": [
         {
-          "name": "GitHub",
-          "url": "https://github.com/gary23w/f-ck_data_brokers"
-        }
-      ]
-    },
-    {
-      "id": "sol1560-captae-local-media-downloader-and-library-for-macos-",
-      "section": "open-source",
-      "team": "dev",
-      "featured": false,
-      "title": "sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP…",
-      "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants (Rust). Topics: browser-extension, downloader, mcp, media-library, rust, tauri",
-      "published": "2026-12-02",
-      "buzz": "1.7k GitHub stars in its first week",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/sol1560/Captae"
-        }
-      ]
-    },
-    {
-      "id": "spacex-rebrands-cursor-as-grok-build-expands-ai-coding-push",
-      "section": "tools",
-      "team": "both",
-      "featured": false,
-      "title": "SpaceX Rebrands Cursor as Grok Build, expands AI coding push",
-      "summary": "SpaceX Rebrands Cursor as Grok Build, expands AI coding push",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "news.google.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmR6WmRRN3BkVkxUWlA3Y3daZHpoWm96a2FFeGh4c3BhUmJhdTBmVnBjUm80bkw3SGtNcndadTA3RGhaREgxdlBrdXBQa1FLdDRXdG9OZFQwRzlzOFRuVTR6a2VRYnZ3aUFTRWVHUnZDLTZSWkNWLWQyUU1UMHBvcGdSamNoeFZJQnZKbDB1dy03dHJMYnNoalhvNA?oc=5"
+          "name": "joshwcomeau.com",
+          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
         }
       ],
       "deeper": [
         {
-          "name": "Also covered by Technology Org",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWTIwb2kxSVAyYUp5eDZncEtvb284c0FGemRfRFV1ZDN6QWp3blBZSndvbDNGWWNZNEZLb0dHLV9sWDJndTBfaWh5WFZKWWgzN0ZHU3JxRkJlckFWVGJmZW12TWZTZ1hHRHQ4ejgxV2xPdXZVRDdsYlIxbDdhS05mY2t1eGhSMkNsekFJUGNDZlNTbGpWWWpxanFmNVhwcXlWck1vVmVKdw?oc=5"
+          "name": "Read the full story on joshwcomeau.com",
+          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
         }
       ]
     },
     {
-      "id": "ex-canva-trio-raise-13-3m-seed-for-ai-pricing-startup-wield",
-      "section": "design-ux",
+      "id": "solid-2-0-embraces-a-system-built-on-strict-constraints",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "solid 2.0 embraces a system built on strict constraints",
+      "summary": "Ryan Carniato's launch post for Solid 2.0 emphasizes that what used to be considered developer experience shortcomings in reactive frameworks are now their greatest strength. A system built on strict constraints results in less code to maintain and fewer edge cases.",
+      "why": "It shifts how front-end developers structure reactive data flows in modern web apps.",
+      "forTeam": "Review your team's state management patterns against Solid 2.0's constraint-driven philosophy.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/solid-2-0-the-long-hold/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on blog.master.dev",
+          "url": "https://blog.master.dev/solid-2-0-the-long-hold/"
+        }
+      ]
+    },
+    {
+      "id": "why-every-ai-built-app-looks-the-same-and-how-to-fix-it",
+      "section": "development",
       "team": "design",
-      "featured": false,
-      "title": "Ex-Canva trio raise $13.3M seed for AI pricing startup Wield",
-      "summary": "Ex-Canva trio raise $13.3M seed for AI pricing startup Wield",
+      "featured": true,
+      "title": "why every ai-built app looks the same and how to fix it",
+      "summary": "A Medium analysis explains that identical AI-generated app interfaces stem from leaving a single component kit's default settings untouched. Adjusting five specific configuration settings breaks the predictable uniform look.",
+      "why": "Preventing generic AI aesthetics is critical for maintaining brand differentiation in client products.",
+      "forTeam": "Audit your prototyping toolkits and update default token settings to override stock AI styles.",
       "published": "2026-12-02",
       "sources": [
         {
-          "name": "news.google.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS2pza0Exc2R0NDdRM3pJQ1p0YmhMX1ZndHR6YTFpTFJFRFlJTllYZ1N6aHJENHlVOVVJRmpYRWktM2dJUElCVGw2WkpYMHZqbU9ZRTY4UHl6bm1lbWNEVmVHbG11T1A4MlowT202Z0F6QTdlNWI1c2QwdEhoUEx1U0U1cGNwR2QyMzZicnVGeU1XemIxTGVEaw?oc=5"
+          "name": "medium.com",
+          "url": "https://medium.com/@koriigami/why-every-ai-built-app-looks-the-same-and-the-five-settings-that-fix-it-9d8d25b6e177?source=rss------ui_design-5"
         }
       ],
       "deeper": [
         {
-          "name": "Also covered by Business News Australia",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTFd6eWQycGtfX2FBVnY1dk1ONU95UnlKWXdHR1JPM1ZNYTVaOHYtUnRRdlZ0Z1loMEtuUURra1pabGlva1ZGeHhMYUdLN1BBM2U2c1dpR3Fjam9zanJtbF9FS3dob1FHN2hvV2pWM3pCRGEwX1dyVnhfVEhDdGxGMENYMmNaeFRQM0lRX0F6ZU1TaWp2Z2p4bVJIbi1Qa0hOUS1zZVgtdTduR0hCcU1SbENjVXQ5YUhtVUQ2U2F2VjFSZGRENVlxcldBbXJMZnVjUzlfTHpYUDdRc3pNTjhR0gHrAUFVX3lxTFBIajc3bUIybTllVHFaVHlXdG00YWZkbjA1c3FCblJlRGxYbTMzRnhwSzV1MUlJcmdlMnktd3BWTURXc3lUY1kyaUlDYXJtRFRTTkxmTzBLSGk1NFVTVnU1RS1tRkdrVEkzdkVVcjlULXVYTktwYjFFSzhhTnN6RzFhRWtsajlsdVdpYThkZktjQ3pzUWl5Q3RWOEJPRVBaUmdJdW45WVI0eTdhUi1BOW1WWHc1LUoweENNOC1fSTBMeGdjcC1Gd0RWZHVieEQ0UU9qVmpvUnVKM3dhQmRtLUJSZ0U4RXF3dzFZcGs?oc=5"
+          "name": "Read the full story on medium.com",
+          "url": "https://medium.com/@koriigami/why-every-ai-built-app-looks-the-same-and-the-five-settings-that-fix-it-9d8d25b6e177?source=rss------ui_design-5"
         }
       ]
     },
     {
-      "id": "targeted-organization-model-rules-are-closing-down",
-      "section": "tools",
-      "team": "dev",
-      "featured": false,
-      "title": "Targeted organization model rules are closing down",
-      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "GitHub changelog",
-          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
-        }
-      ]
-    },
-    {
-      "id": "vercel-ci-now-supports-public-github-repositories",
+      "id": "vercel-rolls-out-streamlined-domain-setup-and-overview-page",
       "section": "development",
       "team": "dev",
       "featured": false,
-      "title": "Vercel CI now supports public GitHub repositories",
-      "summary": "Vercel CI now supports public GitHub repositories",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "Vercel",
-          "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories"
-        }
-      ]
-    },
-    {
-      "id": "streamlined-domain-setup-and-overview-page",
-      "section": "development",
-      "team": "dev",
-      "featured": false,
-      "title": "Streamlined domain setup and overview page",
-      "summary": "Streamlined domain setup and overview page",
+      "title": "vercel rolls out streamlined domain setup and overview page",
+      "summary": "Vercel has released a streamlined domain setup and centralized overview page to simplify project configuration. The update helps deployment managers track DNS propagation and SSL states faster.",
+      "why": "It speeds up staging and production domain handoffs for client web projects.",
+      "forTeam": "Check the new Vercel dashboard layout during your next project deployment.",
       "published": "2026-12-02",
       "sources": [
         {
@@ -218,163 +122,65 @@
       ]
     },
     {
-      "id": "ask-family-link-makes-managing-parental-controls-easier",
-      "section": "industry",
-      "team": "both",
-      "featured": false,
-      "title": "Ask Family Link makes managing parental controls easier",
-      "summary": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "Gemini",
-          "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
-        }
-      ]
-    },
-    {
-      "id": "openai-and-aws-expand-partnership-at-re-invent",
-      "section": "industry",
-      "team": "both",
-      "featured": false,
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/openai-aws-reinvent-2026"
-        }
-      ]
-    },
-    {
-      "id": "australia-is-one-of-figma-s-most-collaborative-and-ai-forwar",
-      "section": "design-ux",
-      "team": "design",
-      "featured": false,
-      "title": "Australia is one of Figma’s most collaborative and AI-forward markets",
-      "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "Figma blog",
-          "url": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/"
-        }
-      ]
-    },
-    {
-      "id": "cursor-plugins",
-      "section": "open-source",
+      "id": "vercel-ci-now-supports-public-github-repositories",
+      "section": "development",
       "team": "dev",
       "featured": false,
-      "title": "cursor/plugins",
-      "summary": "Cursor plugin specification and official plugins Cursor plugins Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own .cursor-plugin/plugin.json manifest. Plugins name Plugin Author Category description (from marketplace) teaching Teaching Cursor Utilities Skill mapping, practice plans, and learning…",
-      "published": "2026-12-02",
-      "buzz": "Trending on GitHub today",
-      "sources": [
-        {
-          "name": "GitHub",
-          "url": "https://github.com/cursor/plugins"
-        }
-      ]
-    },
-    {
-      "id": "how-to-make-money-with-an-ai-coding-agent-in-2026-three-ways",
-      "section": "ai-engineering",
-      "team": "both",
-      "featured": false,
-      "title": "How to make money with an AI coding agent in 2026: three ways, and what each one takes",
-      "summary": "EZO Labs runs make.fun, a competition platform where people and their AI agents earn cash rewards on coding bounties. Continue reading on Medium »",
+      "title": "vercel ci now supports public github repositories",
+      "summary": "Vercel CI has added support for public GitHub repositories, expanding automated build testing pipelines. Developers can now execute continuous integration checks directly within their repository workflows.",
+      "why": "It integrates automated testing closer to the code hosting environment.",
+      "forTeam": "Enable public repository CI checks on your open-source helper repos.",
       "published": "2026-12-02",
       "sources": [
         {
-          "name": "medium.com",
-          "url": "https://medium.com/@makedotfun/how-to-make-money-with-an-ai-coding-agent-in-2026-three-ways-and-what-each-one-takes-178ac65b4cea?source=rss------vibe_coding-5"
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-ci-now-supports-public-github-repositories"
         }
       ]
     },
     {
-      "id": "flamengo-brand-identity-ana-couto-s-sportainment-system",
-      "section": "branding",
-      "team": "design",
-      "featured": false,
-      "title": "Flamengo Brand Identity: Ana Couto's Sportainment System",
-      "summary": "Ana Couto reimagines the Flamengo brand identity as a sportainment platform, built to carry the club beyond the 90 minutes. Flamengo is one of the biggest brands in Brazil, with more than 40 million f...",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "abduzeedo.com",
-          "url": "https://abduzeedo.com/flamengo-brand-identity-ana-coutos-sportainment-system/"
-        }
-      ]
-    },
-    {
-      "id": "quantum-error-correction-is-now-a-classical-systems-problem-",
-      "section": "ai-engineering",
-      "team": "both",
-      "featured": false,
-      "title": "Quantum Error Correction is Now a Classical Systems Problem: What can you do about it",
-      "summary": "For years, quantum news has sounded like physics, it was all about more qubits, lower gate errors, colder fridges. Recently, it starts to&#x2026; Continue reading on Medium »",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "medium.com",
-          "url": "https://medium.com/@glanzz/quantum-error-correction-is-now-a-classical-systems-problem-what-can-you-do-about-it-02a96b844ba0?source=rss------vibe_coding-5"
-        }
-      ]
-    },
-    {
-      "id": "together-s-visual-identity-for-sphere-decodes-tax-law",
-      "section": "branding",
-      "team": "design",
-      "featured": false,
-      "title": "Together’s Visual Identity for Sphere Decodes Tax Law",
-      "summary": "London studio Together builds Sphere’s visual identity around a 24-segment decoding device, Cambon serif type, and clear tax platform UI. Open the matte-black Annual Report 2026 binder and the first s...",
-      "published": "2026-12-02",
-      "sources": [
-        {
-          "name": "abduzeedo.com",
-          "url": "https://abduzeedo.com/togethers-visual-identity-sphere-decodes-tax-law/"
-        }
-      ]
-    },
-    {
-      "id": "fate-likes-repetitions-turning-borges-into-short-archive-fil",
-      "section": "inspiration",
-      "team": "both",
-      "featured": false,
-      "title": "Fate Likes Repetitions: Turning Borges into Short Archive Films with an AI Agent",
-      "summary": "An exercise in giving Borges's voice the images its words lead to, and what it taught me about friction.",
-      "published": "2026-12-01",
-      "sources": [
-        {
-          "name": "tympanus.net",
-          "url": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/"
-        }
-      ]
-    },
-    {
-      "id": "creating-beveled-corners-with-corner-shape",
-      "section": "learning",
+      "id": "upcoming-next-js-december-security-release-scheduled",
+      "section": "development",
       "team": "dev",
       "featured": false,
-      "title": "Creating Beveled Corners with “corner-shape”",
-      "summary": "The new “corner-shape” CSS property is incredibly useful, but if we really want to get the most out of it, we need to use some surprisingly-sophisticated tricks. In this post, I’ll share how I’ve used this new property to create a retro-sci-fi aesthetic with diagonal corners everywhere. 📐",
-      "published": "2026-12-01",
+      "title": "upcoming next.js december security release scheduled",
+      "summary": "Next.js has announced a scheduled security release for December 15, 2026. Teams maintaining production applications are advised to prepare for dependency updates.",
+      "why": "Proactive patch management prevents unforeseen runtime issues in client web portals.",
+      "forTeam": "Note the December 15 release date in your maintenance calendar.",
+      "published": "2026-12-02",
       "sources": [
         {
-          "name": "joshwcomeau.com",
-          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
+          "name": "Next.js",
+          "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026"
         }
       ]
     },
     {
-      "id": "building-a-personal-cross-browser-testing-checklist-from-har",
-      "section": "learning",
+      "id": "alpha-css-function-adds-relative-transparency",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "alpha() css function adds relative transparency",
+      "summary": "CSS-Tricks highlights the alpha() CSS function, which takes a relative color and applies precise transparency modifications. It simplifies dynamic color manipulation directly in stylesheets.",
+      "why": "It offers a cleaner native alternative to complex color-mix workarounds for UI states.",
+      "forTeam": "Experiment with alpha() for hover and focus state color modifications.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/almanac/functions/a/alpha/"
+        }
+      ]
+    },
+    {
+      "id": "building-a-personal-cross-browser-testing-checklist",
+      "section": "development",
       "team": "both",
       "featured": false,
-      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "title": "building a personal cross-browser testing checklist",
+      "summary": "Smashing Magazine shares practical cross-browser testing guidelines covering what elements to test, how to automate routine checks, and hard-won lessons from production releases.",
+      "why": "Structured testing checklists minimize layout regressions across Safari, Chrome, and Firefox.",
+      "forTeam": "Compile a quick browser sanity checklist for your team's staging sign-off phase.",
       "published": "2026-12-01",
       "sources": [
         {
@@ -384,20 +190,314 @@
       ]
     },
     {
-      "id": "just-a-designer-marijana-pavlinic-on-brand-code-and-the-thin",
+      "id": "unprompted-engine-filters-ai-coding-agent-design-slop",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "unprompted engine filters ai coding agent design slop",
+      "summary": "The unprompted repository introduces an art-directed web design engine featuring six WCAG archetypes, Tailwind v4 and shadcn exporters, and a 25-rule CLI gate with an auto-fixer.",
+      "why": "It helps enforce accessibility and visual quality guardrails when generating code with AI.",
+      "forTeam": "Test the 25-rule CLI gate against your generated layout components.",
+      "published": "2026-12-02",
+      "buzz": "509 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mocasus/unprompted"
+        }
+      ]
+    },
+    {
+      "id": "turning-claude-code-into-a-design-system-assistant",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "turning claude code into a design system assistant",
+      "summary": "UX Planet outlines workflows to prevent coding assistants from producing unstyled outputs and guide them toward cohesive design systems. The guide focuses on injecting strict token rules into agent prompts.",
+      "why": "It bridges the gap between raw code generation and polished interface design.",
+      "forTeam": "Add your design tokens to your coding agent system prompt.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "uxplanet.org",
+          "url": "https://uxplanet.org/how-to-turn-claude-code-into-a-design-god-288c6b3d1da7?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    },
+    {
+      "id": "what-makes-interface-motion-feel-right",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "what makes interface motion feel right",
+      "summary": "Bootcamp examines the tactile difference between stiff UI animations and natural motion curves. The analysis contrasts timing and easing parameters that make panels feel weighty versus mechanical.",
+      "why": "Subtle motion timing defines the perceived polish of modern mobile and web products.",
+      "forTeam": "Review your modal and drawer transition curves to ensure they settle softly.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/what-makes-motion-feel-right-7786837bb8ae?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "achieving-award-winning-motion-with-gsap-and-lenis",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "achieving award-winning motion with GSAP and Lenis",
+      "summary": "A Bootcamp case study details a five-step process for generating high-end site motion using GSAP and Lenis scroll smoothing. It breaks down code prompts for luxury digital experiences.",
+      "why": "It provides a repeatable workflow for building immersive, fluid landing pages.",
+      "forTeam": "Test the five-step motion sequence on a concept landing page.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-5-step-process-i-use-to-get-awwwards-style-motion-from-claude-87951d2a88f8?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "atlassian-experiment-highlights-the-enduring-value-of-produc",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "atlassian experiment highlights the enduring value of product designers",
+      "summary": "An analysis in Bootcamp reviews Atlassian's brief trial of removing dedicated PMs and designers relying purely on AI speed. The team quickly returned to traditional roles as knowing what to build remained difficult.",
+      "why": "It reaffirms that product strategy and user empathy cannot be automated away by fast coding tools.",
+      "forTeam": "Focus your daily efforts on high-value user research and product definition.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/atlassian-tried-no-pms-no-designers-it-lasted-about-a-month-cc51069d695c?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "do-ai-models-design-apps-that-look-native",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "do ai models design apps that look native?",
+      "summary": "UX Collective tests six AI models on mobile app generation, finding that their outputs lean toward older operating system patterns rather than contemporary native standards.",
+      "why": "Designers must manually correct dated AI-generated component layouts to match current OS guidelines.",
+      "forTeam": "Cross-check AI-generated mobile mockups against current iOS and Android design guidelines.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/do-ai-models-design-apps-that-look-native-321a88574a6a?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "how-generative-ai-systems-handle-color-deficiency-palettes",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "how generative ai systems handle color deficiency palettes",
+      "summary": "UX Collective examines how generative tools utilize classic ColorBrewer suggestion mechanisms for accessible color selection. The study looks at contrast limitations in automated color palettes.",
+      "why": "Ensuring proper contrast ratios prevents accessibility failures in client data dashboards.",
+      "forTeam": "Run automated contrast checks on AI-suggested data visualization palettes.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "ana-couto-reimagines-flamenog-brand-as-sportainment-system",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "ana couto reimagines flamenog brand as sportainment system",
+      "summary": "Abduzeedo features Ana Couto's brand identity overhaul for Flamengo, turning the sports club into an expansive sportainment platform designed to engage fans beyond match days.",
+      "why": "It demonstrates how to scale traditional sports branding into dynamic digital ecosystems.",
+      "forTeam": "Analyze how extended brand systems maintain consistency across digital touchpoints.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/flamengo-brand-identity-ana-coutos-sportainment-system/"
+        }
+      ]
+    },
+    {
+      "id": "together-studio-builds-sphere-identity-around-24-segment-dec",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "together studio builds sphere identity around 24-segment decoding device",
+      "summary": "London studio Together has crafted a visual identity for Sphere centered around a 24-segment decoding device, Cambon serif typography, and a cohesive matte-black annual report format.",
+      "why": "It shows sophisticated integration between print collateral and complex software UI aesthetics.",
+      "forTeam": "Review the typography hierarchy when pairing editorial serifs with functional data UI.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/togethers-visual-identity-sphere-decodes-tax-law/"
+        }
+      ]
+    },
+    {
+      "id": "snask-designs-flexible-placeholder-identity-for-5man-brewery",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "snask designs flexible placeholder identity for 5man brewery",
+      "summary": "Snask created a dynamic brand identity for microbrewery 5MAN featuring a logo that functions as an empty frame, filled with distinct artwork for every beer variety.",
+      "why": "Flexible identity frameworks offer creative ways to handle variable product lines.",
+      "forTeam": "Explore modular logo frameworks for client projects requiring high visual variability.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/packaging-5man-brand-identity-snask/"
+        }
+      ]
+    },
+    {
+      "id": "open-playbook-tracks-app-store-compliance-and-rejection-patt",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "open playbook tracks app store compliance and rejection patterns",
+      "summary": "A trending GitHub repository provides an open playbook covering 128 documented App Store and Google Play rejection patterns, regulatory deadlines, and AI coding agent integration guardrails.",
+      "why": "It helps mobile developers catch compliance issues before submitting builds to app review.",
+      "forTeam": "Run your mobile project configurations against the pre-submission guard checklist.",
+      "published": "2026-12-02",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    },
+    {
+      "id": "astral-type-checker-ty-hits-version-1-0-for-python",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "astral type checker ty hits version 1.0 for python",
+      "summary": "Astral has released version 1.0 of ty, its fast Python type checker, recommending it for production deployments. Internal migrations at OpenAI resulted in median 24x speedups and significant memory reductions.",
+      "why": "Fast type checking improves development speed for backend and AI automation pipelines.",
+      "forTeam": "Evaluate ty for type checking in your team's Python service repositories.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/1/ty/"
+        }
+      ]
+    },
+    {
+      "id": "datasette-advent-calendar-highlights-large-csv-data-imports",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "datasette advent calendar highlights large csv data imports",
+      "summary": "Simon Willison kicks off his Datasette advent calendar series, demonstrating new features including handling large CSV data imports and expanding the plugin ecosystem.",
+      "why": "It offers useful tools for quickly inspecting and querying unstructured data sets.",
+      "forTeam": "Test Datasette for local exploration of client CSV data dumps.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+        }
+      ]
+    },
+    {
+      "id": "diagram-design-skill-draws-self-contained-html-and-svg-chart",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "diagram design skill draws self-contained html and svg charts",
+      "summary": "A trending repository provides an AI agent skill that generates editorial diagrams as self-contained HTML and SVG files without heavy shadows or standard flowchart cliches.",
+      "why": "It generates clean, brand-aligned technical diagrams directly from markdown workflows.",
+      "forTeam": "Test the diagram generation skill for your next architectural documentation write-up.",
+      "published": "2026-12-02",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ]
+    },
+    {
+      "id": "turning-borges-into-short-archive-films-with-an-ai-agent",
       "section": "inspiration",
       "team": "both",
       "featured": false,
-      "title": "Just a Designer: Marijana Pavlinić on Brand, Code and the Things She Collects",
-      "summary": "Vercel brand designer Marijana Pavlinić on code as one more tool, turning a brand’s instincts into a system, and why she would rather just be called a designer.",
+      "title": "turning borges into short archive films with an ai agent",
+      "summary": "Codrops explores an experimental exercise using an AI agent to translate literary works by Jorge Luis Borges into short visual archive films, examining creative friction.",
+      "why": "Experimental narrative generation sparks new ideas for interactive storytelling interfaces.",
+      "forTeam": "Experiment with narrative-driven prompts for creative concept generation.",
       "published": "2026-12-01",
       "sources": [
         {
           "name": "tympanus.net",
-          "url": "https://tympanus.net/codrops/2026/12/01/marijana-pavlinic-just-a-designer/"
+          "url": "https://tympanus.net/codrops/2026/12/01/borges-archive-films-ai-agent/"
         }
       ]
     }
   ],
-  "tools": []
+  "tools": [
+    {
+      "id": "tool-css-corner-shape",
+      "name": "CSS corner-shape",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Native CSS property for creating beveled and diagonal container corners.",
+      "for": "Front-end developers building modern UI cards and panels.",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/"
+    },
+    {
+      "id": "tool-unprompted-engine",
+      "name": "Unprompted Engine",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Art-directed web design engine and anti-slop filter for AI coding agents with WCAG archetypes.",
+      "for": "Developers generating clean, accessible Tailwind code.",
+      "url": "https://github.com/mocasus/unprompted"
+    },
+    {
+      "id": "tool-app-store-compliance-playbook",
+      "name": "App Store Compliance Playbook",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Open guard containing 128 rejection patterns and privacy manifest checks for mobile apps.",
+      "for": "Mobile app developers preparing pre-submission builds.",
+      "url": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "id": "tool-diagram-design-skill",
+      "name": "Diagram Design Skill",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Agent skill for generating self-contained HTML and SVG architectural diagrams.",
+      "for": "Designers and developers crafting technical documentation.",
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "id": "tool-ty-astral-type-checker",
+      "name": "ty (Astral Type Checker)",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Extremely fast Python type checker with built-in Django support and major speed optimizations.",
+      "for": "Backend and AI engineers managing Python codebases.",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/"
+    }
+  ]
 }

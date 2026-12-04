@@ -1,0 +1,505 @@
+{
+  "number": 9,
+  "date": "2026-12-04",
+  "headline": "Morning brief: design systems, AI skills for agents, and WebGPU shaders",
+  "dontMiss": [
+    "Test your AI agent’s UI output against your actual design system components before shipping.",
+    "Add variable fonts to your Next.js project to clean up typography weights and sliders.",
+    "Experiment with Three.js and TSL on WebGPU to render organic texture shaders."
+  ],
+  "brief": [
+    {
+      "story": "prevent-drift-in-your-design-system-when-working-with-ai-too",
+      "title": "Prevent drift in your design system when using AI code generation.",
+      "text": "Generated code can look right while losing the component connections that make design systems maintainable."
+    },
+    {
+      "story": "free-open-source-skills-fix-ui-flaws-in-ai-coding-agents",
+      "title": "Open-source agent skills fix common UI mistakes made by coding tools.",
+      "text": "Free skills help prevent heavy shadows, incorrect eases, and misaligned icons in agent-built interfaces."
+    },
+    {
+      "story": "google-releases-medgemma-2-open-models-for-health-ai-develop",
+      "title": "Google releases MedGemma 2 with native medical tool calling.",
+      "text": "The open model built on Gemma 4 comes in 26B MoE and E4B sizes for health AI developers."
+    },
+    {
+      "story": "vercel-releases-official-agent-skills-collection-for-project",
+      "title": "Vercel publishes official collection of agent skills.",
+      "text": "The new package audits projects for cost, performance, reliability, and caching opportunities."
+    },
+    {
+      "story": "jquery-4-0-0-released-with-modern-codebase-updates",
+      "title": "JQuery 4.0.0 has been released.",
+      "text": "The latest major version brings modern updates while older branches shift to critical-only support."
+    }
+  ],
+  "stories": [
+    {
+      "id": "prevent-drift-in-your-design-system-when-working-with-ai-too",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Prevent drift in your design system when working with AI tools",
+      "summary": "Generated code can look visually correct while losing the underlying component connections that keep a design system maintainable. Teams must ensure coding agents consume design tokens and components correctly rather than hardcoding styles.",
+      "why": "Uncontrolled AI generation introduces silent component drift across client SaaS platforms and dashboards.",
+      "forTeam": "Audit recent agent-generated PRs against your Figma design system tokens today.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: Work Log 12: Did the AI-built button really use the component code?",
+          "url": "https://candoit-jumi.medium.com/work-log-12-did-the-ai-built-button-really-use-the-component-code-f51787af5415?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "free-open-source-skills-fix-ui-flaws-in-ai-coding-agents",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Free open-source skills fix UI flaws in AI coding agents",
+      "summary": "AI coding tools build working screens quickly, but often miss subtle design details like proper easing, shadow weights, and element alignment. Open-source agent skills teach tools to correct these visual inaccuracies automatically.",
+      "why": "Bridging the gap between raw AI output and polished product design saves hours of manual CSS cleanup.",
+      "forTeam": "Drop UI style guardrails into your coding agent setup before starting your next sprint.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/your-ai-agent-has-no-taste-these-4-free-skills-fix-that-4b6403ecb575?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "building-a-procedural-organic-texture-shader-with-three-js-a",
+      "section": "inspiration",
+      "team": "both",
+      "featured": true,
+      "title": "Building a procedural organic texture shader with Three.js and TSL",
+      "summary": "A detailed technical breakdown explores how ink shaders behind modern portfolios are built using Three.js Shading Language on WebGPU, covering drifting Voronoi shapes, hatching, grain, and gradient maps.",
+      "why": "Advanced browser shaders elevate client portfolio sites and promotional web experiences.",
+      "forTeam": "Review the WebGPU shader code to test procedural textures in your next web build.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/03/procedural-organic-texture/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-cdn-adds-cache-bypass-rules-for-frameworks",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel CDN adds cache bypass rules for frameworks",
+      "summary": "The Vercel CDN update introduces flexible cache bypass rules tailored for modern web frameworks, giving developers granular control over cached assets.",
+      "why": "Optimizing cache behavior directly impacts load speeds on high-traffic client web applications.",
+      "forTeam": "Check your framework deployment configs for new cache bypass opportunities.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks"
+        }
+      ]
+    },
+    {
+      "id": "using-translate3d-for-hardware-accelerated-animations",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Using translate3d() for hardware-accelerated animations",
+      "summary": "The CSS transform function moves elements across three-dimensional space along x, y, and z axes, triggering GPU acceleration for smoother UI rendering.",
+      "why": "Hardware-accelerated transforms prevent layout jank during complex mobile web animations.",
+      "forTeam": "Audit UI transition styles across interactive components for optimal frame rates.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/almanac/functions/t/translate3d/"
+        }
+      ]
+    },
+    {
+      "id": "picomatch-provides-fast-glob-matching-for-javascript-tooling",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Picomatch provides fast glob matching for JavaScript tooling",
+      "summary": "The zero-dependency glob matcher supports standard and extended Bash glob features, including braces, extglobs, and regular expressions, powering tools across the JavaScript ecosystem.",
+      "why": "Efficient path matching speeds up custom build scripts and CLI automation tools.",
+      "forTeam": "Leverage lightweight glob matchers when writing custom build utilities.",
+      "published": "2026-12-04",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/micromatch/picomatch"
+        }
+      ]
+    },
+    {
+      "id": "jquery-4-0-0-released-with-modern-codebase-updates",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "JQuery 4.0.0 released with modern codebase updates",
+      "summary": "The jQuery team announced the official release of version 4.0.0, bringing updated maintenance tiers while shifting older 3.x branches to critical-only support.",
+      "why": "Legacy client codebases relying on jQuery require careful dependency planning.",
+      "forTeam": "Review older project dependencies for compatibility updates.",
+      "published": "2026-12-04",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jquery/jquery"
+        }
+      ]
+    },
+    {
+      "id": "vercel-builds-now-initialize-up-to-14-seconds-faster",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel builds now initialize up to 14 seconds faster",
+      "summary": "Recent infrastructure optimizations on Vercel significantly reduce build initialization times for deployed web applications.",
+      "why": "Faster build times improve continuous integration feedback loops for development teams.",
+      "forTeam": "Measure current pipeline build speeds on active SaaS client projects.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/builds-now-initialize-up-to-14s-faster"
+        }
+      ]
+    },
+    {
+      "id": "cpui-renders-native-desktop-apps-in-rust-on-the-cpu",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Cpui renders native desktop apps in Rust on the CPU",
+      "summary": "An open-source immediate-mode GUI framework built in Rust enables developers to construct native desktop applications rendered directly on the CPU.",
+      "why": "Alternative GUI toolkits offer lightweight performance for local desktop companion apps.",
+      "forTeam": "Explore CPU-rendered Rust frameworks for lightweight internal tooling.",
+      "published": "2026-12-03",
+      "buzz": "552 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DEEIX-AI/cpui"
+        }
+      ]
+    },
+    {
+      "id": "redesigning-confectionery-packaging-around-rigid-boxes-and-w",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Redesigning confectionery packaging around rigid boxes and wraparound sleeves",
+      "summary": "Manual overhauled Recchiuti Confections' brand packaging after 25 years, focusing on structural rigid boxes, custom paper sleeves, and a tactile round seal lock.",
+      "why": "Thoughtful physical branding elevates luxury product launches and unboxing experiences.",
+      "forTeam": "Incorporate tactile physical mockups into early branding pitches for retail clients.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/packaging-design-recchiuti-confections-manual/"
+        }
+      ]
+    },
+    {
+      "id": "variable-sans-to-serif-typography-explored-in-split-page-spe",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Variable sans-to-serif typography explored in split-page specimen book",
+      "summary": "Studio HanLi designed a five-color split-page book for Dinamo's Arizona Type Specimen 2, showcasing variable typography blending sans and serif weights across angled spreads.",
+      "why": "Exploring experimental typography pushes the boundaries of digital and print identity design.",
+      "forTeam": "Test variable font axes in your next branding concept presentation.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-dinamos-split-page-arizona-type-specimen-2/"
+        }
+      ]
+    },
+    {
+      "id": "reimagining-brand-identity-around-soft-shapes-and-script-wor",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Reimagining brand identity around soft shapes and script wordmarks",
+      "summary": "&Walsh refreshed the Bombas brand identity, introducing softer geometric shapes, rounded typography, a custom script wordmark, and a refined bee mark.",
+      "why": "Evolving established e-commerce brands requires balancing brand equity with fresh visual warmth.",
+      "forTeam": "Analyze how rounded typography shifts the perceived friendliness of a brand.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/how-walsh-reimagined-bombas-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "building-dynamic-identity-systems-with-custom-blur-software-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Building dynamic identity systems with custom blur software and split monograms",
+      "summary": "Studio Dumbar/DEPT constructed a brand identity for Ruhrtriennale around a split RT monogram, custom blur software, and bold color palettes deployed across industrial venues.",
+      "why": "Algorithmic branding tools create cohesive, highly adaptable visual identities for large cultural events.",
+      "forTeam": "Experiment with custom generative visual rules for event and festival branding systems.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/ruhrtriennale-industrial-arts-brand-identity-studio-dumbar/"
+        }
+      ]
+    },
+    {
+      "id": "royal-mail-pays-homage-to-vintage-70s-logo-in-festive-campai",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Royal Mail pays homage to vintage 70s logo in festive campaign",
+      "summary": "Uncommon Creative Studio delivered a playful holiday campaign referencing the historic graphic identity elements of the 500-year-old postal brand.",
+      "why": "Nostalgic branding touches create immediate emotional resonance with broad consumer audiences.",
+      "forTeam": "Look into historical brand archives when seeking conceptual directions for holiday campaigns.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign"
+        }
+      ]
+    },
+    {
+      "id": "free-anti-ai-font-designed-to-display-nonsense-when-scraped",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Free anti-AI font designed to display nonsense when scraped",
+      "summary": "Sans AI mimics a standard Courier typeface visually, but renders randomized alternative characters when scraped by automated web data harvesting bots.",
+      "why": "Typography experiments highlight growing concerns around intellectual property and automated content scraping.",
+      "forTeam": "Review font licensing and web scraping safeguards for high-value client copywriting.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots"
+        }
+      ]
+    },
+    {
+      "id": "allo-open-source-variable-font-features-roundness-axes-and-b",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Allo open-source variable font features roundness axes and built-in icons",
+      "summary": "A new open-source font family offers variable weights, a roundness adjustment axis, optical sizing, real obliques, and integrated iconography.",
+      "why": "Flexible open-source variable fonts streamline typography scaling across multi-platform UI designs.",
+      "forTeam": "Download variable font packages with built-in icon sets to test on upcoming web projects.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "allo.joshpuckett.me",
+          "url": "https://allo.joshpuckett.me/"
+        }
+      ]
+    },
+    {
+      "id": "google-releases-medgemma-2-open-models-for-health-ai-develop",
+      "section": "industry",
+      "team": "dev",
+      "featured": false,
+      "title": "Google releases MedGemma 2 open models for health AI developers",
+      "summary": "Built on Gemma 4, MedGemma 2 features native medical tool calling and grounding, available in 26B Mixture of Experts and E4B sizes for clinical developers.",
+      "why": "Specialized open-weight healthcare models simplify building secure medical diagnostic workflows.",
+      "forTeam": "Evaluate MedGemma 2 capabilities when prototyping clinical assistant tools.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261203/p53#a261203p53"
+        }
+      ]
+    },
+    {
+      "id": "dew-launches-ai-powered-web-browser-alternative-to-arc",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Dew launches AI-powered web browser alternative to Arc",
+      "summary": "A new Mac-first web browser integrates native AI agent capabilities directly into the browsing workflow, with Linux and Windows versions planned.",
+      "why": "Agent-native browsers change how designers and developers research and interact with web applications.",
+      "forTeam": "Test agent-driven browser workflows for daily competitive research tasks.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+        }
+      ]
+    },
+    {
+      "id": "automattic-acquires-ai-design-tool-miles-for-wordpress",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Automattic acquires AI design tool Miles for WordPress",
+      "summary": "Automattic has acquired Miles, an AI design tool created by developer Andy Peatling, as part of ongoing platform reorganization efforts.",
+      "why": "Content management ecosystems are rapidly integrating AI-driven layout and design tools.",
+      "forTeam": "Keep track of how native AI design tools alter publishing workflows on CMS platforms.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+        }
+      ]
+    },
+    {
+      "id": "gemini-api-adds-support-for-mid-conversation-instructions",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Gemini API adds support for mid-conversation instructions",
+      "summary": "Developers can now update system instructions and available tools midway through an active conversation while preserving prompt caching efficiency.",
+      "why": "Dynamic prompt adjustments reduce token overhead in complex conversational AI applications.",
+      "forTeam": "Integrate mid-conversation instruction updates into your LLM agent state machines.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "id": "mastra-provides-modern-typescript-framework-for-ai-agents",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Mastra provides modern TypeScript framework for AI agents",
+      "summary": "Mastra integrates with frontend and backend frameworks like React, Next.js, and Node, providing developers with a complete TypeScript stack for building AI apps from prototypes to production.",
+      "why": "TypeScript-native agent frameworks streamline full-stack AI integration for web developers.",
+      "forTeam": "Test Mastra for orchestrating agentic workflows inside Next.js applications.",
+      "published": "2026-12-04",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mastra-ai/mastra"
+        }
+      ]
+    },
+    {
+      "id": "vercel-releases-official-agent-skills-collection-for-project",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel releases official agent skills collection for project audits",
+      "summary": "A curated package of agent skills allows coding assistants to audit Vercel projects for cost, reliability, performance, caching, and billing opportunities.",
+      "why": "Automated project auditing saves hours of manual performance and cost optimization reviews.",
+      "forTeam": "Run the Vercel audit skill on your active client deployments to identify caching flaws.",
+      "published": "2026-12-04",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "understanding-variable-fonts-and-custom-weight-sliders",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Understanding variable fonts and custom weight sliders",
+      "summary": "An exploration of variable fonts demonstrates how a single font file can provide infinite weight steps alongside extra axes like softness for digital typography.",
+      "why": "Variable fonts give product designers fine-grained control over responsive typography hierarchies.",
+      "forTeam": "Replace static font stacks with variable font files on upcoming brand sites.",
+      "published": "2026-12-03",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/one-font-every-weight-variable-fonts-explained-c6b43bfdd037?source=rss------figma-5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-agent-ui-guardrails",
+      "name": "Agent UI Guardrails",
+      "kind": "ai",
+      "team": "both",
+      "rating": 9,
+      "text": "Open-source agent skills that correct spacing, easing, and shadow errors in AI-generated code.",
+      "for": "Designers and developers reviewing AI-generated user interfaces.",
+      "url": "https://medium.com/design-bootcamp/your-ai-agent-has-no-taste-these-4-free-skills-fix-that-4b6403ecb575?source=rss----48e972f5c24e---4"
+    },
+    {
+      "id": "tool-vercel-agent-skills",
+      "name": "Vercel Agent Skills",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Official collection of agent skills designed to audit project caching, cost, and performance.",
+      "for": "Frontend developers optimizing Next.js applications.",
+      "url": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "id": "tool-mastra",
+      "name": "Mastra",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "TypeScript framework for building AI-powered applications and agents with React and Next.js.",
+      "for": "Engineers building production-ready AI features into web apps.",
+      "url": "https://github.com/mastra-ai/mastra"
+    },
+    {
+      "id": "tool-allo-font-family",
+      "name": "Allo Font Family",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Open-source variable font featuring roundness axes, optical sizing, and built-in icon sets.",
+      "for": "UI designers and web developers looking for flexible typography systems.",
+      "url": "https://allo.joshpuckett.me/"
+    },
+    {
+      "id": "tool-cpui",
+      "name": "Cpui",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "Immediate-mode GUI framework in Rust for building native desktop apps rendered on the CPU.",
+      "for": "Developers building lightweight desktop tools and companions.",
+      "url": "https://github.com/DEEIX-AI/cpui"
+    }
+  ]
+}

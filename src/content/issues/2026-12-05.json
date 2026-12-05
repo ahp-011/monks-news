@@ -1,0 +1,538 @@
+{
+  "number": 10,
+  "date": "2026-12-05",
+  "headline": "HTML tests native swipe menus as Google Stitch connects to agents",
+  "dontMiss": [
+    "Test native swipe menus using the new HTML overscroll area attributes in a browser prototype.",
+    "Install the Stitch MCP skills into Claude Code or Cursor to drive UI mockups directly from prompts.",
+    "Add the Codex plugin to Claude Code with slash commands to run automated peer reviews on pull requests."
+  ],
+  "brief": [
+    {
+      "story": "native-swipe-menus-arrive-via-overscroll-area-in-html",
+      "title": "HTML adds native swipe menus via overscroll area attributes.",
+      "text": "Developers can now build edge-swipe drawer navigation purely in HTML and CSS without custom touch event listeners."
+    },
+    {
+      "story": "google-stitch-adds-comments-to-bring-ai-generation-into-team",
+      "title": "Google Stitch introduces canvas comments and email alerts.",
+      "text": "The generative UI tool now supports team feedback directly on screens, shifting it closer to collaborative review workflows."
+    },
+    {
+      "story": "google-labs-open-sources-stitch-agent-skills-for-mcp-servers",
+      "title": "Google releases Stitch Skills for coding agent harnesses.",
+      "text": "A standard library of agent skills connects Claude Code, Cursor, and Gemini CLI directly to Google Stitch design workflows."
+    },
+    {
+      "story": "openai-ships-codex-review-plugin-for-claude-code-cli",
+      "title": "OpenAI publishes an official Codex plugin for Claude Code.",
+      "text": "Developers can trigger Codex reviews and adversarial testing straight from the Claude Code command line interface."
+    },
+    {
+      "story": "cursor-defines-plugin-manifest-standard-and-opens-official-r",
+      "title": "Cursor establishes an official plugin repository standard.",
+      "text": "The repository introduces a standalone plugin manifest specification for integrating tools and SaaS products into Cursor."
+    }
+  ],
+  "stories": [
+    {
+      "id": "native-swipe-menus-arrive-via-overscroll-area-in-html",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Native swipe menus arrive via overscroll area in HTML",
+      "summary": "Brecht De Ruyte demonstrates how upcoming HTML and CSS attributes enable swipe-from-edge drawer menus directly in markup. The implementation removes the need for heavy JavaScript touch handlers and gesture libraries when handling mobile sheet gestures.",
+      "why": "Mobile web dashboards and client apps frequently suffer from laggy drawer interactions caused by competing JavaScript gesture listeners.",
+      "forTeam": "Audit active mobile web navigation patterns and build an experimental branch testing native overscroll drawer attributes.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on blog.master.dev",
+          "url": "https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/"
+        }
+      ]
+    },
+    {
+      "id": "google-stitch-adds-comments-to-bring-ai-generation-into-team",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Google Stitch adds comments to bring AI generation into team review",
+      "summary": "Google Stitch has rolled out canvas feedback and email notifications to support collaborative design reviews. While not replacing full Figma setups, the update turns the UI generator into a shared workspace where teams can critique generated layouts.",
+      "why": "AI screen generation is unhelpful if designers and clients cannot leave pin-point annotations and iterate on revisions together.",
+      "forTeam": "Use canvas comments in Stitch during early client concepting to flag visual bugs before moving layouts into Figma.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@fasthero/google-stitch-adds-comments-moving-ai-design-closer-to-team-collaboration-e7c1ce6c7988?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ]
+    },
+    {
+      "id": "google-labs-open-sources-stitch-agent-skills-for-mcp-servers",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Google Labs open-sources Stitch agent skills for MCP servers",
+      "summary": "Google Labs Code released an Agent Skills library designed to interface with the Stitch Model Context Protocol server. The skills follow the Agent Skills open standard, making them compatible with harnesses like Claude Code, Gemini CLI, and Cursor.",
+      "why": "Bridging coding harnesses with design tool servers allows agents to inspect and generate UI components directly against design specs.",
+      "forTeam": "Configure the Stitch MCP server in your local Cursor or Claude Code setup to test automatic screen generation from agent instructions.",
+      "published": "2026-12-05",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: cursor/plugins",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ]
+    },
+    {
+      "id": "managing-design-systems-beyond-figma-for-agentic-workflows",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Managing design systems beyond Figma for agentic workflows",
+      "summary": "Practitioners are exploring setups where Figma remains the space for initial visual exploration while design tokens and system architecture live in repositories. Moving tokens directly into code allows human developers and autonomous coding agents to collaborate without manual variable export steps.",
+      "why": "Manual token synchronization between design tools and frontend repositories causes drift in production client builds.",
+      "forTeam": "Evaluate syncing design tokens directly to Git repositories so developers and agents consume the same single source of truth.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-im-moving-my-design-system-out-of-figma-a64f886aee68?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Sidebar: Will designers be granted access to the code repository?",
+          "url": "https://elchdl.com/notes/essays/designers-in-the-repo/"
+        }
+      ]
+    },
+    {
+      "id": "build-a-responsive-gallery-caption-card-using-figma-auto-lay",
+      "section": "experiment",
+      "team": "design",
+      "featured": false,
+      "title": "Build a responsive gallery caption card using Figma auto layout",
+      "summary": "A practical guide demonstrates constructing museum-style caption cards that scale automatically with varying text lengths using nested auto layout frames. Proper constraints prevent cards from collapsing into uneven text piles when content length shifts.",
+      "why": "Dynamic content cards in client portals often break visually when production text lengths differ from static mockups.",
+      "forTeam": "Rebuild one component card in your current app project using hugging horizontal content and dynamic vertical fill constraints.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/make-a-caption-card-that-grows-with-its-text-4accd27d0916?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "applying-brand-guideline-constraints-to-strengthen-design-sy",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Applying brand guideline constraints to strengthen design systems",
+      "summary": "Reflecting on internal brand design work at TBWA Amsterdam, this analysis shows how strict design boundaries eliminate decision fatigue and produce more coherent design systems. Enforcing rigorous constraints prevents personal aesthetic deviations from diluting the core product identity.",
+      "why": "Client design systems frequently bloat because teams invent new component variants instead of adhering to predefined typographic and spacing rules.",
+      "forTeam": "Audit active client Figma libraries and prune redundant variants that bypass established spacing and color tokens.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/creative-within-the-rules-5f6602604261?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Design Systems for Small Teams: Start Simple",
+          "url": "https://medium.com/@mehmetkirlangic/design-systems-for-small-teams-start-simple-f8341471922d?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "google-play-ui-discrepancy-reveals-mobile-review-segmentatio",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Google Play UI discrepancy reveals mobile review segmentation",
+      "summary": "A UX researcher observed that the desktop web view of Google Play separates user ratings into device chips like Phone and Tablet, whereas mobile displays often aggregate them. Segmenting reviews by hardware form factor surfaces specific usability breakdowns that are buried in overall star ratings.",
+      "why": "App store reviews provide cheap user research, but aggregated scores obscure device-specific UI layout crashes and tablet layout flaws.",
+      "forTeam": "Filter competitor feedback on the desktop Google Play store to gather targeted usability insights for tablet and mobile builds.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/a-tiny-google-play-ui-difference-that-changes-how-ux-researchers-read-user-feedback-e6570959b665?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "parametric-interface-models-let-llms-extrapolate-edge-states",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Parametric interface models let LLMs extrapolate edge states",
+      "summary": "Writing explicit parametric design rules enables large language models to reliably derive edge-case UI states that designers never manually drew. The technique defines boundary conditions in code so the model can construct missing empty, error, or loading variations.",
+      "why": "Design handoffs frequently omit rare error screens or overflow conditions, leading to improvised frontend implementation.",
+      "forTeam": "Document parametric boundary rules alongside Figma mockups so developers and code agents generate consistent edge states.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@georgekoultouridis/parametric-interface-model-d76d6f5b36c2?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "love-and-money-creates-the-different-identity-with-illustrat",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Love and Money creates the Different identity with illustrated worlds",
+      "summary": "Design agency Love and Money crafted a full brand identity for Different's $48M seed launch within four weeks. The visual language pairs a single slanted oval mark with three hand-drawn illustrative universes based on the thematic concept of Worlds Apart.",
+      "why": "Fintech and SaaS brands frequently rely on identical corporate vector illustrations; distinctive hand-drawn assets establish immediate category separation.",
+      "forTeam": "Reference this identity when pitching expressive, illustrative brand systems for early-stage startup debuts.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/love-and-money-unveils-different-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "the-holdovers-poster-design-revisits-1970s-typography-lockup",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "The Holdovers poster design revisits 1970s typography lockups",
+      "summary": "Designers AV Print and Nate Carlson structured poster typography for The Holdovers using soft ITC Souvenir lockups and Peachy Keen JF. The layouts tuck secondary credits directly into typographical notches to mimic period-accurate print publications.",
+      "why": "Tight display type lockups and warm serif fonts offer high-character alternatives to modern geometric sans-serif branding.",
+      "forTeam": "Experiment with interlocking glyph negative space when designing editorial headers or campaign landing page titles.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/poster-design-1970s-typography-holdovers-posters/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Editorial Design: TYPEONE Issue 09 Curated by OlssønBarbieri",
+          "url": "https://abduzeedo.com/editorial-design-typeone-issue-09-curated-olssonbarbieri/"
+        }
+      ]
+    },
+    {
+      "id": "6g-studio-combines-claude-code-three-js-and-3d-avatars-for-a",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "6G Studio combines Claude Code, Three.js, and 3D avatars for agency portfolio",
+      "summary": "Creative shop 6G Studio produced their studio portfolio using Claude Code and Three.js, centered on a glass avatar generated in Meshy, a helical work showcase, and a hidden pixel minigame. The project demonstrates using coding agents to rapidly build complex WebGL camera sequences.",
+      "why": "Interactive WebGL portfolios elevate agency technical credentials and showcase modern 3D browser capabilities to prospective clients.",
+      "forTeam": "Review the interactive camera transitions and Three.js hierarchy for inspiration on upcoming creative landing pages.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: StarKnightt/golden-line: An endless cinematic steam train ride from…",
+          "url": "https://github.com/StarKnightt/golden-line"
+        }
+      ]
+    },
+    {
+      "id": "sonos-updates-ios-app-with-interactive-home-screen-widgets",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Sonos updates iOS app with interactive home screen widgets",
+      "summary": "Sonos launched three new iOS home screen widgets following its Live Activities update, enabling quick playback controls and favorites access without launching the app. A Recently Played widget enables immediate one-tap playback resume from the home screen.",
+      "why": "Mobile users expect quick-access widgets for core media and dashboard actions rather than navigating full app hierarchies.",
+      "forTeam": "Identify secondary widget entry points when designing and developing native iOS client applications.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
+        }
+      ]
+    },
+    {
+      "id": "datasette-lite-runs-client-side-data-inspection-in-webassemb",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Datasette Lite runs client-side data inspection in WebAssembly",
+      "summary": "Datasette Lite executes full Python-based Datasette applications inside web browsers using Pyodide and WebAssembly. The setup allows users to query datasets and display interactive map visualizers completely client-side without spinning up backend servers.",
+      "why": "In-browser WASM runtimes allow data-heavy client portals to operate offline and eliminate server infrastructure costs for read-only datasets.",
+      "forTeam": "Consider WebAssembly SQLite runtimes when building interactive reporting tools that require client-side filtering.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+        }
+      ]
+    },
+    {
+      "id": "rustcord-provides-a-lightweight-native-desktop-client-withou",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "RustCord provides a lightweight native desktop client without Electron",
+      "summary": "RustCord is an open-source native Discord desktop client built in Rust using the egui framework across Windows, Linux, and macOS. The application completely omits Chromium and browser engine dependencies to reduce memory overhead.",
+      "why": "Multi-platform desktop apps built on Electron suffer from heavy resource bloat; egui in Rust demonstrates high-performance native desktop UI alternatives.",
+      "forTeam": "Inspect RustCord's egui implementation to evaluate lightweight alternatives for desktop utility dashboards.",
+      "published": "2026-12-05",
+      "buzz": "457 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/VRonGitHub/RustCord"
+        }
+      ]
+    },
+    {
+      "id": "golden-line-renders-cinematic-train-scenes-via-three-js-on-w",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Golden Line renders cinematic train scenes via Three.js on WebGPU",
+      "summary": "Golden Line is an in-browser creative coding experiment built with Claude Sonnet that simulates an endless cinematic steam train ride from golden hour to dusk. The project renders assets and procedural lighting entirely in code using Three.js on WebGPU.",
+      "why": "WebGPU is transitioning into production browser support, providing substantially higher graphic fidelity and shader performance for web experiences.",
+      "forTeam": "Inspect the WebGPU lighting shaders in the Golden Line repository to test performance improvements over standard WebGL.",
+      "published": "2026-11-30",
+      "buzz": "278 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/StarKnightt/golden-line"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Codrops: Directing a Free Fall: A Glass Avatar, a Helix of Work and a Hidden…",
+          "url": "https://tympanus.net/codrops/2026/12/04/6g-studio-portfolio/"
+        }
+      ]
+    },
+    {
+      "id": "the-burrow-ships-a-local-first-family-dashboard-in-bun-and-r",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "The Burrow ships a local-first family dashboard in Bun and React",
+      "summary": "The Burrow provides a local-first 1080p wall portal and dashboard built on Bun, React, and TypeScript. The application provides an interface designed for ambient displays that can be customized and modified with local AI prompts.",
+      "why": "Fixed-resolution dashboards demand specialized responsive patterns where scrolling is eliminated and content density is strictly managed.",
+      "forTeam": "Study the layout constraints and component organization for building dedicated kiosk and ambient display interfaces.",
+      "published": "2026-12-01",
+      "buzz": "279 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/theNetworkChuck/the-burrow"
+        }
+      ]
+    },
+    {
+      "id": "bb-cast-enables-local-network-remote-typing-and-apk-installa",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Bb-cast enables local-network remote typing and APK installation for Android TV",
+      "summary": "bb-cast is an open-source utility written in C++ and Kotlin that provides local-network APK pushing, remote keyboard typing, and mobile web remotes for Android TV and Google TV devices. It solves cumbersome text input on TV screens through a local web interface.",
+      "why": "Connected TV applications require specialized input handling because physical remotes create significant user friction during text entry.",
+      "forTeam": "Implement companion mobile web input patterns when building onboarding flows for Android TV or smart screen clients.",
+      "published": "2026-12-05",
+      "buzz": "319 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/imbbbbb/bb-cast"
+        }
+      ]
+    },
+    {
+      "id": "cursor-defines-plugin-manifest-standard-and-opens-official-r",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Cursor defines plugin manifest standard and opens official repository",
+      "summary": "Cursor launched its official plugin specification and repository, enabling developers to build extensions using a root-level plugin manifest. Each plugin packages developer utilities, skill mapping, and learning workflows inside a standalone structure.",
+      "why": "A standardized plugin specification lets engineering teams codify company development best practices into reusable agent tooling across machines.",
+      "forTeam": "Package shared agency prompt workflows and component generators into a custom Cursor plugin manifest.",
+      "published": "2026-12-05",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ]
+    },
+    {
+      "id": "openai-ships-codex-review-plugin-for-claude-code-cli",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenAI ships Codex review plugin for Claude Code CLI",
+      "summary": "OpenAI released codex-plugin-cc, a dedicated extension for Claude Code that allows developers to run Codex code reviews and delegate tasks directly from Claude's interface. The plugin adds commands like review and adversarial-review to inspect code quality.",
+      "why": "Running cross-model reviews between Anthropic and OpenAI tools uncovers logic oversights that a single model might validate uncritically.",
+      "forTeam": "Install the Codex plugin into Claude Code and test the adversarial-review command on your latest component PR.",
+      "published": "2026-12-05",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/openai/codex-plugin-cc"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Pasquale Pillitteri: Claude Code 2.1.337 launches plugin installs straight from GitHub",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOGloejlVSHZMRHNSbG5mb0F3S251NlVhUTlKanVfaExGa1B3ZWdUdXVUa2poaFVPOHRmSHM5eEMtelVlLWxFVHRTX05PMnRRMVFOTjFjclgxZ2R6YV90bXlUdXdVV0xYWmh5NV9jWHNhZlgtTW9lWWMyZ3dNTDFaeEd6NkdkckhpX0dNakRpRWRIUXla?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-2-1-337-adds-direct-plugin-installation-from-git",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Claude Code 2.1.337 adds direct plugin installation from GitHub",
+      "summary": "Claude Code version 2.1.337 introduces the ability to install plugins directly from public GitHub repositories. The release simplifies agent environment setup by eliminating manual configuration steps for external tools.",
+      "why": "Direct repository plugin distribution makes it easy to keep developer workstations synchronized with updated engineering scripts.",
+      "forTeam": "Upgrade Claude Code to version 2.1.337 and test installing external MCP tooling directly via repository URLs.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOGloejlVSHZMRHNSbG5mb0F3S251NlVhUTlKanVfaExGa1B3ZWdUdXVUa2poaFVPOHRmSHM5eEMtelVlLWxFVHRTX05PMnRRMVFOTjFjclgxZ2R6YV90bXlUdXdVV0xYWmh5NV9jWHNhZlgtTW9lWWMyZ3dNTDFaeEd6NkdkckhpX0dNakRpRWRIUXla?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: openai/codex-plugin-cc",
+          "url": "https://github.com/openai/codex-plugin-cc"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-co-founder-notes-2026-claude-models-used-modest-co",
+      "section": "industry",
+      "team": "dev",
+      "featured": false,
+      "title": "Anthropic co-founder notes 2026 Claude models used modest compute",
+      "summary": "Anthropic co-founder Sam McCandlish stated that public estimates of Claude's training compute are often exaggerated, noting that most Claude models released in 2026 fell below the 1e26 FLOPs regulatory threshold while still pushing capability frontiers.",
+      "why": "Frontier agent capabilities are increasingly driven by post-training, harness refinement, and algorithmic efficiency rather than sheer compute scaling.",
+      "forTeam": "Focus on engineering high-context agent harnesses and prompt pipelines rather than waiting for larger model parameters.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261204/p28#a261204p28"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRTZNRmVoU0ZJWlE3R1NoeXdjUE5EU1J1TTEzRzhVcmpSNDRxSnNYTmNMZm82LWNvU0NvdnpzQW1LLUFERm9iWXBjbXV2TVA5SS1weTJsRks5QTVFNC1Nek5NSGJOQXg3dGFCRlBoZE42bk1rZGQ0dm5oa1NoY1BuV2xIeGFFMXdsaEs5UkdCNlk0NWtIMGZWY2tzVjI?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "piccalilli-highlights-accessible-user-preferences-and-inclus",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Piccalilli highlights accessible user preferences and inclusive front-end design",
+      "summary": "The latest Piccalilli index covers front-end accessibility, user preference management, and preventing interface exclusion in web development. The publication emphasizes respecting system preferences such as reduced motion, contrast, and clean layout defaults.",
+      "why": "Fintech and consumer web applications fail compliance standards when CSS animations ignore user accessibility media queries.",
+      "forTeam": "Verify that all CSS animations and custom color schemes in active projects respect prefers-reduced-motion and high-contrast flags.",
+      "published": "2026-12-04",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/the-index/209/?ref=main-rss-feed"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-forma",
+      "name": "Forma",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A 1.2 MB headless Blender rewrite in pure Rust featuring a 3D B-rep modeling engine, CLI, and MCP server for AI agents.",
+      "for": "Developers building automated 3D web asset generation pipelines via MCP agents.",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "id": "tool-codex-plugin-for-claude-code",
+      "name": "Codex Plugin for Claude Code",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Allows Claude Code users to run read-only and adversarial code reviews using OpenAI Codex directly within their terminal workflow.",
+      "for": "Developers who want multi-model verification on complex pull requests before merge.",
+      "url": "https://github.com/openai/codex-plugin-cc"
+    },
+    {
+      "id": "tool-cursor-official-plugins",
+      "name": "Cursor Official Plugins",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "The official repository and manifest specification for building and distributing plugins across developer tools and frameworks in Cursor.",
+      "for": "Frontend teams establishing standardized agent rules and skill mapping across client codebases.",
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "id": "tool-loupe",
+      "name": "Loupe",
+      "kind": "ai",
+      "team": "dev",
+      "rating": 7,
+      "text": "A developer tool that points at a running macOS desktop application interface and directs an AI agent to fix identified bugs.",
+      "for": "App developers debugging and polishing native Mac and desktop application UI.",
+      "url": "https://www.producthunt.com/products/loupe-7"
+    },
+    {
+      "id": "tool-ponytail",
+      "name": "Ponytail",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "An agent skill harness benchmarked in Claude Code that cuts output code by 53% and token cost by 26% while improving test coverage.",
+      "for": "Developers wanting succinct, test-backed code from autonomous terminal agents.",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    }
+  ]
+}

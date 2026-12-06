@@ -1,0 +1,556 @@
+{
+  "number": 11,
+  "date": "2026-12-06",
+  "headline": "Morning brief: CSS corner-shape, AI agent harnesses, and UI craft",
+  "dontMiss": [
+    "Test Josh W. Comeau’s new CSS `corner-shape` property to create diagonal, retro-sci-fi corners without extra wrapper elements.",
+    "Run the app-store-compliance checklist on your current mobile build to catch 128 common rejection patterns before submission.",
+    "Review your AI agent's permission boundaries to ensure consent screens clearly show what the agent can spend and do."
+  ],
+  "brief": [
+    {
+      "story": "an-angled-tag-five-ways-on-the-web",
+      "title": "Five ways to code an angled tag.",
+      "text": "Frontend Masters explores techniques for complex tag shapes, highlighting the new CSS border-shape property."
+    },
+    {
+      "story": "designing-permission-harnesses-and-consent-ui-for-ai-agents",
+      "title": "Designing permission harnesses for AI agents.",
+      "text": "Product teams are rethinking how agents handle supervision and when they should pause to ask for human confirmation."
+    },
+    {
+      "story": "creating-beveled-corners-with-css-corner-shape",
+      "title": "Creating beveled corners with CSS corner-shape.",
+      "text": "Josh W. Comeau shares advanced techniques for building retro-sci-fi layouts using diagonal corners."
+    },
+    {
+      "story": "app-store-compliance-playbook-for-mobile-builds",
+      "title": "App store compliance playbook for mobile builds.",
+      "text": "A new open-source playbook provides a pre-submission guard featuring 128 documented rejection patterns for the App Store and Google Play. It includes privacy…"
+    },
+    {
+      "story": "superpowers-agentic-skills-framework-for-coding-workflows",
+      "title": "Superpowers agentic skills framework for coding workflows.",
+      "text": "A trending open-source repository provides a complete software development methodology for coding agents, built on composable skills and instructional…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "an-angled-tag-five-ways-on-the-web",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "An angled tag, five ways on the web",
+      "summary": "Frontend Masters reviews five different techniques to build angled tags, comparing the pros and cons of each approach. The research highlights the new CSS `border-shape` property as the cleanest native solution.",
+      "why": "Developers often waste time building fragile wrapper elements for geometric UI tags. Knowing the modern CSS primitive saves layout overhead.",
+      "forTeam": "Refactor custom shape components using native CSS properties where browser support allows, dropping redundant SVG or pseudo-element hacks.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/an-angled-tag-five-ways/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Josh W. Comeau: Creating Beveled Corners with “corner-shape”",
+          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
+        }
+      ]
+    },
+    {
+      "id": "app-store-compliance-playbook-for-mobile-builds",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "App store compliance playbook for mobile builds",
+      "summary": "A new open-source playbook provides a pre-submission guard featuring 128 documented rejection patterns for the App Store and Google Play. It includes privacy manifest checks and regulatory deadline trackers.",
+      "why": "Mobile app rejections delay client product launches and tie up engineering bandwidth right before shipping deadlines.",
+      "forTeam": "Run the compliance checks against ongoing mobile app builds to catch privacy manifest errors early.",
+      "published": "2026-12-06",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/mjmirza/app-store-compliance"
+        }
+      ]
+    },
+    {
+      "id": "superpowers-agentic-skills-framework-for-coding-workflows",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Superpowers agentic skills framework for coding workflows",
+      "summary": "A trending open-source repository provides a complete software development methodology for coding agents, built on composable skills and instructional harnesses. It integrates with tools like Claude Code and Cursor to improve agent reliability.",
+      "why": "Structured agent methodologies reduce hallucination rates and make automated code generation far more predictable.",
+      "forTeam": "Review the agent harness instruction structure to refine how local coding assistants handle multi-step development tasks.",
+      "published": "2026-12-06",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "name": "GitHub trending: DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ]
+    },
+    {
+      "id": "creating-beveled-corners-with-css-corner-shape",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Creating beveled corners with CSS corner-shape",
+      "summary": "Josh W. Comeau shares sophisticated tricks for using the new `corner-shape` CSS property. The guide demonstrates how to build a retro-sci-fi aesthetic with diagonal corners everywhere without complex clip-paths.",
+      "why": "Clean geometric design details elevate SaaS dashboard aesthetics and marketing pages without adding DOM bloat.",
+      "forTeam": "Test the `corner-shape` property on upcoming card and button components for client web projects.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "joshwcomeau.com",
+          "url": "https://www.joshwcomeau.com/css/bevel-corners/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Frontend Masters: An Angled Tag, Five Ways",
+          "url": "https://blog.master.dev/an-angled-tag-five-ways/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs-releases-tui-for-fast-native-terminal-apps",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Labs releases TUI for fast native terminal apps",
+      "summary": "Vercel Labs introduced a TypeScript toolkit for building fast terminal user interface apps that compile directly to native binaries. The repository focuses on speed and lightweight client execution.",
+      "why": "Command-line tools and local developer utilities can now be rapidly prototyped using familiar TypeScript workflows.",
+      "forTeam": "Evaluate the TypeScript TUI toolkit when building internal developer dashboards or CLI automation utilities.",
+      "published": "2026-12-05",
+      "buzz": "336 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/tui"
+        }
+      ]
+    },
+    {
+      "id": "editorial-diagram-design-agent-skill-for-coding-assistants",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Editorial diagram design agent skill for coding assistants",
+      "summary": "An open-source agent skill generates self-contained HTML and SVG architecture diagrams tailored for coding assistants like Claude Code and Cursor. It supports 54 diagram types without relying on external styling frameworks.",
+      "why": "Clear system diagrams improve documentation quality for complex SaaS platform architecture and multi-tenant backends.",
+      "forTeam": "Install the diagram skill into local coding agent environments to standardise technical architecture outputs.",
+      "published": "2026-12-06",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ]
+    },
+    {
+      "id": "ponytail-optimization-skill-for-minimalist-agent-coding",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Ponytail optimization skill for minimalist agent coding",
+      "summary": "Ponytail is an agent skill designed to make coding assistants write less code by focusing on high-leverage edits. Benchmarks show significant reductions in token usage and execution time while maintaining test coverage.",
+      "why": "Bloated AI-generated codebases slow down maintenance and increase technical debt across client projects.",
+      "forTeam": "Adopt minimalist prompt constraints in agent configuration files to prevent unnecessary boilerplate generation.",
+      "published": "2026-12-06",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "pre-indexed-code-knowledge-graph-for-local-ai-assistants",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Pre-indexed code knowledge graph for local AI assistants",
+      "summary": "Codegraph maintains a local, pre-indexed code knowledge graph that auto-synchronizes on code changes for tools like Claude Code and Cursor. It minimizes token consumption and reduces unnecessary tool calls.",
+      "why": "Large repositories burn through API token limits quickly when agents search for contextual definitions.",
+      "forTeam": "Set up local code knowledge indexing for active development repos to speed up agent context retrieval.",
+      "published": "2026-12-06",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/colbymchenry/codegraph"
+        }
+      ]
+    },
+    {
+      "id": "confusing-activity-metrics-with-actual-ai-productivity-outco",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Confusing activity metrics with actual AI productivity outcomes",
+      "summary": "Industry analysis examines common AI productivity myths, noting that raw output volume often masks a lack of user value and meaningful product outcomes.",
+      "why": "Measuring developer output purely by lines of generated code or commit frequency can lead teams to ship low-quality features.",
+      "forTeam": "Focus review metrics on user impact and code maintainability rather than raw generation speed.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/data-science-collective/confusing-activity-metrics-with-outcomes-ai-productivity-myths-b4da8b18c6e0?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "prototyping-website-layouts-with-google-stitch-and-ai-tools",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Prototyping website layouts with Google Stitch and AI tools",
+      "summary": "Design workflows demonstrate how to use AI layout generators to overcome blank-canvas syndrome before bringing structure into production codebases.",
+      "why": "Rapid visual generation accelerates early-stage concept exploration for SaaS startups and web projects.",
+      "forTeam": "Test AI layout generators for initial landing page wireframing before executing production builds in Framer or Next.js.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@wl8380/stop-staring-at-a-blank-canvas-let-google-stitch-design-your-website-then-bring-it-to-life-110e3e9cf1cb?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "designing-saas-dashboards-backwards-from-user-decisions",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing SaaS dashboards backwards from user decisions",
+      "summary": "UX research emphasizes that successful SaaS dashboards must start from the specific decision a user needs to make, rather than aggregating arbitrary metrics onto a single screen.",
+      "why": "Dashboards that fail to support immediate operational decisions get opened once and subsequently ignored by users.",
+      "forTeam": "Audit current FinTech and SaaS dashboard designs to ensure primary action metrics take visual precedence.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@nebsdev1/why-most-saas-dashboards-get-opened-once-and-then-ignored-52b620db334f?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "design-leadership-shift-from-managing-craft-to-managing-syst",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Design leadership shift from managing craft to managing systems",
+      "summary": "A review of design evolution highlights that design leaders spend increasingly less time managing individual craft and more time maintaining adaptive, data-informed design systems.",
+      "why": "Scaling UI consistency across multiple client products requires treating design systems as living software infrastructure.",
+      "forTeam": "Incorporate automated token synchronization between Figma libraries and frontend repositories.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/one-year-later-what-actually-changed-in-design-since-i-started-this-series-af11c84294b7?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "creating-reusable-components-for-multi-page-design-systems",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Creating reusable components for multi-page design systems",
+      "summary": "Design workflows highlight the efficiency of building complex UI elements once as master components and dropping them across multi-page projects without manual duplication.",
+      "why": "Reusable component architectures prevent inconsistent visual updates across large marketing and app design files.",
+      "forTeam": "Verify that all recurring UI blocks in active Figma files are converted to master components with proper variants.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/design-a-label-once-reuse-it-in-every-project-85ad039e2209?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "why-side-projects-fail-from-feature-bloat-rather-than-polish",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Why side projects fail from feature bloat rather than polish",
+      "summary": "Product analysis shows that designers and builders frequently abandon side projects by burying core value under excessive menus and secondary features instead of validating with real users.",
+      "why": "Feature creep delays product validation and wastes design cycles on non-essential UI components.",
+      "forTeam": "Strip out non-critical features from current early-stage prototypes to focus user testing sessions on core flows.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-small-side-projects-die-from-adding-features-not-from-missing-them-4872482f50a0?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-permission-harnesses-and-consent-ui-for-ai-agents",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Designing permission harnesses and consent UI for AI agents",
+      "summary": "Product design discussions focus on agent supervision interfaces, exploring how permission screens should clearly communicate what an agent can access, spend, and execute before asking for human sign-off.",
+      "why": "Users will not adopt autonomous features if consent dialogs fail to build clear trust and operational transparency.",
+      "forTeam": "Design explicit permission boundary states for upcoming AI-driven product features.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/designing-the-harness-when-should-your-ai-agent-ask-first-9c2c7cf95680?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "testing-interface-affordances-through-user-observation",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Testing interface affordances through user observation",
+      "summary": "A UX teardown of item inspection screens reveals common failure points in visual affordances and explains how minor layout adjustments improve interactive clarity.",
+      "why": "Users struggle with custom UI interactions when visual cues do not clearly indicate clickable or draggable elements.",
+      "forTeam": "Run a quick heuristic evaluation on custom dashboard controls to check interactive affordance clarity.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "sudeeptobose.medium.com",
+          "url": "https://sudeeptobose.medium.com/i-watched-people-play-my-portfolio-heres-what-it-taught-me-about-affordances-949ddd753eda?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "pinning-responsive-banners-in-figma-for-fluid-widths",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Pinning responsive banners in Figma for fluid widths",
+      "summary": "Figma workflow tips demonstrate how to pin banner elements so titles and key graphics survive responsive resizing across different viewport breakpoints without clipping.",
+      "why": "Broken banner layouts during responsive scaling create messy handoffs for frontend developers.",
+      "forTeam": "Apply explicit constraint pinning to header and banner components in Figma artboards.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/pin-a-banner-so-it-survives-any-width-661d453a30aa?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "fixing-generic-ai-website-aesthetics-and-purple-gradients",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Fixing generic AI website aesthetics and purple gradients",
+      "summary": "Design commentary analyzes why AI website generators default to identical purple gradients, standard typography, and three-card layouts, offering five practical fixes to ensure brand originality.",
+      "why": "Client landing pages built with unedited AI templates look generic and fail to stand out in competitive markets.",
+      "forTeam": "Override default AI builder color palettes and typography stacks with bespoke brand guidelines on web projects.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-does-every-ai-website-look-purple-5-fixes-so-yours-doesnt-a60ad778512f?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "kadewe-brand-identity-built-from-architectural-facade-elemen",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "KaDeWe brand identity built from architectural facade elements",
+      "summary": "Studio Chapeaux designed the KaDeWe brand identity using structural cues directly from the Berlin department store's facade, incorporating custom typefaces and bespoke packaging.",
+      "why": "Grounding a visual identity in physical architecture provides a strong narrative anchor for retail and brand design projects.",
+      "forTeam": "Explore architectural details when conceptualizing offline-to-online brand identity systems for clients.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-kadewe-brand-identity-studio-chapeaux/"
+        }
+      ]
+    },
+    {
+      "id": "yury-ostromentsky-s-inverted-backslanted-typography-series",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Yury Ostromentsky’s inverted backslanted typography series",
+      "summary": "A deep dive into reverse-slanted typography showcases five sharp styles ranging from Gothic Blackletter to Super, driven by experimental editorial design concepts.",
+      "why": "Unconventional typography variations help editorial and branding projects break away from standard geometric sans-serif trends.",
+      "forTeam": "Test reverse-slant type treatments on experimental title lockups and editorial branding concepts.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-yury-ostromentskys-inverted-backslanted-series/"
+        }
+      ]
+    },
+    {
+      "id": "ai-growth-sparks-design-resurgence-in-human-handwriting-font",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "AI growth sparks design resurgence in human handwriting fonts",
+      "summary": "Monotype’s Jordan Bell discusses how the rise of machine-generated design has triggered an increasing market desire for authentic human imperfection in typography.",
+      "why": "Brands seek organic touchpoints to counter sterile digital aesthetics in modern marketing campaigns.",
+      "forTeam": "Incorporate human-crafted typography accents into brand identity projects seeking warmth and approachability.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts"
+        }
+      ]
+    },
+    {
+      "id": "photorealistic-logo-design-trends-and-brand-clarity",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Photorealistic logo design trends and brand clarity",
+      "summary": "Design analysis examines the pros and cons of photorealistic logo execution, highlighting the balance between striking visual execution and brand recognition at small scales.",
+      "why": "Overly complex photographic logos often fail when rendered as favicons or mobile app icons.",
+      "forTeam": "Stress-test detailed logo concepts at small scales across mobile screens and dark backgrounds.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/this-brand-really-takes-the-cookie-with-its-photorealistic-logo-design"
+        }
+      ]
+    },
+    {
+      "id": "mother-design-s-civic-identity-system-for-brooklyn-org",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Mother Design’s civic identity system for Brooklyn Org",
+      "summary": "Mother Design built a brand identity for Brooklyn Org utilizing courtyard-cut typography and postcard frames to establish a distinctive local presence without relying on tired geographic clichés.",
+      "why": "Localised civic branding requires structural visual metaphors that resonate authentically with communities.",
+      "forTeam": "Incorporate custom cutout typographic treatments in local identity projects to avoid generic visual tropes.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/mother-designs-civic-brand-identity-brooklyn-org/"
+        }
+      ]
+    },
+    {
+      "id": "running-a-one-person-design-and-development-studio",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "Running a one-person design and development studio",
+      "summary": "Nick de Jardine shares insights from fourteen years of running Grafik as a solo practice, handling every website from initial concept through production launch.",
+      "why": "Understanding solo studio workflows helps agency teams streamline end-to-end project execution and client management.",
+      "forTeam": "Adopt streamlined single-developer handoff habits from solo studio practices to reduce overhead on smaller builds.",
+      "published": "2026-12-05",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/05/grafik/"
+        }
+      ]
+    },
+    {
+      "id": "building-a-personal-cross-browser-testing-checklist",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Building a personal cross-browser testing checklist",
+      "summary": "Smashing Magazine outlines a practical cross-browser testing checklist covering key elements to verify, how to automate checks, and lessons learned from production releases.",
+      "why": "Catching cross-browser rendering bugs before deployment prevents post-launch client escalation.",
+      "forTeam": "Integrate the browser testing checklist into the standard pre-launch review process for web apps.",
+      "published": "2026-12-01",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-forma",
+      "name": "Forma",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents, providing a 3D B-rep modeling engine, CLI, and MCP server.",
+      "for": "Developers building 3D automation workflows and spatial computing prototypes.",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "id": "tool-firecrawl",
+      "name": "Firecrawl",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Knowledge infrastructure that connects AI agents to live web search, page reading, and automated data extraction.",
+      "for": "Developers building research assistants and automated RAG pipelines.",
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "id": "tool-desktop-commander-mcp",
+      "name": "Desktop Commander MCP",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "An MCP server for Claude providing terminal control, file system search, and diff file editing capabilities using host subscriptions.",
+      "for": "Developers looking to expand local coding agent execution power without incurring extra API token costs.",
+      "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP"
+    },
+    {
+      "id": "tool-twenty",
+      "name": "Twenty",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "An open-source CRM built specifically for technical teams and designed for AI integration with custom data models.",
+      "for": "Developers building custom internal tools and client CRM systems.",
+      "url": "https://github.com/twentyhq/twenty"
+    },
+    {
+      "id": "tool-blender-ai-mcp-addon",
+      "name": "Blender AI MCP Addon",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "An AI assistant and Model Context Protocol server for Blender offering visual chat, scene tools, and multi-agent Python scripting workflows.",
+      "for": "Designers and developers working on 3D pipelines and automated asset generation.",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    }
+  ]
+}

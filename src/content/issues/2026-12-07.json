@@ -1,0 +1,523 @@
+{
+  "number": 12,
+  "date": "2026-12-07",
+  "headline": "Chrome DevTools launches official MCP server for coding agents",
+  "dontMiss": [
+    "Hook Chrome DevTools MCP into Cursor or Claude Code to give your coding assistant live inspection of running browser DOM and styles.",
+    "Audit client mobile banking and fintech flow diagrams against service blueprint layers before finishing the high-fidelity UI.",
+    "Draft a taste rulebook markdown file documenting agency typography and spacing rules to guide your generative UI prompts."
+  ],
+  "brief": [
+    {
+      "story": "chrome-devtools-mcp-brings-browser-inspection-to-coding-agen",
+      "title": "Chrome DevTools releases an official MCP server for coding agents.",
+      "text": "The tool allows agents like Claude, Cursor, and Copilot to inspect and control a live Chrome browser session directly via CLI or MCP."
+    },
+    {
+      "story": "openui-creates-an-open-streaming-standard-for-generative-ui",
+      "title": "OpenUI establishes an open streaming framework for generative interfaces.",
+      "text": "The framework provides a compact streaming language with first-party runtimes for React, Vue, Svelte, and Angular."
+    },
+    {
+      "story": "cursor-introduces-multiplayer-cloud-agents-across-workspace-",
+      "title": "Cursor rolls out multiplayer cloud agents.",
+      "text": "Cloud Agents now run as team service accounts across Slack, Teams, Linear, and GitHub with per-user authentication and tracking."
+    },
+    {
+      "story": "figma-make-shows-friction-when-moving-from-demos-to-producti",
+      "title": "Practical evaluations reveal production limitations in Figma Make.",
+      "text": "While demo output looks rapid, real-world tests indicate significant cleanup is needed before screens adhere to production systems."
+    },
+    {
+      "story": "apple-reportedly-weighs-dedicated-app-store-for-agentic-ai",
+      "title": "Apple reportedly explores an App Store dedicated to agentic AI.",
+      "text": "Reports suggest Apple is bundling third-party Siri agent extensions into a dedicated application marketplace."
+    }
+  ],
+  "stories": [
+    {
+      "id": "chrome-devtools-mcp-brings-browser-inspection-to-coding-agen",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Chrome DevTools MCP brings browser inspection to coding agents",
+      "summary": "The Chrome DevTools team released chrome-devtools-mcp, an official Model Context Protocol server and CLI. It lets coding assistants such as Claude, Cursor, and Copilot inspect and control a live Chrome browser directly.",
+      "why": "Agents can directly view DOM trees, console logs, and network requests instead of relying on manually pasted developer errors.",
+      "forTeam": "Connect the MCP server to your local Cursor or Claude Code setup to debug front-end rendering glitches in live web sessions.",
+      "published": "2026-12-07",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+        }
+      ]
+    },
+    {
+      "id": "openui-creates-an-open-streaming-standard-for-generative-ui",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "OpenUI creates an open streaming standard for generative UI",
+      "summary": "OpenUI is an open-source, framework-agnostic Generative UI framework powered by a compact, streaming-first language. It ships first-party runtimes for React, Vue, Svelte, and Angular, with built-in component libraries and ready-to-use chat interfaces.",
+      "why": "Generative UI in client SaaS MVPs often requires custom component streaming pipelines that lock teams into single frameworks.",
+      "forTeam": "Evaluate the React runtime to explore streaming structured UI components directly from LLM responses into design system layouts.",
+      "published": "2026-12-07",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ]
+    },
+    {
+      "id": "cursor-introduces-multiplayer-cloud-agents-across-workspace-",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Cursor introduces multiplayer cloud agents across workspace tools",
+      "summary": "Cursor announced that its Cloud Agents are now built for multiplayer teamwork and steering across Slack, Microsoft Teams, Linear, GitHub, and Jira. They operate as team service accounts configured with per-user authentication, attribution, and billing.",
+      "why": "Cross-functional handoffs between issue trackers and development agents become visible to designers and project leads inside Slack and Linear.",
+      "forTeam": "Configure a shared service account in Slack or Linear to monitor agent work without requiring individual local IDE sessions.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "Cursor changelog",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on Cursor changelog",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        }
+      ]
+    },
+    {
+      "id": "figma-make-shows-friction-when-moving-from-demos-to-producti",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma Make shows friction when moving from demos to production files",
+      "summary": "Hands-on testing of Figma Make highlights that while initial demo output looks impressive, the tool creates risks if treated as complete UI. The generated work requires significant cleanup before reaching production standards.",
+      "why": "Relying on one-click AI canvas generation without rigorous design system alignment leads to fragmented component libraries.",
+      "forTeam": "Treat Figma Make screens as early layout sketches, and rebuild all production frames using verified design system components.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@Shirupam/figma-make-is-great-at-demos-here-is-where-it-breaks-in-real-work-8720bd12e95c?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "service-blueprinting-bridges-mobile-ui-actions-with-banking-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Service blueprinting bridges mobile UI actions with banking processes",
+      "summary": "A practical guide outlines how mobile banking actions like transfers and applications hide dozens of backend processes, validation checks, and data exchanges. Service blueprints map visible user interactions directly to underlying organizational workflows.",
+      "why": "Fintech clients often experience flow drop-offs when edge cases and external verification states are omitted from early wireframes.",
+      "forTeam": "Map out systemic delays and error states in a blueprint before finalizing user journeys for client fintech dashboards.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/service-blueprint-how-to-map-a-banking-service-db3a3f16cec7?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "fluent-ai-drafts-introduce-a-hidden-editing-tax-during-revie",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Fluent AI drafts introduce a hidden editing tax during review",
+      "summary": "Generative AI tools quickly produce readable briefs and copy, but measuring productivity solely by draft speed overlooks review overhead. Polished phrasing often masks unconfirmed assumptions, open product decisions, and missing details.",
+      "why": "Well-written agency deliverables generated by AI can slip into production with unverified client assumptions.",
+      "forTeam": "Highlight open decisions and factual gaps in bold before letting AI tools polish brief prose.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-hidden-editing-tax-of-fluent-ai-drafts-507390c77c24?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "user-research-realigns-product-priorities-for-moon-tracker-c",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "User research realigns product priorities for moon tracker Chandra",
+      "summary": "During development of the moon tracker app Chandra, user research, real usage patterns, and Google Play setbacks prompted a major redesign. Users primarily came for the Panchang calendar rather than the moon phase tracker, forcing homepage and navigation overhauls.",
+      "why": "Analytics and early user testing frequently show that secondary features provide the actual retention hook for mobile applications.",
+      "forTeam": "Review analytics on early client MVP launches to verify if user activity matches your intended primary user journey.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-built-a-moon-tracker-people-came-for-the-panchang-30f347e721fc?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "dixonbaxi-builds-modular-identity-system-for-royal-exchange-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "DixonBaxi builds modular identity system for Royal Exchange Theatre",
+      "summary": "DixonBaxi redesigned the visual identity for Manchester's Royal Exchange Theatre at 50, centering the brand on a loose mint script wordmark. The mark anchors a modular poster system designed for flexible cultural programming.",
+      "why": "Combining expressive typographic marks with rigid structural poster grids allows branding to stay recognizable across diverse media.",
+      "forTeam": "Study the balance between expressive hand-drawn lettering and modular poster grids for upcoming agency brand campaigns.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-royal-exchange-theatre-identity-dixonbaxi/"
+        }
+      ]
+    },
+    {
+      "id": "adc-young-guns-23-identity-deploys-kinetic-typography-on-sli",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "ADC Young Guns 23 identity deploys kinetic typography on sliced grids",
+      "summary": "Designer Khyati Trehan created the visual identity for ADC Young Guns 23, utilizing Inter's circled glyphs as rotating wheels over sliced 8x8 grids and cohort cubes. The characters inside the ring motifs animate dynamically across promotional formats.",
+      "why": "Variable type and geometric slicing offer strong visual inspiration for high-energy tech event and campaign landing pages.",
+      "forTeam": "Experiment with modular grid slicing and circular typography badges in Figma for agency branding pitches.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/khyati-trehans-explosive-visual-identity-adc-young-guns-23/"
+        }
+      ]
+    },
+    {
+      "id": "prototyping-in-code-with-claude-accelerates-webflow-staging",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "Prototyping in code with Claude accelerates Webflow staging",
+      "summary": "A designer workflow transition illustrates prototyping complete web experiences in code with Claude before importing sections into Webflow via the Webflow MCP. Providing structured context enables smooth handoffs without manually scripting interactions from scratch.",
+      "why": "Connecting code prototypes directly to Webflow via MCP shortens the interaction design and staging cycle.",
+      "forTeam": "Test the Webflow MCP integration to transfer coded interactive layout sections directly into client Webflow builds.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/product-design-with-ai-how-the-webflow-mcp-brings-my-designs-to-life-c52987aca3c6?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "around-mont-blanc-structures-hiking-memoirs-into-an-index-we",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Around Mont Blanc structures hiking memoirs into an index website",
+      "summary": "A digital travel project chronicles twelve days on the Tour du Mont Blanc as an interactive web index at aroundmontblanc.vercel.app. The layout draws aesthetic inspiration from alpine scenery and classic animation to present nature photography.",
+      "why": "Index-based editorial navigation offers an engaging alternative to standard vertical blog layouts for lifestyle and travel clients.",
+      "forTeam": "Explore structured index and card navigation for client travel, lifestyle, and storytelling web projects.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/building-around-mont-blanc-a727ac067528?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "shadcn-admin-delivers-a-responsive-dashboard-template-in-vit",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Shadcn-Admin delivers a responsive Dashboard template in Vite",
+      "summary": "Developer Sat Naing released shadcn-admin, an open-source admin dashboard UI built with Shadcn UI and Vite. The dashboard collection is designed specifically for accessibility, responsiveness, and rapid integration into web applications.",
+      "why": "Standardizing client SaaS MVPs on Shadcn and Vite ensures accessible primitives without bloated dashboard dependencies.",
+      "forTeam": "Use the repository structure as a baseline component template for multi-tenant SaaS admin portals.",
+      "published": "2026-12-07",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/satnaing/shadcn-admin"
+        }
+      ]
+    },
+    {
+      "id": "vphone-windows-runs-virtual-ios-apps-on-windows-via-vulkan",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vphone-Windows runs virtual iOS apps on Windows via Vulkan",
+      "summary": "The vphone-windows project enables running full iOS as a windowed application on x86-64 Windows hardware. It utilizes an emulated virtual iPhone running inside QEMU with GPU rendering accelerated through Vulkan.",
+      "why": "Developers on Windows machines can test iOS UI components and behaviors without requiring dedicated macOS hardware.",
+      "forTeam": "Test local cross-platform web and mobile viewports on Windows workstations running the emulated iOS container.",
+      "published": "2026-12-07",
+      "buzz": "550 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/atomsprout/vphone-windows"
+        }
+      ]
+    },
+    {
+      "id": "datasette-apps-embeds-sandboxed-html-and-javascript-interfac",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Datasette Apps embeds sandboxed HTML and JavaScript interfaces",
+      "summary": "Datasette Apps allows developers to build custom HTML and JavaScript applications directly inside Datasette. The apps run in a secure sandbox with controlled query access to attached databases, demonstrated with an interactive dashboard.",
+      "why": "Sandboxed client-side data apps enable quick reporting prototypes without spinning up dedicated backend services.",
+      "forTeam": "Build lightweight internal data viewing tools by packaging static HTML and JavaScript widgets over structured databases.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+        }
+      ]
+    },
+    {
+      "id": "copycopy-showcases-clean-jetpack-compose-reader-architecture",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Copycopy showcases clean Jetpack Compose reader architecture",
+      "summary": "Copycopy is an open-source, ad-free Android reader application built natively using Kotlin, Jetpack Compose, and Material 3 design guidelines. The repository emphasizes lightweight, clean mobile UI development.",
+      "why": "It serves as a clean architectural reference for modern Jetpack Compose layouts and Material 3 theming.",
+      "forTeam": "Review the Compose component structures to refine state management and reading interfaces in native Android projects.",
+      "published": "2026-12-02",
+      "buzz": "282 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sui1559/Copycopy"
+        }
+      ]
+    },
+    {
+      "id": "dhs-trusted-tester-framework-evaluates-flashing-web-content",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "DHS Trusted Tester framework evaluates flashing web content",
+      "summary": "Piccalilli examined accessibility requirements for evaluating flashing website content based on the DHS Trusted Tester certification standards. The guide highlights testing methodologies to identify seizure hazards and accessibility compliance failures.",
+      "why": "Fintech, EdTech, and interactive agency sites must comply with WCAG flashing content criteria to prevent health risks and pass audits.",
+      "forTeam": "Audit high-contrast animations and promotional banners against WCAG flash frequency thresholds before deployment.",
+      "published": "2026-12-02",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/testing-flashing-content-for-accessibility-issues/?ref=main-rss-feed"
+        }
+      ]
+    },
+    {
+      "id": "apple-reportedly-weighs-dedicated-app-store-for-agentic-ai",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Apple reportedly weighs dedicated App Store for agentic AI",
+      "summary": "Reports indicate Apple is advancing Siri into an agentic AI assistant integrated with third-party services. Bloomberg's Mark Gurman suggests Apple could bundle these third-party agentic extensions into an App Store section or ecosystem.",
+      "why": "An agent marketplace on iOS will shift third-party mobile integrations toward agent-friendly APIs and app shortcuts.",
+      "forTeam": "Begin structuring mobile app features into callable system actions and schemas to prepare for agent ecosystem discovery.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261206/p7#a261206p7"
+        }
+      ]
+    },
+    {
+      "id": "satya-nadella-highlights-cost-efficiency-as-primary-ai-diffe",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Satya Nadella highlights cost efficiency as primary AI differentiator",
+      "summary": "Satya Nadella noted that modern AI models are already capable enough for routine office workflows, shifting enterprise advantage toward maximizing outcomes relative to the cost of intelligence. He defined two industry frontiers: building intelligence and building with intelligence.",
+      "why": "Agency AI engineering must focus on inference cost, token caching, and pragmatic task completion rather than chasing frontier parameter sizes.",
+      "forTeam": "Audit model selection across internal automation pipelines to favor efficient, low-cost LLM endpoints for everyday tasks.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261206/p13#a261206p13"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-pauses-next-claude-release-citing-internal-safety-",
+      "section": "industry",
+      "team": "dev",
+      "featured": false,
+      "title": "Anthropic pauses next Claude release citing internal safety checks",
+      "summary": "Anthropic has delayed the rollout of its next Claude model release, citing safety concerns and testing requirements before general availability.",
+      "why": "Release freezes at frontier labs emphasize the necessity of maintaining model-agnostic abstraction layers in agency client apps.",
+      "forTeam": "Ensure all client AI features route through unified gateway providers to swap models without downtime.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "everything-claude-code-compiles-production-configs-and-agent",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Everything-Claude-Code compiles production configs and agent skills",
+      "summary": "An Anthropic hackathon winner open-sourced everything-claude-code, a toolkit of production-ready agents, skills, hooks, rules, commands, and MCP configurations. The setup reflects more than 10 months of intensive daily development on real products.",
+      "why": "Developers can adopt battle-tested CLI agent configurations rather than constructing tool permissions and hook rules from scratch.",
+      "forTeam": "Inspect the repository's rule sets and hook structures to harden our agency's Claude Code workflows.",
+      "published": "2026-12-07",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/WorldFlowAI/everything-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "omniroute-provides-free-open-source-gateway-for-multi-model-",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "OmniRoute provides free open-source gateway for multi-model routing",
+      "summary": "OmniRoute is an open-source, MIT-licensed AI gateway offering a single OpenAI-compatible endpoint supporting 412 providers and over 1,430 models. Built by Diego Souza, it includes smart routing, quota-aware fallback, caching, and token compression for Cursor and Claude Code.",
+      "why": "Centralized routing and token compression drastically reduce client API billing and eliminate rate-limit disruptions.",
+      "forTeam": "Deploy an OmniRoute gateway instance to manage agency-wide agent routing, model fallbacks, and token caching.",
+      "published": "2026-12-07",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cheaper-inference/OmniRoute"
+        }
+      ]
+    },
+    {
+      "id": "industry-shifts-from-unguided-vibe-coding-toward-agentic-eng",
+      "section": "trends",
+      "team": "both",
+      "featured": false,
+      "title": "Industry shifts from unguided vibe coding toward agentic engineering",
+      "summary": "Analysis explores why industry leaders have moved past unverified 'prompt-and-pray' vibe coding toward structured agentic engineering. Modern workflows emphasize diff reviews, deterministic scaffolding, and architectural constraints over blind acceptance of generated code.",
+      "why": "Agency client platforms require predictable, maintainable architectures that informal vibe-coding cannot reliably sustain.",
+      "forTeam": "Mandate strict PR diff reviews and automated test verification for all agent-generated code branches.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "roanbrasil.medium.com",
+          "url": "https://roanbrasil.medium.com/from-vibe-coding-to-agentic-engineering-why-karpathy-himself-moved-past-prompt-and-pray-in-2f26286ac2ed?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "teach-your-taste-to-ai-agents-using-a-single-rulebook-file",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Teach your taste to AI agents using a single rulebook file",
+      "summary": "A practical methodology shows how keeping a single documentation file of visual rules, spacing limits, and past corrections allows an AI agent to match designer aesthetic standards. Every design critique is converted into an explicit line in the file.",
+      "why": "Systematizing subjective agency taste into clear machine-readable guidelines prevents generic AI layouts.",
+      "forTeam": "Create a project-specific guidelines file listing typographic scale, palette restrictions, and component constraints before generating UI screens.",
+      "published": "2026-12-06",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/the-one-file-that-teaches-ai-your-taste-1f0f72688c11?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Muzli: AI said “done”. It wasn’t.",
+          "url": "https://medium.muz.li/ai-said-done-it-wasnt-137765931a17?source=rss----5969bf7021a3---4"
+        },
+        {
+          "name": "Muzli: How I set up AI to work like a small design team",
+          "url": "https://medium.muz.li/how-i-set-up-ai-to-work-like-a-small-design-team-db1412ae30b9?source=rss----5969bf7021a3---4"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "An official MCP server and CLI that allows coding agents to inspect, manipulate, and debug live browser DOM, console logs, and network traffic.",
+      "for": "Front-end and app developers debugging web interfaces with agents.",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "id": "tool-openui",
+      "name": "OpenUI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A full-stack, framework-agnostic generative UI framework centered on a compact streaming language with runtimes for React, Vue, Svelte, and Angular.",
+      "for": "Developers building dynamic streaming UI and chat components in SaaS applications.",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "id": "tool-cursor-cloud-agents",
+      "name": "Cursor Cloud Agents",
+      "kind": "ai",
+      "team": "both",
+      "rating": 9,
+      "text": "Multiplayer agents that operate across Slack, Linear, Teams, and GitHub as shared service accounts with individual attribution.",
+      "for": "Cross-functional teams coordinating agent tasks across issue trackers and communication channels.",
+      "url": "https://cursor.com/changelog/multiplayer-slack"
+    },
+    {
+      "id": "tool-context-mode",
+      "name": "Context Mode",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A local plugin for 11 coding agents that keeps command and tool outputs out of context windows using sandboxed SQLite FTS5 search.",
+      "for": "Developers running complex agent workflows while conserving model context budgets.",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "id": "tool-voicestudio",
+      "name": "VoiceStudio",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A fully local audio studio for voice cloning, voice design, dubbing, dictation, and transcription across 646 languages.",
+      "for": "Designers and developers building localized media, audiobooks, and accessibility voiceovers.",
+      "url": "https://github.com/debpalash/VoiceStudio"
+    }
+  ]
+}

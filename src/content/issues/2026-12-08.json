@@ -1,0 +1,477 @@
+{
+  "number": 13,
+  "date": "2026-12-08",
+  "headline": "Interoperable Agent Context and JSON Component Contracts Lead Today",
+  "dontMiss": [
+    "Install context-mode CLI to compress tool outputs and cut token usage during agent coding sessions.",
+    "Audit design system components to ensure JSON contracts exist prior to Figma library updates.",
+    "Add an anti-sycophancy rule to your AI assistant prompt to get unbiased critiques on UI layouts."
+  ],
+  "brief": [
+    {
+      "story": "tech-leaders-commit-to-interoperable-context-standards-for-a",
+      "title": "Major tech leaders back cross-platform AI agent standards.",
+      "text": "OpenAI, Nvidia, Microsoft, and Notion are adopting Interoperable Context standards to allow AI agents to share skills and context across systems."
+    },
+    {
+      "story": "component-contracts-unify-design-systems-across-figma-and-co",
+      "title": "Design systems adopt single-source JSON component contracts.",
+      "text": "Teams are defining components as JSON facts and Markdown reasoning to generate Figma files, React code, and documentation from one source."
+    },
+    {
+      "story": "context-mode-plugin-cuts-agent-prompt-overhead-by-99-percent",
+      "title": "Local plugin cuts agent prompt context bloat by 99 percent.",
+      "text": "Context Mode isolates tool output from LLM context windows using SQLite search across 11 coding agent platforms."
+    },
+    {
+      "story": "native-css-random-function-generates-geometric-shapes-withou",
+      "title": "Native CSS random functions generate shapes without JavaScript.",
+      "text": "Developers can now build dynamic layout variations and random geometric CSS shapes directly within stylesheets."
+    },
+    {
+      "story": "hosted-ai-app-builder-anything-announces-platform-shutdown",
+      "title": "Vibe coding platform Anything shuts down hosted app service.",
+      "text": "The hosted AI builder is going offline, highlighting the need to export generated client prototypes to self-hosted codebases."
+    }
+  ],
+  "stories": [
+    {
+      "id": "component-contracts-unify-design-systems-across-figma-and-co",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Component contracts unify design systems across Figma and code",
+      "summary": "Every component in this design system begins as a JSON contract file for facts and a Markdown file for reasoning. Figma assets, React components, Angular modules, and documentation are then generated automatically from this single source of truth.",
+      "why": "Establishing component contracts eliminates discrepancies between visual designs and frontend implementations while giving AI agents precise boundaries for code generation.",
+      "forTeam": "Define a central JSON specification for core design components before building or updating Figma libraries and React code bases.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/a-component-is-what-you-agree-on-6b574d900d85?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on medium.com",
+          "url": "https://medium.com/design-bootcamp/a-component-is-what-you-agree-on-6b574d900d85?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "native-css-random-function-generates-geometric-shapes-withou",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Native CSS random function generates geometric shapes without JavaScript",
+      "summary": "The CSS specification introduces a native random() function allowing web developers to synthesize dynamic geometric shapes and layout variations directly inside stylesheets. The native approach avoids runtime script execution and heavy canvas libraries.",
+      "why": "Native CSS generation cuts bundle size and runtime execution overhead for dynamic visual elements.",
+      "forTeam": "Replace script-based visual pattern generators with native CSS random functions in frontend web builds.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/random-css-shapes/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on css-tricks.com",
+          "url": "https://css-tricks.com/random-css-shapes/"
+        }
+      ]
+    },
+    {
+      "id": "context-mode-plugin-cuts-agent-prompt-overhead-by-99-percent",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Context Mode plugin cuts agent prompt overhead by 99 percent",
+      "summary": "Context Mode is a local, zero-telemetry plugin compatible with 11 coding agents including Claude Code and Gemini CLI. It redirects tool execution output into local SQLite FTS5 search databases, keeping raw logs out of LLM context windows.",
+      "why": "Excluding verbose command logs from prompt context reduces API token usage and prevents instruction drift during long development runs.",
+      "forTeam": "Install context-mode across developer environments to reduce token costs during agentic coding tasks.",
+      "published": "2026-12-08",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ]
+    },
+    {
+      "id": "multi-property-timeline-animations-enhance-figma-interactive",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Multi-property timeline animations enhance Figma interactive prototypes",
+      "summary": "Combining sliding motion, rotation, and dynamic color changes on a single Figma timeline allows complex state transitions to run smoothly. The approach coordinates multiple component properties without breaking visual continuity.",
+      "why": "Realistic micro-interactions elevate prototype quality for client reviews without requiring preliminary code spikes.",
+      "forTeam": "Structure complex prototype component states on unified Figma timelines to demonstrate multi-property interface transitions.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/slide-spin-and-repaint-in-one-timeline-eb8fa7c1dff7?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "caresign-redesigns-appointment-booking-for-deaf-and-hard-of-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "CareSign redesigns appointment booking for Deaf and hard-of-hearing users",
+      "summary": "CareSign removes mandatory phone holds by introducing an asynchronous visual booking workflow with integrated interpreter requests. The system provides real-time status updates for scheduling visual assistance.",
+      "why": "Designing non-auditory visual flows ensures critical service applications maintain full accessibility compliance for diverse users.",
+      "forTeam": "Audit client application flows to ensure key user actions have visual, non-auditory alternatives.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@tus68454/caresign-booking-care-without-a-phone-call-ux-case-study-cd7518015844?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "sans-ai-scrambles-underlying-font-plaintext-to-prevent-web-s",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Sans AI scrambles underlying font plaintext to prevent web scraping",
+      "summary": "Public Letters designed Sans AI, a typewriter-style font that scrambles underlying unformatted text characters while remaining perfectly legible to human eyes. AI web crawlers read gibberish while human users see structured typography.",
+      "why": "Typographic visual obfuscation offers a creative layer of protection for proprietary editorial and marketing content.",
+      "forTeam": "Test anti-scraping typefaces on sensitive web page prototypes where raw text protection is required.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "fastcompany.com",
+          "url": "https://www.fastcompany.com/91652281/this-ai-proof-font-scrambles-words-into-gibberish?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+        }
+      ]
+    },
+    {
+      "id": "generative-ui-platforms-rely-on-structured-design-system-lib",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Generative UI platforms rely on structured design system libraries",
+      "summary": "On-demand interface generators construct dynamic layouts using component libraries stored within design systems. Standardized design tokens ensure that automatically generated interfaces preserve brand identity and accessibility.",
+      "why": "Generative layout tools cannot produce compliant user interfaces without strict, pre-defined design system rules.",
+      "forTeam": "Map brand tokens and component metadata so dynamic UI generation tools output accessible, brand-compliant layouts.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/generative-ui-wont-kill-your-design-system-ebffc059c43d?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "dinamo-turns-hand-drawn-lettering-into-dynamic-abc-stefan-ty",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Dinamo turns hand-drawn lettering into dynamic ABC Stefan type family",
+      "summary": "Dinamo converted artist Stefan Marx's pen scribbles into ABC Stefan, featuring three subfamilies and four alternate vector strokes per character. Typing duplicate letters automatically cycles vector variants to simulate authentic hand-painted strokes.",
+      "why": "Dynamic font alternates prevent repetitive vector patterns in custom client branding and campaign headlines.",
+      "forTeam": "Incorporate contextual alternate glyphs when building custom display typography for brand landing pages.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-dinamo-turns-stefan-marxs-scribbles-abc-stefan/"
+        }
+      ]
+    },
+    {
+      "id": "wedge-uses-traditional-mexican-sign-art-for-ojala-packaging-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Wedge uses traditional Mexican sign art for Ojalá packaging design",
+      "summary": "Wedge collaborated with Oaxacan sign painter Giovanni Bautista to create hand-painted rótulos packaging for Ojalá frozen food boxes. The identity avoids glossy food photography in favor of expressive folk typography and vibrant color fields.",
+      "why": "Distinctive custom typography and folk art traditions help consumer packaging stand out against standard product renders.",
+      "forTeam": "Suggest graphic pattern and typographic alternatives to photographic packaging when pitching FMCG branding concepts.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/wedges-rotulos-inspired-packaging-design-ojala/"
+        }
+      ]
+    },
+    {
+      "id": "readymag-announces-websites-of-the-year-winners",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Readymag announces Websites of the Year winners",
+      "summary": "Readymag highlighted its award-winning web projects selected by jury and community votes. The featured sites demonstrate experimental web visual layouts, custom cursor interactions, and dynamic kinetic typography.",
+      "why": "Analyzing top interactive web layouts inspires creative visual approaches for Webflow and Framer client builds.",
+      "forTeam": "Review winning site interactions to pull dynamic scroll ideas for upcoming promotional web projects.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "bit.ly",
+          "url": "https://bit.ly/side-mag6"
+        }
+      ]
+    },
+    {
+      "id": "materia-ui-delivers-retro-game-menu-component-library",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Materia-UI delivers retro game menu component library",
+      "summary": "Materia-UI provides a retro web component library styled after the Final Fantasy VII user interface. It includes styled borders, retro dialog boxes, and navigation components built for web applications.",
+      "why": "Niche component libraries speed up development when clients request specialized retro gaming or nostalgic product aesthetics.",
+      "forTeam": "Use Materia-UI components to rapidly prototype retro theme elements for interactive client web apps.",
+      "published": "2026-12-07",
+      "buzz": "693 points on Hacker News",
+      "sources": [
+        {
+          "name": "materia-ui.com",
+          "url": "https://www.materia-ui.com/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (142 comments)",
+          "url": "https://news.ycombinator.com/item?id=50795676"
+        }
+      ]
+    },
+    {
+      "id": "svelte-compiler-updates-dom-nodes-directly-without-virtual-d",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Svelte compiler updates DOM nodes directly without virtual DOM diffing",
+      "summary": "Svelte compiles declarative UI components into lightweight JavaScript that directly updates individual DOM nodes upon state changes. This surgical approach eliminates virtual DOM comparison overhead entirely.",
+      "why": "Direct DOM manipulation keeps web applications fast with minimal memory overhead on low-power client devices.",
+      "forTeam": "Choose compiler-driven UI frameworks like Svelte for resource-constrained embedded widgets or complex dashboards.",
+      "published": "2026-12-08",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sveltejs/svelte"
+        }
+      ]
+    },
+    {
+      "id": "acode-cross-platform-code-editor-runs-inside-native-mobile-w",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Acode cross-platform code editor runs inside native mobile WebViews",
+      "summary": "Acode offers an open-source code editor for iOS and Android built on top of native WebViews. The application delivers syntax highlighting, code editing, and file handling across mobile operating systems.",
+      "why": "WebView architectures enable consistent cross-platform mobile UI development for client utility applications.",
+      "forTeam": "Inspect Acode's mobile WebView implementation patterns when building touch-optimized text editing interfaces.",
+      "published": "2026-12-08",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Acode-Foundation/Acode"
+        }
+      ]
+    },
+    {
+      "id": "supabase-storage-adds-bucket-file-versioning",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Supabase Storage adds bucket file versioning",
+      "summary": "Supabase Storage now includes native bucket file versioning. When enabled, the service retains historical revisions of uploaded files whenever items are deleted or overwritten.",
+      "why": "File revision control prevents permanent user data loss and enables rollback features in multi-tenant SaaS platforms.",
+      "forTeam": "Enable versioning on Supabase storage buckets holding user media in ongoing client SaaS projects.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/blog/storage-versioning"
+        }
+      ]
+    },
+    {
+      "id": "kern-showcases-dynamic-variable-typography-with-next-js-and-",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "Kern showcases dynamic variable typography with Next.js and Framer Motion",
+      "summary": "Kern is a dynamic variable typography playground built using Next.js and Framer Motion. It enables real-time adjustments to font weight, slant, and keyframe animations directly within web layouts.",
+      "why": "Integrating Next.js with Framer Motion allows interactive variable font controls without compromising web performance.",
+      "forTeam": "Use Framer Motion keyframe bindings to control variable font properties in Next.js web projects.",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMG9GS3o1dHR1UXJMYWpuUHIwRlFFWk9rZ2UtRzIwMWtrSk8yOGxnVEcxYUduSy0tVHFmWE1iYTI3Yk1EeW1NSVZ3c0FHNnBHTlZCcjFIbTFPOHNPUTU1ZUJxcWR6VnI2QU1GdnAxYU1DSWxveTRna0U2RHMwbTE0UFc0Q0dSV3d5TlpvcDdiUmFTR0hrTTVkNA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "cohere-releases-open-transcribe-2-speech-to-text-models",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Cohere releases open Transcribe 2 speech-to-text models",
+      "summary": "Cohere released the Transcribe 2 speech-to-text model family under the Apache 2.0 license, featuring a full 4.32 GB build and a compact Nano version. A live web demonstration built with Claude Opus 5.5 delivers low-latency browser audio transcription.",
+      "why": "Open speech models allow teams to add private, low-cost real-time voice features directly into application user interfaces.",
+      "forTeam": "Test Cohere Transcribe 2 Nano for offline or low-latency voice control features in client mobile apps.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        }
+      ]
+    },
+    {
+      "id": "freebuff-provides-desktop-ai-coding-agent-with-unlimited-mod",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Freebuff provides desktop AI coding agent with unlimited model access",
+      "summary": "Freebuff is an ad-supported desktop AI coding agent offering access to models like DeepSeek V4.1 Flash. The application requires no API keys, cloud subscriptions, or credit card configurations to start generating code.",
+      "why": "Free desktop coding environments give developers sandbox access to frontier models for rapid refactoring experiments.",
+      "forTeam": "Evaluate Freebuff on isolated test modules to compare auto-refactoring output against existing CLI tooling.",
+      "published": "2026-12-08",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/CodebuffAI/freebuff"
+        }
+      ]
+    },
+    {
+      "id": "hosted-ai-app-builder-anything-announces-platform-shutdown",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Hosted AI app builder Anything announces platform shutdown",
+      "summary": "Vibe coding platform Anything announced it is closing down and taking all hosted user applications offline. This marks the second high-profile shutdown of hosted AI app generation platforms within a week.",
+      "why": "Relying on proprietary cloud prototype builders poses severe operational risks when underlying platforms sunset unexpectedly.",
+      "forTeam": "Export all client prototypes generated on AI platforms to self-hosted React or Next.js codebases immediately.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY05fVEpNR1F4WlR1elAwY0QyX2pQV3dFaXlZSVlZOUc4VEtNMTdLUjcyTG9rcVE0UWNuaFFMQ3pPODFaWktGODZRaE9taVF5b29tQWJtMEx5VHBEbTZua1EzdEZONnF2c1FsRjlHalF2MVhOb2J4M3c4TkR0cV8ydjRmaVpEY1ZyOS14dGxFSGdYenp4dDNiUjMzUDUyd3FpaTkzUGp0T055eEFjZ0E?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "BigGo Finance: Anything Shuts Down AI App Builder, Second Vibe-Coding Casualty in a…",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zR2tfR3JBbUJ6amV3RUhwc0hvdzZfVlpGU1NNODRqSktFLTJHYjNmN2wxR0hrbnFveFhweHBBNFJLbXFsaWpoak95bHBSam16QXpnUXRFYXRSRlF4cW1vWnNFT3FMYm1ZeWpQSkxCMlZCczlxN3c?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "tech-leaders-commit-to-interoperable-context-standards-for-a",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Tech leaders commit to Interoperable Context standards for AI agents",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion agreed to adopt Interoperable Context standards. The shared protocol allows AI agents to exchange skills, plugins, and operational context seamlessly across platforms.",
+      "why": "Universal agent interoperability standards will simplify multi-agent software architecture across third-party enterprise services.",
+      "forTeam": "Review Interoperable Context specifications when planning multi-agent communication flows for client products.",
+      "published": "2026-12-08",
+      "buzz": "Covered by 4 outlets today",
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261207/p47#a261207p47"
+        },
+        {
+          "name": "Also covered by Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "enforce-anti-sycophancy-rules-in-daily-ai-assistant-workflow",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Enforce anti-sycophancy rules in daily AI assistant workflows",
+      "summary": "Adding explicit anti-sycophancy instructions forces AI models to challenge flawed assumptions and critique design or code decisions directly in the first sentence of an output rather than agreeing by default.",
+      "why": "Eliminating agreeable AI bias yields rigorous design research reviews and sharper code audits.",
+      "forTeam": "Add an explicit anti-sycophancy directive to your system prompt today and request a blunt review of your active design or code branch.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-taught-claude-to-disagree-with-me-3998f99fbc89?source=rss----48e972f5c24e---4"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-openworker",
+      "name": "OpenWorker",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A desktop application and SDK harness for building agentic desktop and web tools across existing software.",
+      "for": "Designers and developers building custom automated desktop agents for research and code reviews.",
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "id": "tool-unsloth-desktop",
+      "name": "Unsloth Desktop",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A native desktop UI to execute and train LLMs and diffusion models locally with support for GGUF and MLX formats.",
+      "for": "Developers running offline AI models for localized text and image generation testing.",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "id": "tool-opencli",
+      "name": "OpenCLI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Converts any web application into a CLI interface and connects active browser sessions to AI agents.",
+      "for": "Frontend developers creating CLI interfaces and web scraping workflows for AI tools.",
+      "url": "https://github.com/jackwener/OpenCLI"
+    },
+    {
+      "id": "tool-locally-uncensored",
+      "name": "Locally Uncensored",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "An all-in-one local desktop studio combining chat models, image and video generators, and a coding agent without cloud requirements.",
+      "for": "Product teams seeking a self-contained local workspace for offline AI generation.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+    },
+    {
+      "id": "tool-rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "A Rust implementation of the Blender Model Context Protocol server delivering 20x faster tool calls for 3D AI agents.",
+      "for": "3D designers and developers connecting automated coding agents to Blender scene workflows.",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    }
+  ]
+}

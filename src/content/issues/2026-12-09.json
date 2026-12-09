@@ -1,0 +1,566 @@
+{
+  "number": 14,
+  "date": "2026-12-09",
+  "headline": "Canva resets its AI with Cora as Google ships Nano Banana 3",
+  "dontMiss": [
+    "Test transparent asset exports and iterative edits with Google's Nano Banana 3 in visual workflows.",
+    "Audit interactive tooltips across active client dashboards against WCAG 1.4.13 dismissibility standards.",
+    "Run Repomix on a Next.js front-end repository to generate a single-file context bundle for Claude Code."
+  ],
+  "brief": [
+    {
+      "story": "canva-launches-cora-to-replace-its-previous-ai-generation-st",
+      "title": "Canva replaces its previous AI stack with a single agent named Cora.",
+      "text": "The company retired Canva AI 2.0 after surging usage costs impacted margins, pivoting to Cora to handle visual creation and layout editing."
+    },
+    {
+      "story": "google-releases-nano-banana-3-with-native-transparent-png-ge",
+      "title": "Google rolls out Nano Banana 3 with transparent background generation.",
+      "text": "The updated image model supports durable multi-turn edits, consistent character rendering, and direct integration across Gemini and Google Flow."
+    },
+    {
+      "story": "vercel-toolbar-introduces-support-for-custom-runtime-command",
+      "title": "Vercel Toolbar adds native support for custom commands.",
+      "text": "Front-end teams can now execute project-specific scripts and preview actions directly from the deployed application overlay."
+    },
+    {
+      "story": "formatting-design-system-documentation-for-autonomous-coding",
+      "title": "Smashing Magazine details how to format design systems for AI agents.",
+      "text": "Analysis of roughly 1,000 automated agent runs outlines documentation structures that prevent coding agents from breaking UI tokens."
+    },
+    {
+      "story": "supabase-mcp-enables-scoped-access-and-execution-confirmatio",
+      "title": "Supabase introduces project-scoped access controls for its MCP server.",
+      "text": "Developers can now confine coding agents to specific projects and enforce interactive confirmation prompts for sensitive mutations."
+    }
+  ],
+  "stories": [
+    {
+      "id": "canva-launches-cora-to-replace-its-previous-ai-generation-st",
+      "section": "tools",
+      "team": "design",
+      "featured": true,
+      "title": "Canva launches Cora to replace its previous AI generation stack",
+      "summary": "Canva has introduced Cora, an agentic creative partner that fully replaces Canva AI 2.0. The company reported that after usage tripled following its April release, the operational compute expenses became unsustainable across its 250 million users, prompting a complete architectural rebuild centered on agent-assisted editing.",
+      "why": "Agencies delivering high-volume marketing collateral need to know when major creative suites pivot from brute-force generation to structured layout assistance.",
+      "forTeam": "Evaluate Cora's template customization speed against manual Figma asset assembly for upcoming FMCG social campaigns.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "fastcompany.com",
+          "url": "https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Creative Bloq: Canva unveils 'breakthrough' new AI assistant – but can it turn the…",
+          "url": "https://www.creativebloq.com/news/canva-unveils-breakthrough-new-ai-assistant-but-can-it-turn-the-company-around-after-a-profoundly-difficult-year"
+        },
+        {
+          "name": "9to5Mac: Canva introduces Cora, its next-generation AI design agent",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlhUbkhWWDlmQmZwa0NjMTdZSVJVdUFzNXUwV0piM25tY2dTY2R3MmJmY3Q3Y1RYbFJJRVo5Zm9ZUkhKWlV0dDhWekNjZE0xUndQUW1VcC11SUFKNWxBRVFHUHVtaUlDT0NnSUtfeE02aHFwSEpTQU1zdVJtZGxFaWotam8yZ1lHSnItNk9OMlowQzQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "google-releases-nano-banana-3-with-native-transparent-png-ge",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Google releases Nano Banana 3 with native transparent PNG generation",
+      "summary": "Google has announced Nano Banana 3, featuring support for transparent backgrounds, character consistency across prompts, and multi-turn iterative editing. The model is integrated into Google Search, Gemini, and Google Flow with dedicated editing toolsets.",
+      "why": "Exporting clean transparent product mockups without third-party clipping paths drastically reduces asset preparation time for web builders.",
+      "forTeam": "Test Nano Banana 3 inside Gemini or Google Flow to generate transparent UI badges and marketing spot illustrations directly.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "Gemini",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Google AI: Create and edit images in Search with Nano Banana 3, our best image…",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        },
+        {
+          "name": "Gemini: Bringing Nano Banana 3 to Google Flow",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+        }
+      ]
+    },
+    {
+      "id": "formatting-design-system-documentation-for-autonomous-coding",
+      "section": "learning",
+      "team": "both",
+      "featured": true,
+      "title": "Formatting design system documentation for autonomous coding agents",
+      "summary": "Based on 1,000 agent runs, Luke Murphy documented the common failure modes coding agents encounter when consuming design system rules. Unambiguous token tables, clear component boundaries, and strict prop types significantly reduced hallucinated CSS properties and misaligned spacing values.",
+      "why": "As front-end development increasingly relies on tools like Claude Code and Cursor, design tokens must be structured so AI agents do not invent arbitrary UI variants.",
+      "forTeam": "Review component documentation in your shared libraries to ensure token names, constraints, and prohibited props are explicitly outlined.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Sidebar: Design systems as infrastructure",
+          "url": "https://writing.mariusz.cc/design-systems-as-infrastructure/"
+        }
+      ]
+    },
+    {
+      "id": "tooltip-ux-standards-and-wcag-1-4-13-compliance-requirements",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Tooltip UX standards and WCAG 1.4.13 compliance requirements",
+      "summary": "A practical usability breakdown highlights when to implement tooltips, information icons, or popovers based on Nielsen Norman Group guidelines. It underscores WCAG 1.4.13 requirements, specifically that auxiliary content must remain dismissible, hoverable, and persistent without losing pointer focus.",
+      "why": "Complex SaaS dashboards in FinTech and health often suffer from hidden critical information or inaccessible hover triggers.",
+      "forTeam": "Audit tooltips across current web portal builds to ensure users can dismiss help text with the Escape key without moving their cursor.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/illumination/tooltip-ux-when-to-use-tooltips-info-icons-and-popovers-bed75a92aaeb?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "evaluating-the-usability-of-ai-generated-interfaces-beyond-v",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Evaluating the usability of AI-generated interfaces beyond visual polish",
+      "summary": "Analysis of AI-generated checkout flows demonstrates that while generated interfaces often display clean layouts and sharp imagery, they frequently fail on subtle edge cases like micro-copy clarity, form validation states, and error recovery. The bottleneck in AI-assisted product design has shifted from creation to validation.",
+      "why": "Prototypes generated via prompt tools risk being handed to engineering with unresolved functional flaws.",
+      "forTeam": "Run structured heuristic reviews on AI-generated screen layouts before approving them for client presentations.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/ai-generated-ui-looks-finished-but-is-it-actually-usable-4d61e274fbf0?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "UX Planet: Claude Code’s Biggest Bottleneck (And How to Fix It)",
+          "url": "https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    },
+    {
+      "id": "streamlining-mobile-onboarding-flows-from-five-minutes-to-si",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Streamlining mobile onboarding flows from five minutes to sixty seconds",
+      "summary": "A case study on the focus and productivity app Regain shows how rethinking user flows and stripping friction cut onboarding duration under one minute. By testing user journeys with AI review prompts, redundant permission steps and setup screens were identified and consolidated into a direct first-focus experience.",
+      "why": "Client onboarding completion rates in fitness and EdTech applications correlate closely with time-to-value during first launch.",
+      "forTeam": "Map out every friction point in pending mobile app onboarding decks and remove multi-step setup wizards wherever progressive profiling is possible.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-took-regains-onboarding-from-5-minutes-to-under-a-minute-here-s-how-i-used-ai-to-redesign-it-0005d71cf2a2?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-physics-based-cursor-interactions-with-spring-dyna",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing physics-based cursor interactions with spring dynamics",
+      "summary": "An interaction design study demonstrates a spring-physics technique where a floating paper lantern trails cursor motion with weighted inertia, overshooting and settling naturally. The approach relies on spring stiffness and damping variables rather than linear CSS transitions.",
+      "why": "Elevating branded campaign sites and Webflow landing pages requires nuanced tactile micro-interactions that feel responsive rather than scripted.",
+      "forTeam": "Experiment with spring dampening curves in Framer to create weighted cursor-following components for premium brand showcases.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/a-paper-lantern-that-follows-your-cursor-on-a-spring-30b4a06fea55?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: Fly a balloon across a 1694 sea chart",
+          "url": "https://medium.com/@shinojcm01/fly-a-balloon-across-a-1694-sea-chart-201f99d53e80?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "simplifying-regulatory-complexity-into-three-distinct-user-p",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Simplifying regulatory complexity into three distinct user paths",
+      "summary": "Redesigning the Federal Aviation Administration's Safety Assurance System portal required converting complex compliance requirements into three plain-language initial entry paths. Providing transparent routing eliminated navigation paralysis for business applicants unfamiliar with technical statutes.",
+      "why": "FinTech and enterprise portals handled by the agency frequently present overwhelming regulatory terminology that alienates users.",
+      "forTeam": "Replace legal jargon on enterprise onboarding landing screens with clear, intent-driven intake options.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/designing-for-the-faa-your-users-dont-know-the-rulebook-and-that-s-okay-d3f86973a86f?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-connected-travel-ecosystems-across-fragmented-user",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing connected travel ecosystems across fragmented user touchpoints",
+      "summary": "An examination of TravelTech customer journeys identifies critical drop-offs when travelers switch between flight, eSIM, hotel, and payment apps after arrival. Unifying reservation details and contextual mobile notifications into single-view dashboards preserves context and drives higher engagement.",
+      "why": "Travel and hospitality clients require holistic mobile experiences that preempt user needs during transit transitions.",
+      "forTeam": "Prototype integrated trip-status cards for travel portal projects to consolidate reservation codes, check-ins, and transport links into one screen.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/rethinking-connected-experiences-in-traveltech-f410b16aad61?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "manual-crafts-a-restrained-identity-and-editorial-site-for-w",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Manual crafts a restrained identity and editorial site for We Folk",
+      "summary": "San Francisco studio Manual has delivered a brand refresh for London artist agency We Folk, using a restrained typographic system, a mixed-case wordmark, and an editorial web platform. The identity shifts focus to high-resolution imagery supported by disciplined, quiet layouts.",
+      "why": "Provides a clean reference for creative agency portfolios and luxury client branding where minimalism must let client work lead.",
+      "forTeam": "Examine the typographic balance between mixed-case headers and content spacing when designing minimalist artist portfolios.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/we-folk-artist-agency-brand-identity-editorial-manual/"
+        }
+      ]
+    },
+    {
+      "id": "byron-burgers-rebrand-pairs-blackletter-typography-with-bold",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Byron Burgers rebrand pairs Blackletter typography with bold illustration",
+      "summary": "The rebrand for Byron Burgers combines a historic Blackletter wordmark, a single signature blue palette, and commissioned illustrations by Fletcher Sibthorp. The visual overhaul clarifies brand recognition across physical packaging, digital ordering menus, and store environments.",
+      "why": "FMCG and restaurant clients frequently seek distinct visual revivals that marry heritage typography with modern digital presence.",
+      "forTeam": "Study the pairing of heavy historical display type with clean, monospaced digital menu layouts for food brand concepts.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/byron-burgers-rebrand-unapologetically-british/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Branding: The Little Bohemian Opens Reservations for Feb 2027",
+          "url": "https://abduzeedo.com/branding-little-bohemian-opens-reservations-feb-2027/"
+        }
+      ]
+    },
+    {
+      "id": "estefan-richter-turns-transit-cards-and-analog-ephemera-into",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Estefan Richter turns transit cards and analog ephemera into graphic art",
+      "summary": "Amsterdam designer Estefan Richter has published an archival graphic project reimagining phasing-out transit cards, including Suica and Bilhete Único, alongside Dutch postage stamps and analog clocks. The series analyzes the utility and visual hierarchy of functional everyday printed cards.",
+      "why": "Studying vintage physical tickets offers fresh inspiration for digital card UI, micro-badges, and wallet interactions in mobile apps.",
+      "forTeam": "Borrow layout grids and micro-data hierarchies from Richter's transit card case study when refining digital pass interfaces.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/graphic-design-estefan-richters-odes-analog-ephemera/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-toolbar-introduces-support-for-custom-runtime-command",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Toolbar introduces support for custom runtime commands",
+      "summary": "Vercel has added custom command capabilities to the Vercel Toolbar. Developers can now define and run custom scripts directly within deployment previews, expediting UI testing, feature flag toggling, and role switching without leaving the browser viewport.",
+      "why": "Speeds up client review cycles and internal QA on Next.js preview deployments by making administrative tasks accessible directly inside the UI.",
+      "forTeam": "Add custom toolbar commands to staging deployments to let QA testers toggle mock user roles and simulated data instantly.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Vercel: Giving new grads tokens to build the future",
+          "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future"
+        }
+      ]
+    },
+    {
+      "id": "vercel-ai-sdk-expands-multi-framework-support-across-typescr",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel AI SDK expands multi-framework support across TypeScript apps",
+      "summary": "The open-source Vercel AI SDK continues its momentum across React, Next.js, Svelte, Vue, and Node.js runtimes. The provider-agnostic toolkit simplifies streaming UI responses, coordinating function calls, and binding interactive client components to language model outputs.",
+      "why": "Standardizing AI interface plumbing across client web applications prevents lock-in to proprietary backend wrappers.",
+      "forTeam": "Utilize the AI SDK's useChat and useCompletion hooks to build real-time streaming assistants into pending SaaS portal front-ends.",
+      "published": "2026-12-09",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel/ai"
+        }
+      ]
+    },
+    {
+      "id": "wasmdroid-runs-full-android-17-in-the-browser-using-webassem",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Wasmdroid runs full Android 17 in the browser using WebAssembly",
+      "summary": "Wasmdroid executes LineageOS 24 (Android 17) inside a browser tab running a real Linux kernel compiled to WebAssembly. Users can drag and drop raw APK binaries into the browser without local SDK installations or cloud phone emulators.",
+      "why": "Enables instant, zero-install mobile APK previews for clients and designers directly within a web browser link.",
+      "forTeam": "Test running an exported Android APK build inside a Wasmdroid tab to evaluate feasibility for browser-based QA demos.",
+      "published": "2026-12-08",
+      "buzz": "604 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Aditya1404Sal/wasmdroid"
+        }
+      ]
+    },
+    {
+      "id": "walzer-brings-lightweight-programmatic-audio-to-web-apps-via",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Walzer brings lightweight programmatic audio to web apps via WASM",
+      "summary": "Walzer is an open-source library described as the three.js of audio, enabling developers to write songs in JavaScript through a live editor and render them through an MIT-licensed Rust and WebAssembly engine in web applications.",
+      "why": "Web interactive experiences, landing pages, and browser gamification often require dynamic procedural audio without heavy sound file downloads.",
+      "forTeam": "Integrate Walzer into promotional landing page prototypes to generate procedural audio cues for scroll interactions.",
+      "published": "2026-12-09",
+      "buzz": "438 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DominikScholz/walzer"
+        }
+      ]
+    },
+    {
+      "id": "chart-js-maintains-high-adoption-for-accessible-html5-canvas",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Chart.js maintains high adoption for accessible HTML5 canvas data views",
+      "summary": "Chart.js v4 provides lightweight, flexible JavaScript charting using the HTML5 canvas element. The library offers responsive configurations, modular axis scales, and extension hooks designed for dashboard interfaces requiring clean rendering across viewport sizes.",
+      "why": "Agency SaaS and FinTech client dashboards require dependable, fast-rendering charting solutions without heavy dependencies.",
+      "forTeam": "Review Chart.js color palettes and tooltip accessibility options when updating data visualization components in dashboard design systems.",
+      "published": "2026-12-09",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/chartjs/Chart.js"
+        }
+      ]
+    },
+    {
+      "id": "opengym-launches-open-source-fitness-tracking-across-ios-and",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenGym launches open-source fitness tracking across iOS and Android",
+      "summary": "OpenGym has released its open-source gym and body-weight tracking application on the iOS App Store, Apple Watch, and as an Android APK. The app enables routine planning, muscle engagement visualization, and local data storage with import support from Strong and Hevy.",
+      "why": "Provides an architectural and UI reference for fitness app projects demanding offline-first storage and watchOS companion interfaces.",
+      "forTeam": "Inspect OpenGym's cross-device synchronization and muscle-group UI mapping when architecting health and fitness mobile applications.",
+      "published": "2026-12-09",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DuarteSantos8/openGym"
+        }
+      ]
+    },
+    {
+      "id": "automating-css-module-migration-to-stylex-using-coding-agent",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Automating CSS module migration to StyleX using coding agents",
+      "summary": "A technical experiment explored using AI coding agents to migrate legacy CSS Modules into StyleX atomic styling definitions. The automated process parsed class definitions, replaced scoped style files, and injected type-safe style objects across front-end component files.",
+      "why": "Refactoring large front-end codebases to atomic CSS manually is tedious and error-prone, but AI agents handle repetitive syntax transformation rapidly.",
+      "forTeam": "Take one legacy component directory this morning and prompt Claude Code to convert its CSS Module file into equivalent typed StyleX rules.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "garden.bradwoods.io",
+          "url": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai"
+        }
+      ]
+    },
+    {
+      "id": "supabase-mcp-enables-scoped-access-and-execution-confirmatio",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Supabase MCP enables scoped access and execution confirmation prompts",
+      "summary": "Supabase has introduced scoped access permissions for its Model Context Protocol server. Developers can now isolate AI agents to designated projects, adhere to granular role-based limits, and trigger interactive confirmation prompts before dangerous schema modifications occur.",
+      "why": "Connecting autonomous coding agents to real databases carries high risk without strict sandboxing and approval checkpoints.",
+      "forTeam": "Update local Supabase MCP configs to restrict developer coding assistants to staging database environments.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: jackwener/OpenCLI",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ]
+    },
+    {
+      "id": "archify-turns-codebases-and-prs-into-interactive-visual-diag",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Archify turns codebases and PRs into interactive visual diagrams",
+      "summary": "Archify is an open-source agent skill designed for Claude Code, Codex, and Cursor that transforms ideas, architectural plans, or entire codebases into ten distinct interactive diagram formats, architecture diagnostics, and PR walkthrough videos.",
+      "why": "Bridges the communication gap between designers, developers, and non-technical stakeholders during sprint planning and reviews.",
+      "forTeam": "Install Archify in Cursor to automatically generate architecture flowcharts for your current multi-tenant SaaS project.",
+      "published": "2026-12-09",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: RinDig/icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        }
+      ]
+    },
+    {
+      "id": "lovable-overhauls-project-security-overview-with-pre-publish",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Lovable overhauls project security overview with pre-publish tests",
+      "summary": "Lovable has rolled out a redesigned Security view for projects generated on its platform. The interface categorizes automated security checks, highlights critical vulnerabilities first, and allows creators to test proposed fixes prior to deploying changes to production.",
+      "why": "Low-code and rapid prototype platforms require dependable safeguards before delivering client MVPs to live domains.",
+      "forTeam": "Check the new Security tab on active Lovable MVP builds to resolve flagged permissions before staging client reviews.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "Lovable",
+          "url": "https://lovable.dev/blog/redesigned-security-view"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Lovable: Why businesses should hire a Lovable partner to build custom software",
+          "url": "https://lovable.dev/blog/why-businesses-should-hire-a-lovable-partner"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-updates-claude-usage-policy-to-restrict-cryptanaly",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic updates Claude usage policy to restrict cryptanalysis",
+      "summary": "Anthropic has updated its Usage Policy to prohibit using Claude models to develop novel methods for breaking widely used cryptography or solving the underlying mathematical problems that secure encryption infrastructure.",
+      "why": "Reflects the tightening compliance landscape around LLM safety and model capability boundaries in enterprise deployments.",
+      "forTeam": "Note model usage restrictions when documenting compliance parameters for security and FinTech clients.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Politico",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5"
+        },
+        {
+          "name": "Simon Willison: Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-nano-banana-3-api",
+      "name": "Nano Banana 3 API",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "Client library in Python, Node.js, and cURL for Google's Nano Banana 3 model, supporting transparent PNG generation, SVG output, and layer handling.",
+      "for": "Designers and developers building automated asset pipelines for marketing and web apps.",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api"
+    },
+    {
+      "id": "tool-repomix",
+      "name": "Repomix",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Packs entire codebases and project directory trees into a single, structured context file optimized for LLMs like Claude, Gemini, and GPT.",
+      "for": "Developers feeding full repository context to coding agents without exceeding context window limits.",
+      "url": "https://github.com/yamadashy/repomix"
+    },
+    {
+      "id": "tool-archify",
+      "name": "Archify",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "An agent skill for Claude Code and Cursor that converts plans, specifications, and code repositories into interactive system architecture diagrams.",
+      "for": "Product designers and full-stack engineers presenting complex system architecture to clients.",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "tool-rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A Blender Model Context Protocol server written in Rust that delivers 20x faster tool calls when connecting LLM agents like Claude to 3D scenes.",
+      "for": "3D motion designers and developers automating asset creation, material assignment, and scene lighting.",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    },
+    {
+      "id": "tool-opencli",
+      "name": "OpenCLI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Converts any web service into a CLI interface and automates authenticated Chrome sessions for Claude Code, Cursor, and MCP tools with 170+ adapters.",
+      "for": "Engineers writing autonomous web scraping, form filling, and browser testing routines.",
+      "url": "https://github.com/jackwener/OpenCLI"
+    }
+  ]
+}

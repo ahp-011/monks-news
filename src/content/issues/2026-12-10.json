@@ -1,0 +1,506 @@
+{
+  "number": 15,
+  "date": "2026-12-10",
+  "headline": "Five CSS features reach Baseline as Gemini 4 opens to coding agents",
+  "dontMiss": [
+    "Audit client checkout forms and replace hovering tooltips with persistent help text on complex inputs.",
+    "Inspect the newly Baseline CSS scroll-driven animations and @scope rules inside Chrome DevTools.",
+    "Generate and copy modular SVG vector patterns into Figma using Book of Shapes."
+  ],
+  "brief": [
+    {
+      "story": "five-core-css-features-earn-baseline-status-across-all-moder",
+      "title": "Five major CSS features achieved Baseline status in 2026.",
+      "text": "The web platform gained full interoperable support for @scope, container style queries, sibling functions, progress(), and scroll-driven animations."
+    },
+    {
+      "story": "google-connects-ai-ultra-plan-and-gemini-4-to-external-codin",
+      "title": "Google opens AI Ultra subscriptions to third-party coding agents.",
+      "text": "Subscribers can now run Gemini 4 models directly within tools like Amp, Vercel fx, Hermes Agent, OpenCode, and Pi."
+    },
+    {
+      "story": "form-usability-breakdown-why-persistent-help-text-beats-hove",
+      "title": "Persistent help text outperforms tooltips in complex web forms.",
+      "text": "New UX guidance highlights when inline explanatory copy prevents form abandonment compared to hidden hover tooltips."
+    },
+    {
+      "story": "figma-ai-enables-translating-screen-recording-videos-into-fu",
+      "title": "Figma AI adds support for screen recording video references.",
+      "text": "Designers can now supply recorded video interactions to generate interface layouts and design components directly."
+    },
+    {
+      "story": "anthropic-launches-explore-page-to-discover-and-share-claude",
+      "title": "Anthropic introduces Explore for discovering and sharing Claude artifacts.",
+      "text": "Teams can claim usernames and browse curated public artifacts as well as shared creations from organization colleagues."
+    }
+  ],
+  "stories": [
+    {
+      "id": "five-core-css-features-earn-baseline-status-across-all-moder",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Five core CSS features earn Baseline status across all modern browsers",
+      "summary": "A review of CSS in 2026 confirms that five significant features achieved Baseline status across modern web browsers. The updated specifications include @scope for component styling, container style queries, sibling-* relational functions, the progress() calculation, and native scroll-driven animations.",
+      "why": "Agency developers can now safely remove heavy JavaScript animation libraries and complex scoping polyfills in client production apps.",
+      "forTeam": "Audit current front-end builds to replace external scroll libraries with native scroll-driven CSS rules.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Frontend Masters: CSS Wrapped 2026",
+          "url": "https://blog.master.dev/css-wrapped-2026/"
+        }
+      ]
+    },
+    {
+      "id": "form-usability-breakdown-why-persistent-help-text-beats-hove",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Form usability breakdown: why persistent help text beats hover tooltips",
+      "summary": "Labels alone often fail to resolve ambiguity on complex input fields, prompting questions that stall submission. Comparative usability analysis indicates that inline help text provides immediate visible guidance, whereas tooltips conceal critical context behind hover or tap interactions.",
+      "why": "Client checkout funnels and FinTech onboarding flows routinely suffer drop-offs due to hidden interaction requirements.",
+      "forTeam": "Review pending FinTech and SaaS onboarding wireframes to convert critical guidance tooltips into clear inline help text.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "uxmovement.com",
+          "url": "https://uxmovement.com/forms/help-text-vs-tooltips-which-is-better-for-forms/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on uxmovement.com",
+          "url": "https://uxmovement.com/forms/help-text-vs-tooltips-which-is-better-for-forms/"
+        }
+      ]
+    },
+    {
+      "id": "google-connects-ai-ultra-plan-and-gemini-4-to-external-codin",
+      "section": "industry",
+      "team": "dev",
+      "featured": true,
+      "title": "Google connects AI Ultra plan and Gemini 4 to external coding harnesses",
+      "summary": "Google has announced that developers on the Google AI Ultra plan can now connect Gemini 4 into third-party coding agents. Eligible environments include Amp, Vercel fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "why": "Developers are no longer locked into proprietary interfaces to use top-tier Gemini foundation models across client engineering workflows.",
+      "forTeam": "Configure team developer environments to benchmark Gemini 4 in Vercel fx against current Claude and Codex agent pipelines.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "Gemini",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on Gemini",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ]
+    },
+    {
+      "id": "chrome-team-releases-css-wrapped-2026-showcasing-the-html-fo",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Chrome team releases CSS Wrapped 2026 showcasing the HTML focusgroup attribute",
+      "summary": "The Chrome team has published CSS Wrapped 2026, summarizing key web platform additions from the past year. In addition to advanced CSS demos, the release highlights new HTML capabilities such as the focusgroup attribute for keyboard arrow-key navigation.",
+      "why": "Complex design systems frequently struggle with manual accessibility scripts for roving tab indexes across toolbars and menus.",
+      "forTeam": "Test native focusgroup markup on navigation bars and tab lists to simplify accessibility engineering.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/css-wrapped-2026/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "CSS-Tricks: 7 CSS Features I Use For Writing Concise Code",
+          "url": "https://css-tricks.com/7-css-features-for-concise-code/"
+        }
+      ]
+    },
+    {
+      "id": "practical-modern-css-rules-for-authoring-more-concise-styles",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Practical modern CSS rules for authoring more concise stylesheets",
+      "summary": "Front-end engineering patterns published this week identify seven modern CSS rules that streamline stylesheet size and structure. The techniques leverage modern selector nesting, mathematical utilities, and updated browser parsing behavior to reduce code overhead.",
+      "why": "Leaner stylesheets decrease bundle delivery sizes and make cross-browser styling easier to maintain across multi-tenant client sites.",
+      "forTeam": "Share concise CSS selector patterns during front-end standup to establish cleaner component authoring standards.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/7-css-features-for-concise-code/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-board-integrates-native-support-for-model-context-pro",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Board integrates native support for Model Context Protocol events",
+      "summary": "Vercel Board has expanded its dashboard platform to officially support MCP Events. The update allows deployment boards to receive and process telemetry directly from Model Context Protocol servers.",
+      "why": "Enables teams building autonomous agent integrations to visualize agent tool activity directly inside their primary deployment dashboard.",
+      "forTeam": "Connect staging MCP servers to Vercel Board to track automated deployment triggers and runtime context signals.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-board-now-supports-mcp-events"
+        }
+      ]
+    },
+    {
+      "id": "god-s-eye-view-renders-live-spatial-intelligence-on-an-in-br",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "God's Eye View renders live spatial intelligence on an in-browser 3D globe",
+      "summary": "The God's Eye View open-source project provides a photorealistic 3D spatial globe simulator running entirely inside the web browser. The application layers real-time open-source data streams over high-performance interactive client-side 3D graphics.",
+      "why": "Demonstrates high-performance WebGL rendering patterns for data-dense client analytics and travel dashboards.",
+      "forTeam": "Inspect the repository's rendering loop to adapt performant 3D globe techniques into upcoming client dashboard concepts.",
+      "published": "2026-12-10",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view"
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs-debuts-tui-framework-compiling-typescript-termin",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Labs debuts TUI framework compiling TypeScript terminal apps to native",
+      "summary": "Vercel Labs has open-sourced TUI, a library designed to build fast terminal user interfaces in TypeScript. The framework compiles code directly to native executables, avoiding heavy runtimes for command-line interfaces.",
+      "why": "Provides front-end and full-stack developers a familiar TypeScript interface model for delivering internal agency developer tools.",
+      "forTeam": "Prototype internal agency CLI utilities with TUI rather than writing custom bash or Node scripts.",
+      "published": "2026-12-10",
+      "buzz": "723 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/tui"
+        }
+      ]
+    },
+    {
+      "id": "prettier-code-formatter-maintains-universal-layout-rules-acr",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Prettier code formatter maintains universal layout rules across front-end stacks",
+      "summary": "Prettier remains the standard opinionated formatter across JavaScript, TypeScript, JSX, HTML, CSS, SCSS, JSON, and Vue. By parsing source code and enforcing standardized line wrapping, it resolves styling debates across multi-language repositories.",
+      "why": "Consistent formatting rules across web and design system repositories prevent noisy diffs during peer reviews.",
+      "forTeam": "Confirm that all newly initialized front-end projects enforce standard Prettier configurations on pre-commit hooks.",
+      "published": "2026-12-10",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/prettier/prettier"
+        }
+      ]
+    },
+    {
+      "id": "lumen-6-establishes-unified-design-language-across-web-nativ",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Lumen 6 establishes unified design language across Web, native, and Figma",
+      "summary": "Lumen 6 introduces a shared multi-platform design architecture spanning web interfaces, native mobile apps, and Figma UI kits. The system focuses on accessible components, adaptable theming, and shared workflows tailored for human designers and AI coding agents.",
+      "why": "Bridging the gap between Figma design variables and cross-platform mobile components eliminates tedious manual translation.",
+      "forTeam": "Review Lumen 6 tokens to align design system component props across React Native and web codebases.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "towardsdev.com",
+          "url": "https://towardsdev.com/meet-lumen-6-one-design-language-for-web-native-and-figma-9d6ca5288e6a?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "figma-ai-enables-translating-screen-recording-videos-into-fu",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma AI enables translating screen recording videos into functional UI designs",
+      "summary": "Figma AI has rolled out capabilities that accept video screen recordings as source references for UI generation. Designers can upload product walk-throughs to reconstruct interactive layouts, components, and user flows automatically.",
+      "why": "Accelerates teardown reviews and competitor benchmarking by converting user interaction recordings into editable Figma frames.",
+      "forTeam": "Test the video-to-UI feature on a client audit video to assess layout accuracy and component organization.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@muskaanaraidesigns/how-to-turn-screen-recordings-into-ui-designs-using-figma-ai-b6636a7e578e?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "nielsen-norman-group-study-compares-ai-designs-generated-fro",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Nielsen Norman Group study compares AI designs generated from raw data versus insights",
+      "summary": "A research study by Nielsen Norman Group examined the impact of feeding AI tools raw user comments versus structured findings and recommendations. Interfaces generated from pre-synthesized human insights produced significantly higher usability and coherence than those generated from raw comments.",
+      "why": "Validates that qualitative UX research synthesis remains an indispensable human prerequisite before triggering AI UI workflows.",
+      "forTeam": "Structure discovery findings into clear recommendation briefs before generating screen layouts with AI assistants.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/in-the-age-of-ai-what-is-the-role-of-the-designer-5b1304d13279?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-designs-radial-taxonomy-web-platform-for-climate-t",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram designs radial taxonomy web platform for Climate Tech Map",
+      "summary": "Giorgia Lupi's team at Pentagram created a digital brand identity and web application organizing 2,000 technologies into an interactive star-chart wheel. The design ecosystem spans an interactive radial interface, 25 deep-dive editorial layouts, and a companion physical poster.",
+      "why": "Provides inspiration for transforming dense hierarchical taxonomies into intuitive interactive data visualizations for SaaS clients.",
+      "forTeam": "Study Pentagram's radial navigation architecture when planning complex categorization dashboards.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/pentagrams-radial-taxonomy-web-design-climate-tech-map/"
+        }
+      ]
+    },
+    {
+      "id": "mude-crafts-anti-greenwashing-visual-identity-for-surrealsca",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Mude crafts anti-greenwashing visual identity for SurrealScapes using translucent layers",
+      "summary": "Design agency Mude developed a brand identity for Sydney-based SurrealScapes, avoiding common environmental clichés. The visual language utilizes frosted glass effects, tracking bounding boxes, native flora iconography, and translucent packaging materials.",
+      "why": "Offers an alternative visual approach for sustainability and eco-tech brands seeking modern, non-derivative identities.",
+      "forTeam": "Reference SurrealScapes' frosted container and typographic tracking system in upcoming sustainability brand pitches.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/surrealscapes-anti-greenwashing-brand-identity-mude/"
+        }
+      ]
+    },
+    {
+      "id": "daiki-fujita-portfolio-merges-narrative-awake-mode-with-3d-d",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "Daiki Fujita portfolio merges narrative Awake mode with 3D Dream exploration",
+      "summary": "Designer Daiki Fujita launched a dual-state portfolio concept featuring two distinct viewing modes. Awake mode organizes creative work through an interactive memory shard, while Dream mode immerses visitors in a navigable 3D environment.",
+      "why": "Demonstrates creative state-switching interactions combining clean portfolio accessibility with experimental interactive graphics.",
+      "forTeam": "Explore the dual-mode interaction model when designing concept landing pages for agency brand clients.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/"
+        }
+      ]
+    },
+    {
+      "id": "smashing-magazine-publishes-maturing-design-systems-by-ben-c",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Smashing Magazine publishes Maturing Design Systems by Ben Callahan",
+      "summary": "Smashing Magazine has announced 'Maturing Design Systems,' a new comprehensive guide authored by Ben Callahan. Drawing on years of industry consulting, the book delivers structured operational frameworks for evolving component libraries into durable, scalable design systems.",
+      "why": "Provides design and front-end leads with proven organizational strategies to prevent client component libraries from becoming fragmented.",
+      "forTeam": "Review the eBook's governance chapters to refine how the team hands off design tokens to client engineering teams.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
+        }
+      ]
+    },
+    {
+      "id": "build-a-figma-token-library-and-matching-html-style-guide-us",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Build a Figma token library and matching HTML style guide using AI agents",
+      "summary": "A documented workflow outlines building a matching Figma component library and HTML style guide using cooperating AI agents. The exercise notes that while AI generates attractive isolated screens quickly, human intervention is needed to enforce cross-screen consistency and standards.",
+      "why": "Testing synchronized token generation across Figma and web styles reveals practical friction points in automated design systems.",
+      "forTeam": "Pair one designer and one front-end developer today to generate and validate a 5-component token set across Figma and HTML.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/creating-a-design-system-with-ai-f935f7e116ca?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-launches-explore-page-to-discover-and-share-claude",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic launches Explore page to discover and share Claude artifacts",
+      "summary": "Anthropic has rolled out Explore, a centralized discovery directory allowing users to browse curated public artifacts and internal team creations. Users can also claim dedicated usernames to showcase published interactive apps and documents.",
+      "why": "Streamlines knowledge sharing and component reuse when designers and developers prototype interactive tools inside Claude.",
+      "forTeam": "Claim company user handles and bookmark relevant team artifacts on Explore for internal agency reuse.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "9to5Mac: Anthropic launches Explore for sharing Claude creations, claim your…",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjdFcmNkbVVza25kWVllM0lRZi1tcE9RX3N4eTlIbXZsUm9Fem9zX3hhakJsUUo0ZlVaMk1GY1pGbG4tYnQ3dENtQ21JRUFLd25ZYWRSTHpIYlpOeHpTcG5ReTV6UjV3a0luMzFvQTU5c2ZPbENWbzBNZTNMNWdjQ1NBMmp1RHVWNXFDRkVpYnZsZXhDUkE?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-code-review-adds-repository-level-severity-fi",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot code review adds repository-level severity filters",
+      "summary": "GitHub has introduced a new repository setting that allows development teams to filter Copilot automated code review feedback by severity. Engineering teams can decide which severity thresholds Copilot can post directly to pull request discussions.",
+      "why": "Reduces automated comment noise during pull requests, keeping code reviews focused on critical front-end defects and logic issues.",
+      "forTeam": "Enable severity filtering in client GitHub repositories to silence minor cosmetic alerts on pull requests.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+        }
+      ]
+    },
+    {
+      "id": "openspec-establishes-spec-driven-development-framework-for-a",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenSpec establishes spec-driven development framework for AI coding assistants",
+      "summary": "OpenSpec is a spec-driven development framework designed to guide AI coding assistants through structured requirements. Built for both greenfield and brownfield repositories, the framework promotes iterative, non-waterfall exploration through conversational spec generation.",
+      "why": "Prevents AI coding agents from making unwarranted architecture deviations when scaffolding client features.",
+      "forTeam": "Adopt /openspec-explore prompts before tasking AI coding agents with multi-file feature additions.",
+      "published": "2026-12-10",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Fission-AI/OpenSpec"
+        }
+      ]
+    },
+    {
+      "id": "opencli-converts-web-interfaces-into-deterministic-clis-for-",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenCLI converts web interfaces into deterministic CLIs for browser-use agents",
+      "summary": "OpenCLI provides an automation bridge that turns any website into a command-line interface for AI agents like Claude Code and Cursor. The tool includes 170 built-in site adapters and primitives to automate logged-in Chrome sessions.",
+      "why": "Gives developers reliable browser-use primitives to automate web app form submissions, data extraction, and testing without brittle custom scripts.",
+      "forTeam": "Integrate OpenCLI site primitives into agent scripts to automate repetitive browser testing in staging environments.",
+      "published": "2026-12-10",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ]
+    },
+    {
+      "id": "canva-launches-cora-creative-assistant-for-end-to-end-design",
+      "section": "tools",
+      "team": "design",
+      "featured": false,
+      "title": "Canva launches Cora creative assistant for end-to-end design project management",
+      "summary": "Canva has announced Cora, an intelligent creative assistant built to coordinate design projects from initial concept through completion. The system manages asset discovery, automated layout adjustments, and multi-asset project tracking across design teams.",
+      "why": "Reflects the industry shift toward generative project assistants that coordinate multi-asset brand campaigns rather than single image generation.",
+      "forTeam": "Test Cora on multi-asset social media campaign templates to evaluate automated asset variations for marketing clients.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CN1VqX0ZJNGlOcDl0cTVrV0FJZXZIdkl2R3N5OGppRVZ6R2ozaUw2WFJ0aVpFa2Z3ajVnVVBjak5XNlBGdlM4OHY3bzdFMG9kaVZRN2stMjZQZw?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Fello AI: Canva Cora: What It Is, Which Plans Get It, How to Use It",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1hMnpVbm5hbVd1VjBpeUphLURLM21QcElrWVBoQ0xhTW9RZGFqbUJZeDhvajhXbzVpX09JLXZOcUo0LUNqcnc?oc=5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-book-of-shapes",
+      "name": "Book of Shapes",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Interactive generative SVG pattern generator that lets designers customize geometric layouts in the browser and export directly to Figma or clean code.",
+      "for": "Product and brand designers crafting background textures and geometric visual assets for marketing sites.",
+      "url": "https://bookofshapes.com/"
+    },
+    {
+      "id": "tool-gitdiagram",
+      "name": "GitDiagram",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "Web-based utility and MCP tool that turns any public or private GitHub repository URL into an interactive architecture diagram and narrated explainer video.",
+      "for": "Designers and developers onboarding onto legacy client repositories or mapping system architectures.",
+      "url": "https://github.com/ahmedkhaleel2004/gitdiagram"
+    },
+    {
+      "id": "tool-codex-host",
+      "name": "Codex-host",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "Clean GUI supporting multi-agent collaboration, cross-harness delegation, and group chat coordination across Codex, Claude Code, Grok, and Pi.",
+      "for": "Developers orchestrating parallel AI coding agents across multiple local repositories and machines.",
+      "url": "https://github.com/BytePioneer-AI/codex-host"
+    },
+    {
+      "id": "tool-playgrnd",
+      "name": "Playgrnd",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Collection of 52 free, single-purpose generative design tools running client-side in the browser without signups or file uploads.",
+      "for": "UI designers seeking rapid generative graphic exploration and experimental visual layout tools.",
+      "url": "https://www.playgrnd.tools/"
+    },
+    {
+      "id": "tool-tui",
+      "name": "TUI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "TypeScript framework from Vercel Labs for writing responsive terminal user interfaces that compile to native binaries.",
+      "for": "Front-end and full-stack engineers building custom CLI tooling with familiar TypeScript component patterns.",
+      "url": "https://github.com/vercel-labs/tui"
+    }
+  ]
+}

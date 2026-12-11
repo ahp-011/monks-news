@@ -1,0 +1,549 @@
+{
+  "number": 16,
+  "date": "2026-12-11",
+  "headline": "Claude Duet exits preview; Chrome highlights 33 new CSS features",
+  "dontMiss": [
+    "Audit current onboarding flows to move phone and location permission prompts behind demonstrated product value.",
+    "Implement the @starting-style CSS rule in a test component to animate modal entries cleanly without JavaScript.",
+    "Test GitHub Copilot image generation directly in chat to draft UI placeholders for active client sprints."
+  ],
+  "brief": [
+    {
+      "story": "claude-duet-agent-exits-preview-across-150-countries",
+      "title": "Anthropic launches Claude Duet agent worldwide.",
+      "text": "The agent has exited research preview and is available without a waitlist in over 150 countries on Pro, Max, Ultra, and Team plans."
+    },
+    {
+      "story": "chrome-details-33-web-ui-features-in-css-wrapped-2026",
+      "title": "Chrome recaps 33 web UI features.",
+      "text": "CSS Wrapped 2026 documents browser improvements across native CSS components, animations, streaming, and HTML rendering."
+    },
+    {
+      "story": "github-desktop-4-0-adds-per-account-identities-and-copilot-c",
+      "title": "GitHub Desktop 4.0 automates commit grouping.",
+      "text": "The new desktop client adds per-account commit identities and uses Copilot to organize staging changes into logical commits."
+    },
+    {
+      "story": "google-launches-gemini-transcribe-1-and-transcribe-live-1",
+      "title": "Google releases Gemini Transcribe models.",
+      "text": "Transcribe 1 and Live 1 offer real-time streaming audio transcription, eight-hour batch processing, and 1,000 custom bias terms."
+    },
+    {
+      "story": "hiding-optional-form-fields-improves-focus-and-conversion",
+      "title": "Optional form fields degrade completion rates.",
+      "text": "Analysis indicates non-mandatory form inputs draw user focus away from primary tasks and slow down form completion."
+    }
+  ],
+  "stories": [
+    {
+      "id": "claude-duet-agent-exits-preview-across-150-countries",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Claude Duet agent exits preview across 150 countries",
+      "summary": "Anthropic has moved its Claude Duet agent out of research preview. The tool is now generally accessible without a waitlist across more than 150 countries for Pro, Max, Ultra, and Team subscribers.",
+      "why": "General availability means the team can reliably integrate Duet workflows into ongoing client delivery pipelines without access limits.",
+      "forTeam": "Developers and designers on paid Anthropic plans should test Duet directly in their daily workflow orchestration.",
+      "published": "2026-12-11",
+      "buzz": "Covered by 4 outlets today",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261210/p42#a261210p42"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSFM4NXp2MEMzQUZ3c3NZSGVsYTIzN2NjODJaZkhrV19TVlRFejZhaWNENWFYWmgtTUlFcHpWTUNjXy04dU9PNmJQU25yTnVzR2h3Q2Jqa2FnZkxRRWVnOVB0eUx2UVBHcGhpZzZWeVdpdS1qZmRkdzNOSXZOX1Y0TUxHLVJ4VGtTWm1XVzBOdnhWWHBiOG9kMXZLUV84TlFyX1Z4dXIzVmdfLXNFYW9tTnpR?oc=5"
+        },
+        {
+          "name": "Also covered by SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRUpicm45Qkg3cnFhWmViU0lGMUg3THhhY1lQY20zUVBjRUNuc0wyTTJEX2ZtQkJraFJfU1ltZy1CU3RZZm1wMjR0X0dndWF4UEw0X0hmOHMwYWtGRVZKNmdYSmdsUmI5X3pRMmpqdXhnSEMzUk5LVFBfSjl1WjBSTzF1angySFBSMms4UER4V2xTeTZ0ZzVvU1BaUEl2cnpkS3ZweXZqQ0p3M2k3Qk5QdzJWS2tIUUdRejhZM05DS2pvZw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "premature-permission-prompts-hurt-early-product-retention",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Premature permission prompts hurt early product retention",
+      "summary": "Demanding phone numbers and location permissions in the first fifteen seconds of user onboarding disrupts the product evaluation process. Users are forced to make trust commitments before seeing any functional value or local content.",
+      "why": "Aggressive onboarding flows quietly drive high drop-off rates on mobile MVPs built for consumer and FinTech clients.",
+      "forTeam": "Designers should redesign signup flows to defer permission modals until users reach a feature that explicitly requires them.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on medium.com",
+          "url": "https://medium.com/design-bootcamp/the-ux-cost-of-asking-users-to-trust-you-too-early-d9180c90ec4f?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "chrome-details-33-web-ui-features-in-css-wrapped-2026",
+      "section": "trends",
+      "team": "dev",
+      "featured": true,
+      "title": "Chrome details 33 web UI features in CSS Wrapped 2026",
+      "summary": "Chrome has cataloged 33 modern web interface features shipped this year. The additions span native CSS styling primitives, component transitions, streaming responses, and HTML rendering improvements.",
+      "why": "Adopting newly supported native CSS standards reduces reliance on heavy external UI animation and state libraries.",
+      "forTeam": "Frontend developers should review the catalog to replace redundant JavaScript rendering helpers with native platform capabilities.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "chrome.dev",
+          "url": "https://chrome.dev/css-wrapped-2026/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on chrome.dev",
+          "url": "https://chrome.dev/css-wrapped-2026/"
+        }
+      ]
+    },
+    {
+      "id": "structuring-design-systems-for-ai-agent-consumption",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Structuring design systems for AI agent consumption",
+      "summary": "Teams are establishing guidelines to make design systems AI-ready. Structuring tokens, naming patterns, and clear layout constraints allows AI generation tools to assemble compliant interface screens.",
+      "why": "Client design systems must be readable by automated tools to ensure generative frontends respect brand foundations.",
+      "forTeam": "Audit core Figma token hierarchies to ensure clear semantic naming across colors, typography, and spacing variables.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "designsystemscollective.com",
+          "url": "https://www.designsystemscollective.com/building-an-ai-ready-design-system-4f123dfeb094?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Smashing Magazine",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+        }
+      ]
+    },
+    {
+      "id": "seven-interface-patterns-for-ai-assistant-interactions",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Seven interface patterns for AI assistant interactions",
+      "summary": "Effective AI assistant interfaces rely on structured state feedback, visible cancellation controls, and honest error messages. The framework outlines seven distinct states that every model response transitions through.",
+      "why": "Conversational UI in client portals often lacks clear loading states, leading to user confusion during long generation cycles.",
+      "forTeam": "Integrate explicit stop buttons and intermediate status indicators into conversational AI dashboards.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/codex/chat-interface-design-7-patterns-that-work-for-ai-assistants-b22c99bc542f?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "hiding-optional-form-fields-improves-focus-and-conversion",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Hiding optional form fields improves focus and conversion",
+      "summary": "Displaying non-mandatory inputs alongside required fields distracts user attention and lengthens total completion time. Removing or progressively disclosing optional elements preserves focus on core task completion.",
+      "why": "Streamlining SaaS and checkout forms directly increases conversion rates for transactional client interfaces.",
+      "forTeam": "Review portal and checkout screens to conceal optional inputs behind a progressive disclosure link.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "uxmovement.com",
+          "url": "https://uxmovement.com/forms/why-you-should-hide-your-optional-form-fields/"
+        }
+      ]
+    },
+    {
+      "id": "designing-transparent-indicators-for-ai-generated-output",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing transparent indicators for AI-generated output",
+      "summary": "Displaying clear AI disclosure has shifted from a legal consideration into an active interface challenge. Products need recognizable visual cues that inform users when they interact with generated content or model pipelines.",
+      "why": "FinTech and enterprise products increasingly require unambiguous provenance signifiers on all synthetic assets.",
+      "forTeam": "Create standard badge and tooltip components for labeling machine-generated data across client dashboard templates.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/transparent-ai-disclosure-is-now-a-design-problem-and-soon-a-legal-one-23a45d42ebbc?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-unifies-royal-collection-trust-packaging",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram unifies Royal Collection Trust packaging",
+      "summary": "Pentagram redesigned retail packaging for the Royal Collection Trust around three palace properties and The Palace Collection. The structural overhaul eliminates fragmented logos and rigid dual-color constraints across product lines.",
+      "why": "Demonstrates how large multi-brand retail collections can be unified through typography and structural packaging instead of excessive color coding.",
+      "forTeam": "Reference the system when structuring multi-brand identities for FMCG clients requiring cohesive packaging hierarchies.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/pentagrams-retail-packaging-design-royal-collection-trust/"
+        }
+      ]
+    },
+    {
+      "id": "studio-dumbar-unveils-electric-blue-identity-for-demo-2025",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio Dumbar unveils electric blue identity for DEMO 2025",
+      "summary": "Studio Dumbar and DEPT finalized an RGB color cycle using electric blue for the DEMO 2025 kinetic motion brand identity. The dynamic visual system extends across 15 cities, athletic apparel, and a virtual 3D environment.",
+      "why": "Dynamic typographic motion systems provide inspiration for bold branding on events and interactive client experiences.",
+      "forTeam": "Explore kinetic type variations when pitching interactive branding concepts for tech and media clients.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/demo-2025-kinetic-motion-brand-identity-studio-dumbar/"
+        }
+      ]
+    },
+    {
+      "id": "generating-layered-parallax-layouts-with-nano-banana-3",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Generating layered parallax layouts with Nano Banana 3",
+      "summary": "Nano Banana 3 uses native RGBA layer decomposition to separate flat images into multi-plane depth assets without AI morphing. Prompts can be translated into interactive parallax websites with real depth within an hour.",
+      "why": "Automated layer splitting allows designers to quickly prototype immersive landing page hero sections.",
+      "forTeam": "Experiment with layered RGBA assets to build rapid parallax prototypes for marketing site concepts.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/everyones-building-parallax-sites-with-nano-banana-3-we-made-ours-way-better-and-you-can-too-70e1508284a7?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: maobao-ai/banana3-25d-parallax: Turn ONE flat image into a 60fps…",
+          "url": "https://github.com/maobao-ai/banana3-25d-parallax"
+        }
+      ]
+    },
+    {
+      "id": "designing-a-luxury-hover-glint-and-press-burst-interaction",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Designing a luxury hover glint and press burst interaction",
+      "summary": "A detailed micro-interaction breakdown demonstrates how a luxury discovery button uses a sweeping gold glint on hover and a particle burst on press to create tactile tactile feedback.",
+      "why": "Micro-interactions elevate consumer brand perception and give interactive elements a polished, premium aesthetic.",
+      "forTeam": "Prototype CSS and canvas hover states for high-end retail and lifestyle client calls to action.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@shinojcm01/a-gold-button-that-glints-on-hover-and-bursts-on-press-c16b7ef2db1c?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "styling-targeted-page-text-using-the-css-highlight-pseudo-el",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Styling targeted page text using the CSS ::highlight() pseudo-element",
+      "summary": "The CSS ::highlight() pseudo-element provides a native mechanism to style arbitrary text fragments and ranges on a web page. Styles can be applied directly without wrapping text in extra DOM span tags.",
+      "why": "Enables high-performance search-result highlighting and document annotations without mutating the underlying markup.",
+      "forTeam": "Use the CSS Custom Highlight API to refactor in-page search and reader highlights across text-heavy client portals.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/"
+        }
+      ]
+    },
+    {
+      "id": "next-js-reinforces-canary-benchmarks-and-agent-evaluation-te",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Next.js reinforces canary benchmarks and agent evaluation tests",
+      "summary": "Next.js shared its quality assurance infrastructure, focusing on automated security hardening, daily canary release performance benchmarks, and full-application agent evaluation suites.",
+      "why": "Understanding framework testing rigor helps the team evaluate framework stability before upgrading production client apps.",
+      "forTeam": "Monitor daily canary benchmark results when planning version bumps on major client web applications.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "Next.js",
+          "url": "https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release"
+        }
+      ]
+    },
+    {
+      "id": "zed-open-sources-gpui-gpu-accelerated-ui-framework",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Zed open-sources GPUI GPU-accelerated UI framework",
+      "summary": "GPUI is an open-source Rust framework combining immediate and retained mode rendering. Built by the creators of Zed, it runs natively on macOS, Windows, and Linux, and targets the browser via WebAssembly with experimental iOS support.",
+      "why": "GPU-accelerated desktop and WebAssembly rendering offers high frame rates for performance-critical creative tools.",
+      "forTeam": "Review GPUI examples if prototyping high-throughput dashboards or internal canvas-based utilities.",
+      "published": "2026-12-11",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/zed-industries/gpui"
+        }
+      ]
+    },
+    {
+      "id": "vphone-windows-runs-full-ios-via-vulkan-on-x86-windows",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vphone-Windows runs full iOS via Vulkan on x86 Windows",
+      "summary": "The vphone-windows project enables running full iOS as a windowed application on x86-64 Windows hardware. The system utilizes QEMU emulation with Vulkan handling GPU rendering.",
+      "why": "Enables cross-platform developers on Windows workstations to test iOS visual layouts without a dedicated macOS test machine.",
+      "forTeam": "Evaluate vphone-windows on Windows development machines to verify mobile layout rendering during initial builds.",
+      "published": "2026-12-11",
+      "buzz": "1.8k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/atomsprout/vphone-windows"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Hacker News: Run iOS 27 as an App on Android",
+          "url": "https://github.com/tiann/iDroid"
+        }
+      ]
+    },
+    {
+      "id": "github-makes-issue-artifacts-generally-available",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub makes issue artifacts generally available",
+      "summary": "Issue artifacts have reached general availability on GitHub. The feature lets teams attach structured agent outputs, research notes, technical implementation plans, and visual mockups directly to tracking issues.",
+      "why": "Keeps autonomous coding agent plans and design specs tightly linked with engineering task context.",
+      "forTeam": "Instruct coding agents to attach execution plans as native issue artifacts before modifying codebase files.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+        }
+      ]
+    },
+    {
+      "id": "github-desktop-4-0-adds-per-account-identities-and-copilot-c",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Desktop 4.0 adds per-account identities and Copilot commits",
+      "summary": "GitHub Desktop 4.0 introduces distinct commit identities per account and integrates GitHub Copilot to automatically group staged file modifications into focused, logical commits.",
+      "why": "Automated commit grouping cleans up pull request histories when developers work across multiple agency and client profiles.",
+      "forTeam": "Update local desktop installations to split agency and client identities cleanly across active git repositories.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+        }
+      ]
+    },
+    {
+      "id": "animate-entry-states-natively-using-css-starting-style",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Animate entry states natively using CSS @starting-style",
+      "summary": "CSS transitions fail on elements entering the DOM or toggling from display: none because no initial state exists. The @starting-style rule defines baseline styles, allowing transitions to run smoothly upon insertion.",
+      "why": "Eliminates complex JavaScript animation loops and unmounting delays for dialogs, toasts, and dropdowns.",
+      "forTeam": "Implement @starting-style on a modal component today to replace JavaScript-driven mounting transitions.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/?ref=main-rss-feed"
+        }
+      ]
+    },
+    {
+      "id": "google-launches-gemini-transcribe-1-and-transcribe-live-1",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1",
+      "summary": "Google introduced Gemini Transcribe 1 and Transcribe Live 1 for voice agents and speech recognition. The models support up to eight hours of batch transcription and allow adding 1,000 custom domain bias terms.",
+      "why": "Custom vocabulary biasing improves transcription accuracy for FinTech, health, and regional terminology in client voice bots.",
+      "forTeam": "Incorporate domain-specific term dictionaries into voice agent prototypes using the new Transcribe endpoints.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "Gemini",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Techmeme: Google launches Gemini Transcribe 1 and Transcribe Live 1, using a…",
+          "url": "https://www.techmeme.com/261210/p38#a261210p38"
+        }
+      ]
+    },
+    {
+      "id": "addy-osmani-releases-structured-agent-engineering-skills",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Addy Osmani releases structured agent engineering skills",
+      "summary": "The agent-skills repository packages senior engineering best practices into structured stages: Define, Plan, Build, Verify, Review, and Ship. AI coding agents follow these packaged workflows to maintain quality gates.",
+      "why": "Standardizing prompt workflows prevents autonomous coding tools from skipping unit tests and architecture checks.",
+      "forTeam": "Incorporate the six-stage skill templates into internal Claude Code and Cursor project rulebooks.",
+      "published": "2026-12-11",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-launches-programmatic-tool-calling-in-preview",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot launches programmatic tool calling in preview",
+      "summary": "Programmatic tool calling is now available in public preview across GitHub Copilot CLI, the desktop app, VS Code, and the Copilot SDK. The interface allows external tools to execute deterministic functions directly.",
+      "why": "Direct tool calling allows internal CI scripts and design validators to integrate cleanly with developer agent sessions.",
+      "forTeam": "Opt in to programmatic tool calling inside the Copilot CLI to test custom repository automation scripts.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-adds-in-chat-image-generation",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "GitHub Copilot adds in-chat image generation",
+      "summary": "GitHub Copilot now supports general-availability image generation directly inside chat. Developers can prompt for visual assets in conversation and output the resulting image files straight into their workspace directory.",
+      "why": "Speeds up initial frontend layout assembly by producing instant placeholder graphics without leaving the editor.",
+      "forTeam": "Use in-editor image prompts to create temporary icons and hero banners during rapid component scaffolding.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+        }
+      ]
+    },
+    {
+      "id": "replacing-linear-chat-threads-with-custom-single-page-artifa",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "Replacing linear chat threads with custom single-page artifacts",
+      "summary": "Practitioners are moving away from extended AI chat threads in favor of dedicated single-page interactive artifacts. Building lightweight custom web pages per project keeps tools accessible and user interactions focused.",
+      "why": "Interactive artifact pages provide better client demonstration surfaces than messy conversational logs.",
+      "forTeam": "Wrap generative AI outputs into interactive single-page dashboards when sharing preliminary concepts with clients.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "pub.towardsai.net",
+          "url": "https://pub.towardsai.net/claude-artifacts-why-i-build-a-custom-page-for-every-project-b1fcd995c6f7?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "updating-claude-prompting-rules-to-avoid-common-anti-pattern",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Updating Claude prompting rules to avoid common anti-patterns",
+      "summary": "Anthropic documented common prompting anti-patterns that degrade model output quality, publishing eight updated rules for Claude models. Key recommendations emphasize direct instructions over excessive persona framing.",
+      "why": "Clearer prompting guidelines reduce token waste and improve code generation consistency across project teams.",
+      "forTeam": "Review internal prompt system instructions against the eight updated rules to remove obsolete prompt wrappers.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "uxplanet.org",
+          "url": "https://uxplanet.org/claude-prompting-2-0-8-new-rules-for-better-results-b74ca67e8170?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-claude-code",
+      "name": "Claude Code",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Terminal-based agentic coding tool that navigates codebases, performs routine edits, and handles git workflows through natural language commands.",
+      "for": "Frontend and mobile developers automating repetitive refactoring and repository management.",
+      "url": "https://github.com/anthropics/claude-code"
+    },
+    {
+      "id": "tool-meshmuse",
+      "name": "MeshMuse",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Blender AI assistant and MCP bridge that generates 3D objects, materials, and lighting setups via local or cloud models.",
+      "for": "Designers and developers building 3D web assets and scene environments.",
+      "url": "https://github.com/liebridunin1973/meshmuse"
+    },
+    {
+      "id": "tool-loopixel",
+      "name": "Loopixel",
+      "kind": "ai",
+      "team": "design",
+      "rating": 7,
+      "text": "AI sprite sheet generator that converts static character and item images into animated pixel art exported in PNG, GIF, and ZIP formats.",
+      "for": "Product designers creating lightweight retro illustrations and micro-animations.",
+      "url": "https://abduzeedo.com/loopixel-pixel-art-animation-ai-sprite-sheet-generator/"
+    },
+    {
+      "id": "tool-genoffice",
+      "name": "GenOffice",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "Open-source AI office suite supporting Word, Excel, PowerPoint, and Markdown with CLI bindings for Claude Code and Cursor.",
+      "for": "Teams generating structured client documentation, specs, and slide decks from codebase context.",
+      "url": "https://github.com/genspark-ai/genoffice"
+    },
+    {
+      "id": "tool-langcore-live2d-studio",
+      "name": "LangCore Live2D Studio",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "Zero-SDK WebGL2 character animation studio with physics calculation, local ARKit 52 face tracking, and multi-language UI.",
+      "for": "Creative developers embedding interactive WebGL avatar interactions into web apps.",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  ]
+}

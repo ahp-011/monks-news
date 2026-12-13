@@ -1,0 +1,496 @@
+{
+  "number": 18,
+  "date": "2026-12-13",
+  "headline": "Automated Figma UI checks, Linux SwiftUI dev, and agent workflows",
+  "dontMiss": [
+    "Test your design system docs against Luke Murphy's checklist to verify AI agents parse component properties cleanly.",
+    "Implement the 10-line perspective and rotation trick on a card component to remove heavy tilt libraries.",
+    "Install the Compound Engineering skill plugin in Claude Code or Cursor to add structured plan-and-review loops to builds."
+  ],
+  "brief": [
+    {
+      "story": "automating-figma-design-audits-with-playwright-and-claude-co",
+      "title": "Automated visual testing connects Figma directly to code.",
+      "text": "A new workflow uses Playwright, the Figma MCP, and Claude Code to verify built interfaces against design specs without relying on human eye checks."
+    },
+    {
+      "story": "simbox-enables-zero-vm-ios-and-swiftui-development-on-linux",
+      "title": "Simbox brings Apple UI development to Linux environments.",
+      "text": "The open-source tool enables zero-VM iOS, iPadOS, watchOS, and tvOS simulators for Mac-free SwiftUI and XCTest development."
+    },
+    {
+      "story": "compound-engineering-brings-39-structured-skills-to-coding-a",
+      "title": "Compound Engineering releases 39 skills for coding agents.",
+      "text": "The plugin structures coding agent sessions into brainstorm, plan, build, review, and capture cycles across Claude Code, Codex, and Cursor."
+    },
+    {
+      "story": "preparing-design-system-documentation-for-autonomous-ai-agen",
+      "title": "Study analyzes 1,000 agent runs on design system docs.",
+      "text": "Luke Murphy documents how AI coding agents navigate design system documentation and where missing structural metadata breaks their output."
+    },
+    {
+      "story": "github-copilot-introduces-decision-models-across-developer-s",
+      "title": "GitHub Copilot launches public preview of decision models.",
+      "text": "Developers can now programmatically invoke specialized decision models across the Copilot SDK and connected client interfaces."
+    }
+  ],
+  "stories": [
+    {
+      "id": "automating-figma-design-audits-with-playwright-and-claude-co",
+      "section": "experiment",
+      "team": "both",
+      "featured": true,
+      "title": "Automating Figma design audits with Playwright and Claude Code",
+      "summary": "Engineers are combining Playwright, the Figma Model Context Protocol server, and Claude Code to verify built front-end interfaces against design tokens and node hierarchies. By delegating dimension inspection and layout comparisons directly to programmatic assertions, teams remove hallucinated visual confirmations from coding agents.",
+      "why": "Visual regression checks between Figma specs and React output usually consume hours of manual design QA before client deliveries.",
+      "forTeam": "Run an automated test script linking a production component to its Figma frame ID through the Figma MCP before submitting pull requests today.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "firaskhalife.medium.com",
+          "url": "https://firaskhalife.medium.com/checking-a-built-ui-against-figma-with-playwright-the-figma-mcp-and-claude-code-ec59234d70c5?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code"
+        }
+      ]
+    },
+    {
+      "id": "simbox-enables-zero-vm-ios-and-swiftui-development-on-linux",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Simbox enables zero-VM iOS and SwiftUI development on Linux",
+      "summary": "Simbox runs Apple ecosystem environments on Linux hardware at near-native speed with zero-VM iOS, iPadOS, watchOS, and tvOS 27.2 simulators. It supports Mac-free SwiftUI and XCTest workflows alongside a 316-millisecond instant-wake macOS KVM layer.",
+      "why": "Cross-platform mobile teams often face workstation bottlenecks due to expensive macOS hardware requirements for native interface testing.",
+      "forTeam": "Spin up a Linux container using Simbox to execute headless SwiftUI preview builds and automated interface unit tests.",
+      "published": "2026-12-13",
+      "buzz": "3.0k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/anshpay/simbox"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/anshpay/simbox"
+        }
+      ]
+    },
+    {
+      "id": "compound-engineering-brings-39-structured-skills-to-coding-a",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Compound Engineering brings 39 structured skills to coding agents",
+      "summary": "Compound Engineering is an agent plugin providing 39 skills for Claude Code, Codex, and Cursor. It guides agentic code generation through a strict iterative loop covering brainstorming, planning, implementation, code review, and post-task knowledge capture.",
+      "why": "Unstructured agent prompts often yield bloated code and miss edge cases during client dashboard and SaaS builds.",
+      "forTeam": "Configure the plugin in your agent setup to enforce a mandatory planning and review phase on all new feature branches.",
+      "published": "2026-12-13",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/EveryInc/compound-engineering-plugin"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code"
+        },
+        {
+          "name": "GitHub trending: lidge-jun/opencodex",
+          "url": "https://github.com/lidge-jun/opencodex"
+        }
+      ]
+    },
+    {
+      "id": "embedding-visual-inspector-controls-directly-into-react-code",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Embedding visual inspector controls directly into React codebases",
+      "summary": "A hybrid design workflow allows AI agents to scaffold initial React components while embedding Figma-style visual adjustment handles directly into the app. Developers and designers can fine-tune spacing, typography, and color values inside the live browser environment without context-switching.",
+      "why": "Designers frequently struggle to refine exact pixel values once code handoff occurs, leading to friction during staging reviews.",
+      "forTeam": "Integrate in-browser design parameter controls during the prototype phase of client SaaS web apps.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@kr1sck/figma-like-controls-for-your-real-react-app-95ff148939ef?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "designing-instant-trust-mechanisms-in-secondary-marketplace-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing instant trust mechanisms in secondary marketplace UX",
+      "summary": "A case study of Nigerian phone registry PhonePortt outlines how to build user trust in high-risk second-hand transactions. The interface offers account-free IMEI stolen-device lookups and one-tap ownership verification designed to function within seconds on mobile screens.",
+      "why": "FinTech and commerce products in emerging markets require rapid, frictionless verification flows that reassure hesitant users.",
+      "forTeam": "Review onboarding and status-check flows on client consumer apps to ensure primary utility is available without mandatory account registration.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/case-study-designing-trust-into-nigerias-second-hand-phone-market-36edd24e104c?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "creating-lightweight-3d-tilt-cards-without-external-librarie",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Creating lightweight 3D tilt cards without external libraries",
+      "summary": "A streamlined mathematical approach creates reactive 3D tilt card components using ten lines of CSS and vanilla JavaScript. By managing card perspective, two rotation axes, and an inverted coordinate sign, teams can achieve responsive tactile depth without loading multi-kilobyte animation packages.",
+      "why": "Heavy script dependencies slow down web app load performance and complicate design system maintenance.",
+      "forTeam": "Replace third-party card tilt libraries in current marketing and dashboard builds with native CSS perspective transformations.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@enrichrdev/the-3d-tilt-card-a-perspective-two-rotations-and-a-minus-sign-bf3fd736aab1?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "structuring-error-fallbacks-as-an-automation-trust-ladder",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Structuring error fallbacks as an automation trust ladder",
+      "summary": "User trust in automated systems breaks down when AI models fail without transparent remedies rather than from inaccurate predictions alone. Product teams must treat automation as an incremental ladder where user agency, override toggles, and step-by-step confirmation precede full autonomy.",
+      "why": "Client AI portals and FinTech automation features risk swift abandonment if edge-case failures leave users stranded.",
+      "forTeam": "Map out explicit human-override checkpoints and clear failure states for every automated agent flow in upcoming client specs.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/users-do-not-distrust-your-model-they-distrust-what-happens-when-it-is-wrong-5b3c6d105489?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "bedow-develops-modular-container-identity-system-for-120ft",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Bedow develops modular container identity system for 120ft",
+      "summary": "Design studio Bedow created a brand identity for Swedish pocket-factory manufacturer 120ft based on three 40-foot shipping containers. The visual identity translates the physical dimensions into modular bracket glyphs and structured typographic arrangements.",
+      "why": "Translating hard engineering constraints into modular brand assets offers strong inspiration for industrial and B2B SaaS clients.",
+      "forTeam": "Study the container-based bracket grid system when developing identity systems for modular logistics or enterprise products.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/120ft-modular-robotic-factory-brand-identity-bedow/"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-crafts-editorial-identity-for-anna-sui-retrospecti",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram crafts editorial identity for Anna Sui retrospective",
+      "summary": "Pentagram designed the archival monograph The Nineties x Anna Sui, published by Rizzoli. The identity merges 1990s magazine typography, raw runway Polaroids, and high-gloss production techniques into a cohesive archival aesthetic.",
+      "why": "Understanding editorial typographic pacing and tactile print treatment informs digital editorial and luxury landing page layouts.",
+      "forTeam": "Incorporate expressive 1990s editorial hierarchy and layered image framing into upcoming fashion and lifestyle web concepts.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/book-design-pentagrams-archival-monograph-anna-sui/"
+        }
+      ]
+    },
+    {
+      "id": "tactile-scale-scroll-interaction-design-on-serena-congiu-sit",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Tactile scale-scroll interaction design on Serena Congiu site",
+      "summary": "Octaeve and Nine Point Six Three delivered a portfolio site for makeup artist Serena Congiu featuring an interactive scale scroll and bracketed navigation. The interface pairs delicate hover feedback with physical scrubbing indicators across editorial project imagery.",
+      "why": "Subtle, physics-inspired scroll and hover gestures elevate agency portfolio work above standard grid-based templates.",
+      "forTeam": "Experiment with proportional bracketed navigation and custom scale-scroll indicators on Framer or Webflow client builds.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/"
+        }
+      ]
+    },
+    {
+      "id": "preparing-design-system-documentation-for-autonomous-ai-agen",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Preparing design system documentation for autonomous AI agents",
+      "summary": "An evaluation of 1,000 coding agent interactions with design system documentation reveals widespread parsing failures across component libraries. The study details how to format props, component states, and accessibility requirements so LLM tools implement them accurately.",
+      "why": "When agents consume poorly structured design system documentation, they generate invalid code and invent non-standard UI components.",
+      "forTeam": "Audit team UI documentation to ensure markdown tables, prop definitions, and token naming follow predictable schemas.",
+      "published": "2026-12-08",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"
+        }
+      ]
+    },
+    {
+      "id": "langcore-live2d-studio-brings-webgl2-character-rigs-to-the-w",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "LangCore Live2D Studio brings WebGL2 character rigs to the web",
+      "summary": "Misakago published a zero-SDK WebGL2 Live2D Studio for LangCore built with TypeScript. The release includes a 47-part Nano Banana 3 character rig, Physics3 integration, local ARKit 52 facial tracking for private user capture, and a multi-lingual desktop and mobile web interface.",
+      "why": "Interactive character rigs and avatar interfaces are expanding across EdTech, fitness, and conversational agent applications.",
+      "forTeam": "Evaluate the TypeScript WebGL2 canvas engine to see if lightweight 2D interactive rigs can enhance interactive client landing pages.",
+      "published": "2026-12-13",
+      "buzz": "3.0k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Misakago/langcore-live2d-studio"
+        }
+      ]
+    },
+    {
+      "id": "building-a-hardware-hero-section-with-photo-blended-canvas-i",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Building a hardware hero section with photo-blended canvas in React",
+      "summary": "A front-end development guide demonstrates how to build an interactive hardware landing page in React. The interface samples the product photograph's background wall to create a seamless container, animates technical spec overlays on scroll, and includes a live interactive buy drawer.",
+      "why": "High-converting product launch pages demand tight visual continuity between media assets and structural HTML elements.",
+      "forTeam": "Adopt the CSS gradient-matching and dynamic canvas border techniques on upcoming consumer product e-commerce sites.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "deliverwebsite.medium.com",
+          "url": "https://deliverwebsite.medium.com/product-launch-hero-section-in-react-a-hardware-landing-page-where-the-photo-melts-into-the-page-3545a4c9147e?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "walzer-brings-lightweight-programmable-audio-to-web-interfac",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Walzer brings lightweight programmable audio to web interfaces",
+      "summary": "Walzer is an open-source, MIT-licensed audio engine described as three.js for sound. Developers write audio compositions in a few lines of JavaScript within a live editor, which compiles down to a compact Rust and WebAssembly engine suitable for web and mobile apps.",
+      "why": "Interactive micro-sounds, interface chimes, and background audio often require cumbersome sound libraries that hurt bundle size.",
+      "forTeam": "Test Walzer's WebAssembly player for lightweight UI feedback sound effects in interactive dashboard applications.",
+      "published": "2026-12-11",
+      "buzz": "769 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DominikScholz/walzer"
+        }
+      ]
+    },
+    {
+      "id": "facet-utility-enables-deep-ios-wallet-and-system-card-custom",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Facet utility enables deep iOS Wallet and system card customization",
+      "summary": "Facet is an open-source Swift tool supporting iOS 16.0 through 27.3 RC for configuring Apple Wallet card faces, status bar styling, and system elements. It demonstrates advanced native iOS layout manipulation techniques outside standard UIKit conventions.",
+      "why": "FinTech applications frequently need to showcase realistic Apple Wallet passes and customized card previews.",
+      "forTeam": "Inspect Facet's Swift source to adapt native digital pass rendering and status-bar color adapting techniques in client iOS apps.",
+      "published": "2026-12-13",
+      "buzz": "570 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/huami1314/Facet"
+        }
+      ]
+    },
+    {
+      "id": "idroid-project-creates-direct-ios-execution-environment-on-a",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "IDroid project creates direct iOS execution environment on Android",
+      "summary": "The iDroid open-source project provides a C++ virtualization layer designed to launch native iOS application binaries directly on Android hardware. The repository garnered 11,000 GitHub stars within its initial week of public release.",
+      "why": "Cross-platform runtime compatibility tools offer valuable insight into mobile platform boundaries and shared native logic.",
+      "forTeam": "Track the repository architecture to monitor progress on unified mobile application execution and sandboxing.",
+      "published": "2026-12-13",
+      "buzz": "11k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/tiann/iDroid"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: anshpay/simbox: Run Apple's ecosystem at near-native speed on Linux,…",
+          "url": "https://github.com/anshpay/simbox"
+        }
+      ]
+    },
+    {
+      "id": "weave-router-proxies-prompt-execution-across-multi-model-pro",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Weave Router proxies prompt execution across multi-model providers",
+      "summary": "Weave Router is an open proxy designed for agentic architectures that routes individual incoming API prompts to Anthropic, OpenAI, or Gemini models based on cost and capability. Developers can deploy it self-hosted with private API keys or access the managed routing service.",
+      "why": "Production AI features require dynamic load balancing and fallback mechanisms to avoid service outages and manage API expenses.",
+      "forTeam": "Deploy Weave Router as an intermediary proxy between client SaaS agent services and upstream LLM endpoints.",
+      "published": "2026-12-13",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/weave-os/router"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: lidge-jun/opencodex",
+          "url": "https://github.com/lidge-jun/opencodex"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-introduces-decision-models-across-developer-s",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot introduces decision models across developer SDK",
+      "summary": "GitHub released decision models into public preview across the Copilot SDK and connected client tools. These specialized models allow engineering teams to programmatically integrate autonomous decision-making steps directly into IDE plugins and workflow scripts.",
+      "why": "Granular decision models help developers automate routine code triage and conditional branch logic without writing custom evaluation wrappers.",
+      "forTeam": "Test the Copilot SDK decision model endpoints inside automated pull request validation pipelines.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+        }
+      ]
+    },
+    {
+      "id": "atlas-maps-codebase-architecture-as-visual-nested-boxes-for-",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Atlas maps codebase architecture as visual nested boxes for Claude Code",
+      "summary": "Atlas is an open-source JavaScript plugin for Claude Code that visualizes repository architectures as nested container boxes while overlaying real-time Git change histories. The tool helps developers and agents inspect system boundaries before making wide refactors.",
+      "why": "Understanding unfamiliar codebases or complex multi-tenant repositories can consume significant onboarding time for agency engineers.",
+      "forTeam": "Install Atlas alongside Claude Code to inspect architectural dependencies before refactoring legacy client apps.",
+      "published": "2026-12-12",
+      "buzz": "721 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/papapitufo/atlas"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: anthropics/claude-code",
+          "url": "https://github.com/anthropics/claude-code"
+        }
+      ]
+    },
+    {
+      "id": "frontier-ai-providers-face-pricing-pressure-from-low-cost-al",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Frontier AI providers face pricing pressure from low-cost alternatives",
+      "summary": "Reporting from the Wall Street Journal indicates that OpenAI and Anthropic are contending with accelerating enterprise adoption of lower-cost alternative models. Many technology teams are shifting routine agent tasks away from flagship proprietary models toward budget-friendly infrastructure.",
+      "why": "Agency margins on AI features depend heavily on managing continuous token costs for enterprise clients.",
+      "forTeam": "Evaluate client production pipelines to route classification and basic text parsing to smaller, cost-effective models.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-global-survey-of-490k-users-highlights-regional-pr",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic global survey of 490K users highlights regional priorities",
+      "summary": "Anthropic surveyed 490,074 participants worldwide regarding their primary expectations for artificial intelligence. While global respondents ranked safety as their primary concern, users in lower-income nations prioritized affordable access and availability above safety controls.",
+      "why": "Designing products for global and emerging-market audiences requires balancing strict governance with equitable, low-friction accessibility.",
+      "forTeam": "Account for varying user priorities when designing international onboarding and AI consent flows for consumer platforms.",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261212/p21#a261212p21"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-opencodex",
+      "name": "OpenCodex",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A universal local provider proxy that connects OpenAI Codex and Claude Code tools to alternative models including Gemini, DeepSeek, and Ollama.",
+      "for": "Developers wanting flexible model routing in their terminal coding agents without changing workflow commands.",
+      "url": "https://github.com/lidge-jun/opencodex"
+    },
+    {
+      "id": "tool-icon-design-skill",
+      "name": "icon-design skill",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 7,
+      "text": "An agent skill for Claude Code, Codex, and Cursor that generates matching application icons or custom icon sets from scratch.",
+      "for": "Designers and developers needing rapid, consistent SVG icon sets aligned with an existing design system.",
+      "url": "https://github.com/Jaksenc/icon-design"
+    },
+    {
+      "id": "tool-atlas",
+      "name": "Atlas",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A Claude Code visualizer plugin that renders codebase architecture as nested boxes and tracks Git diff modifications.",
+      "for": "Developers onboarding onto large SaaS repositories or planning architectural refactors.",
+      "url": "https://github.com/papapitufo/atlas"
+    },
+    {
+      "id": "tool-compound-engineering",
+      "name": "Compound Engineering",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A 39-skill plugin for coding agents that enforces a structured loop of planning, execution, review, and documentation.",
+      "for": "Developers looking to eliminate hallucinated agent PRs and keep code quality consistent across client projects.",
+      "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    },
+    {
+      "id": "tool-langcore-live2d-studio",
+      "name": "LangCore Live2D Studio",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A zero-SDK WebGL2 studio with local ARKit 52 face tracking and multi-lingual UI for rendering 2D interactive avatars on web and mobile.",
+      "for": "Designers and front-end developers building interactive digital avatars and conversational interfaces.",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  ]
+}

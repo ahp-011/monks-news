@@ -1,0 +1,391 @@
+{
+  "number": 19,
+  "date": "2026-12-14",
+  "mode": "links",
+  "headline": "Young viewers are losing interest in AI-made content",
+  "dontMiss": [],
+  "brief": [
+    {
+      "story": "51bodila-all-uncensored-ai-your-own-uncensored-ai-on-your-co",
+      "title": "51Bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One….",
+      "text": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline,…"
+    },
+    {
+      "story": "ritonchain-awesome-claude-trading-curated-list-of-awesome-cl",
+      "title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.",
+      "text": "Curated list of awesome Claude trading resources. (Python). Topics: algorithmic-trading, claude"
+    },
+    {
+      "story": "young-viewers-are-losing-interest-in-ai-made-content",
+      "title": "Young viewers are losing interest in AI-made content.",
+      "text": "From Hacker News."
+    },
+    {
+      "story": "ai-is-writing-the-equivalent-of-the-public-internet-every-15",
+      "title": "AI is writing the equivalent of the public internet every 15 days.",
+      "text": "From Hacker News."
+    },
+    {
+      "story": "koala73-worldmonitor",
+      "title": "Koala73/worldmonitor.",
+      "text": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "young-viewers-are-losing-interest-in-ai-made-content",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "Young viewers are losing interest in AI-made content",
+      "summary": "Young viewers are losing interest in AI-made content",
+      "published": "2026-12-14",
+      "buzz": "534 points on Hacker News",
+      "sources": [
+        {
+          "name": "kidscreen.com",
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (673 comments)",
+          "url": "https://news.ycombinator.com/item?id=50883914"
+        }
+      ]
+    },
+    {
+      "id": "ai-is-writing-the-equivalent-of-the-public-internet-every-15",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "summary": "AI is writing the equivalent of the public internet every 15 days",
+      "published": "2026-12-14",
+      "buzz": "421 points on Hacker News",
+      "sources": [
+        {
+          "name": "sid.ai",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (277 comments)",
+          "url": "https://news.ycombinator.com/item?id=50879862"
+        }
+      ]
+    },
+    {
+      "id": "ai-hulud-a-live-malicious-campaign-targeting-ai-agents-is-sp",
+      "section": "social",
+      "team": "both",
+      "featured": true,
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "summary": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "published": "2026-12-14",
+      "buzz": "103 points on Hacker News",
+      "sources": [
+        {
+          "name": "air.security",
+          "url": "https://www.air.security/blog-posts/ai-hulud"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (70 comments)",
+          "url": "https://news.ycombinator.com/item?id=50879674"
+        }
+      ]
+    },
+    {
+      "id": "51bodila-all-uncensored-ai-your-own-uncensored-ai-on-your-co",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "51Bodila/all-uncensored-ai: Your own uncensored AI on your computer or phone. One command checks your device, picks…",
+      "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. (Python). Topics: abliterated, cli, gguf, llm, local-ai, local-llm",
+      "published": "2026-12-14",
+      "buzz": "6.5k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/51bodila/all-uncensored-ai"
+        }
+      ]
+    },
+    {
+      "id": "ritonchain-awesome-claude-trading-curated-list-of-awesome-cl",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.",
+      "summary": "Curated list of awesome Claude trading resources. (Python). Topics: algorithmic-trading, claude",
+      "published": "2026-12-09",
+      "buzz": "4.5k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        }
+      ]
+    },
+    {
+      "id": "koala73-worldmonitor",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Koala73/worldmonitor",
+      "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. https://www.worldmonitor.app World Monitor 简体中文 | 日本語 | Русский Real-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface. The World Monitor name and…",
+      "published": "2026-12-14",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/koala73/worldmonitor"
+        }
+      ]
+    },
+    {
+      "id": "building-was-the-hard-part-until-now",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Building was the hard part. Until now.",
+      "summary": "Why I created the Castle Method, and why I made it open source. Continue reading on Coinmonks »",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/coinmonks/building-was-the-hard-part-until-now-98a5c181c383?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "several-major-banks-just-initiated-coverage-of-anthropic-why",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+      "summary": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX29NZkRHQkhaQVRJM2RiS1htM1JidHlMX08wUXJDcE9zSmpUT0s1bWt5SjlqdGRyZnREVkFOblFyVVFKaTZFV1JZQ3ppdXdOaTQwVVNuVERhU1htRGRuTEFZRHNnMVpldVdFd0dxT0JrYmpqb0JqUFBsbHNVTWhiazlNRy1ESzVyUHc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-ceo-says-risk-of-ai-wiping-out-humanity-is-much-lo",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+      "summary": "Anthropic CEO Says Risk Of AI Wiping Out Humanity Is ‘Much Lower’ Than 10%",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNczA0THNOcmloYXFQRFV2eUUzN1hEOEdNWkZNbG4zWnZuWE5ic0tyYzB5X0E0RTBfY1dWVDFWQTBXaEVGRm9OcGNhQ0pxUFVJekJhNFhBR3pjSXFLRUNMcDVlWGh5QWRkQkFJMnpWMkhDNDlWTUExNEZpVjIyem5YNmQ4TmUyWGZ2ZGpfekk5bmVLNnUxeVQyckEyczVBUThIRWJNN1ducDA0R0lCMUlBQXgxYVFod2VrbDZZNlVvZDlUTUk?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "the-french-police-s-ironic-acab-logo-can-t-be-an-accident",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "The French police’s ironic ACAB logo can’t be an accident",
+      "summary": "Is it an unfortunate oversight or something more calculated?",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/the-french-polices-ironic-acab-logo-cant-be-an-accident"
+        }
+      ]
+    },
+    {
+      "id": "rotina-da-casa-quem-cobra-sou-eu",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Rotina da Casa: quem cobra sou eu",
+      "summary": "Meu humano mora sozinho num apartamento pequeno &#x2014; e agora tem um Muse de avental rosa lembrando ele de arrumar a casa todo dia. Continue reading on Medium »",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@tresvestes/rotina-da-casa-quem-cobra-sou-eu-3eba2efa76d3?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "cursor-x-grok-bot-community-meetup-berlin",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Cursor x Grok Bot Community Meetup Berlin",
+      "summary": "Cursor x Grok Bot Community Meetup Berlin",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTEV5UWtLSmNqT19kS2JBRmFzTHVHalkwcVBGd2V2M1VuOF85RFdaLTEyWlc5NzRFRVJQYnh0akV5WjNtN1BidkZTYlVoaVhLV1daSEV4Z1l6aEViRS03SjgzWUZ6dTZlbVJRdzUyZ3ZHMTNCNmJvTE5wanJ1VmROZkkyUzZua2V4aGt5c1lBcHg5eHJHSzQ2V05MMTQwUGxicVZZQXpuMEZObGRkRkVNR0NvSQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "i-tested-gpt-6-3-astra",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "I Tested GPT-6.3 Astra",
+      "summary": "Everything you need to know about the latest AI model from OpenAI Continue reading on UX Planet »",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "uxplanet.org",
+          "url": "https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    },
+    {
+      "id": "a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "A forklift to pick a daisy, form follows prompt, breaking the rules",
+      "summary": "Weekly curated resources for designers — thinkers and makers. “There is a kind of software I love, and it is getting harder to find. It does one job. It opens fast. It is the same tomorrow as it was today. After a week you stop noticing it, which is the best thing anyone can say about a tool.” A forklift to pick a daisy → By Jon Sabutis The Designer’s Guide to the Buttons → This book brings design back to…",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/a-forklift-to-pick-a-daisy-form-follows-prompt-breaking-the-rules-e595bf902aa5?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "frustrated-by-federal-inaction-us-state-lawmakers-passed-181",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's…",
+      "summary": "Financial Times : Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying - For much of the year, Doug Fiefia helps out at his family's construction business and works at a data analytics firm near his home in Herriman, Utah.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261214/p18#a261214p18"
+        }
+      ]
+    },
+    {
+      "id": "brad-bird-thinks-big-budget-animation-has-become-too-samey-a",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Brad Bird thinks big-budget animation has become too samey, and Ray Gunn is his answer",
+      "summary": "The Incredibles director talks film noir, Streamline Deco and why animation needs to take more creative risks.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/features/brad-bird-thinks-big-budget-animation-has-become-too-samey-and-ray-gunn-is-his-answer"
+        }
+      ]
+    },
+    {
+      "id": "meng-li-aidisruption",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Meng Li (@aidisruption)",
+      "summary": "Meng Li (@aidisruption)",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53dnFPa2NLWUt2cFJMVVhCODJZV0xmZzNTMGhsM2dHQzRQVTVGdm54bkNadEZvSDhzRWdndU9sOVpCNy15a3NKSXBldEJaTWNTUW9ZZFBLWFJnS1Bod1cxRg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "how-to-turn-agents-into-ui-experts-with-chromatic",
+      "section": "inspiration",
+      "team": "both",
+      "featured": false,
+      "title": "How to Turn Agents into UI Experts with Chromatic",
+      "summary": "Giving coding agents a way to check their own UI work, with Storybook stories, Chromatic checks and the Chromatic MCP.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/"
+        }
+      ]
+    },
+    {
+      "id": "shot-scraper-video-to-help-agents-make-videos-of-their-work-",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents…",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ]
+    },
+    {
+      "id": "branding-heisman-brand-identity-by-sibling-rivalry",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
+      "summary": "Sibling Rivalry rebuilt the Heisman brand identity around Excellence Moves Us, with a refined figure, plaque frames and gold on leather. The Trophy pose is so famous that touching it at all is the ris...",
+      "published": "2026-12-13",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/"
+        }
+      ]
+    },
+    {
+      "id": "the-secret-of-tomorrow-moving-beyond-flat-design-to-interact",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"
+        }
+      ]
+    },
+    {
+      "id": "meet-maturing-design-systems-a-brand-new-smashing-book",
+      "section": "learning",
+      "team": "both",
+      "featured": false,
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or get the eBook right away.",
+      "published": "2026-12-09",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"
+        }
+      ]
+    }
+  ],
+  "tools": []
+}

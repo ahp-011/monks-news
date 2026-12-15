@@ -1,0 +1,569 @@
+{
+  "number": 20,
+  "date": "2026-12-15",
+  "headline": "Figma links code to canvas with MCP as Safari 27.3 lands",
+  "dontMiss": [
+    "Connect Figma's MCP server to your local coding agent to generate editable design frames directly from component code.",
+    "Audit in-progress web app stylesheets against Safari 27.3 support for CSS @function, if(), and Temporal in JavaScript.",
+    "Review your recent v0 and Cursor UI prototypes against the 10-point checklist to replace cliché cards and purple gradients."
+  ],
+  "brief": [
+    {
+      "story": "safari-27-3-ships-temporal-css-functions-and-html-popover-up",
+      "title": "WebKit releases Safari 27.3 with modern CSS and JavaScript primitives.",
+      "text": "The update ships support for Temporal in JavaScript, CSS @function, if(), and corner-shape, alongside 87 total new features."
+    },
+    {
+      "story": "figma-mcp-server-connects-coding-agents-to-design-files",
+      "title": "Figma launches an MCP server for coding agents.",
+      "text": "The server enables agents like Codex to import production code into Figma and manipulate design canvas nodes directly."
+    },
+    {
+      "story": "openai-launches-skydive-computer-control-on-macos",
+      "title": "OpenAI debuts Skydive to control macOS desktops.",
+      "text": "Powered by GPT-6.1 Terra, Skydive follows voice and text instructions to click through Mac apps in real time."
+    },
+    {
+      "story": "figma-integrates-gpt-6-3-astra-into-make-design-environment",
+      "title": "Figma integrates GPT-6.3 Astra into Make.",
+      "text": "The design platform has incorporated OpenAI's latest model directly into its Make toolchain."
+    },
+    {
+      "story": "a-10-point-checklist-to-clean-up-ai-generated-interfaces",
+      "title": "A new checklist targets repetitive AI interface conventions.",
+      "text": "The guide outlines ten concrete fixes to eliminate generic stat cards, placeholder text, and purple gradients in generated UIs."
+    }
+  ],
+  "stories": [
+    {
+      "id": "figma-mcp-server-connects-coding-agents-to-design-files",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Figma MCP server connects coding agents to design files",
+      "summary": "Figma has introduced an MCP server that lets coding agents create and edit designs directly on the canvas. In a workflow lab demonstration, an engineer used the protocol to pull an existing app into Figma and direct Codex through an onboarding flow redesign.",
+      "why": "This closes the gap between front-end production code and UI mockups, removing manual re-creation of screens.",
+      "forTeam": "Designers and developers should set up the MCP connection with local coding agents to turn live application code into editable Figma frames.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/workflow-lab-mcp/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on Figma blog",
+          "url": "https://www.figma.com/blog/workflow-lab-mcp/"
+        }
+      ]
+    },
+    {
+      "id": "safari-27-3-ships-temporal-css-functions-and-html-popover-up",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Safari 27.3 ships Temporal, CSS functions, and HTML popover updates",
+      "summary": "WebKit has released Safari 27.3 with 87 new features and 435 bug fixes. The browser now supports Temporal in JavaScript, alongside CSS @function, if(), attr(), random-item(), and corner-shape, as well as popover=\"hint\" and interactive-widget in HTML.",
+      "why": "Temporal modernizes date-time parsing on the web, while native CSS functions eliminate complex preprocessor and JavaScript logic in web layouts.",
+      "forTeam": "Developers should test modern styling rules such as corner-shape and CSS if() conditionals in Safari preview environments.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "WebKit",
+          "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on WebKit",
+          "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
+        }
+      ]
+    },
+    {
+      "id": "openai-launches-skydive-computer-control-on-macos",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "OpenAI launches Skydive computer control on macOS",
+      "summary": "OpenAI rolled out Skydive for its ChatGPT macOS desktop app, designed to navigate desktop apps via voice and typed commands. The feature runs on the GPT-6.1 Terra model and uses live desktop context to complete operational tasks across native interfaces.",
+      "why": "Operating systems are shifting toward direct agent interaction, altering how desktop productivity software is used and tested.",
+      "forTeam": "The team should evaluate whether repetitive staging workflows and browser regression checks can be triggered through desktop agent instructions.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261214/p44#a261214p44"
+        },
+        {
+          "name": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ]
+    },
+    {
+      "id": "google-rolls-out-gemini-agent-across-four-regional-markets",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Google rolls out Gemini agent across four regional markets",
+      "summary": "Google has launched its standalone Gemini agent to users in the United States, Canada, Australia, and South Korea. At the same time, the company is bringing expanded proactive agentic capabilities to Gemini Live globally at no cost.",
+      "why": "Free access to proactive agents across mobile devices sets a new consumer baseline for conversational UI and background task execution.",
+      "forTeam": "Designers should examine Gemini's proactive conversational patterns when mapping conversational interfaces for consumer client apps.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hTTlhcnZLdE9vOWJzYlZSVUtFdXF1cUV5aVRRUEtIdTFYV2hxR0pDQXZHT00xbWdGSFNsdzEzNDZQM0k5Y1BYaWV1elJnYktWWC1MWXJIRE90VklTSExQdjgzS1ZfSXRDUGZkZHlsMXB2bUxoQlZB0gF8QVVfeXFMUGY1LVRyZlU2bnlGd2hKWHd4M0dRYjBkb0xqVVJrbnRPNGxMbFlfZTB1WkVSVThmRXVubS1qRWVYMExjUlBhbWlvUlFhcEhoWk1KZVNQYVRyUkVkVUNZSEJZOURybDg1Q1BNS3Y4d3lfZ3R2QU1qZ1Njd0JQcA?oc=5"
+        },
+        {
+          "name": "Gemini: Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        }
+      ]
+    },
+    {
+      "id": "vercel-agent-adds-automated-cleanup-for-feature-flags",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Agent adds automated cleanup for feature flags",
+      "summary": "Vercel announced that Vercel Agent can now automatically identify and clean up stale Vercel Flags within codebases. The agent reviews dead flag declarations and prunes unused branching logic.",
+      "why": "Stale feature flags clutter client applications, degrade code readability, and complicate client handoffs.",
+      "forTeam": "Front-end developers using Vercel Flags should run the agent over active client repositories to strip completed experiments.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-agent-can-now-clean-up-vercel-flags"
+        }
+      ]
+    },
+    {
+      "id": "apple-introduces-group-purchases-for-in-app-subscriptions",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Apple introduces Group Purchases for in-app subscriptions",
+      "summary": "Apple announced Group Purchases, enabling subscribers to buy multiple seats of an auto-renewable subscription in a single in-app purchase. Team leaders or account owners can complete the payment and subsequently invite other users to join the shared tier.",
+      "why": "Subscription-based client apps in EdTech, fitness, and SaaS can now support multi-seat plans without custom billing infrastructure.",
+      "forTeam": "Mobile engineers should evaluate the Group Purchases API when architecting B2B or family-plan subscription flows on iOS.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "Apple Developer",
+          "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases"
+        }
+      ]
+    },
+    {
+      "id": "apple-releases-app-replacement-api-in-ios-27-2",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Apple releases App Replacement API in iOS 27.2",
+      "summary": "Beginning in iOS 27.2 and iPadOS 27.2, Apple provides an App Replacement workflow to migrate users from an older binary to a brand-new application. The migration system applies to replacement apps that retain the same purpose and core functionality.",
+      "why": "Agency teams rewriting legacy client apps from scratch can transition existing user bases without stranding accounts or reviews.",
+      "forTeam": "Developers planning mobile rebuilds should review the App Replacement documentation to structure app bundle transitions smoothly.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "Apple Developer",
+          "url": "https://developer.apple.com/news/migrate-users-with-app-replacement"
+        }
+      ]
+    },
+    {
+      "id": "heygen-open-sources-hyperframes-programmatic-video-editor",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "HeyGen open-sources HyperFrames programmatic video editor",
+      "summary": "HeyGen has released HyperFrames, an open-source AI video editor that renders MP4 files directly from HTML. The tool is built to integrate with coding assistants like Claude Code and Codex, allowing developers to create and remake motion video programmatically.",
+      "why": "Rendering video assets through HTML markup enables engineering teams to build automated dynamic marketing banners and onboarding reels.",
+      "forTeam": "Developers should explore using HyperFrames in web automation pipelines to generate dynamic video snippets from client web templates.",
+      "published": "2026-12-15",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ]
+    },
+    {
+      "id": "addy-osmani-publishes-agent-skills-repository-for-coding-ass",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Addy Osmani publishes Agent Skills repository for coding assistants",
+      "summary": "Engineer Addy Osmani released a collection of production-grade engineering skills designed for AI coding agents. The skills package workflows across six stages: define, plan, build, verify, review, and ship, ensuring consistent quality checks during autonomous development.",
+      "why": "Standardizing agent instructions reduces low-quality code generations and enforces review discipline across client projects.",
+      "forTeam": "Developers should install the skill files into local agent setups to enforce verification checks before opening pull requests.",
+      "published": "2026-12-15",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "archify-turns-codebases-and-plans-into-interactive-diagrams",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Archify turns codebases and plans into interactive diagrams",
+      "summary": "Archify is an open-source tool and agent skill for Claude Code, Codex, and Cursor that transforms code, plans, and architectural briefs into interactive visual diagrams. It supports ten distinct diagram formats, PR walkthrough visuals, and architecture diagnosis summaries.",
+      "why": "Clear architectural diagrams bridge technical implementation details and visual documentation during sprint planning and client reviews.",
+      "forTeam": "Developers and designers can integrate Archify into their agent environment to generate interactive software flows during architecture reviews.",
+      "published": "2026-12-15",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ]
+    },
+    {
+      "id": "callstack-launches-agent-device-for-multi-platform-ui-contro",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Callstack launches Agent-Device for multi-platform UI control",
+      "summary": "Callstack released agent-device, an open-source device layer offering a CLI, an MCP server, and a typed Node.js API. It enables coding agents to control mobile, web, TV, and desktop apps across physical hardware, emulators, and cloud devices.",
+      "why": "Automating end-to-end device testing through AI agents accelerates cross-platform quality assurance for mobile applications.",
+      "forTeam": "Mobile engineers should connect the agent-device MCP server to their agent workspace to automate cross-device smoke testing.",
+      "published": "2026-12-15",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/callstack/agent-device"
+        }
+      ]
+    },
+    {
+      "id": "figma-integrates-gpt-6-3-astra-into-make-design-environment",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma integrates GPT-6.3 Astra into Make design environment",
+      "summary": "Figma has integrated OpenAI's GPT-6.3 Astra model into its Make design tool. The update targets in-canvas generative assistance, providing enhanced reasoning capabilities directly inside the design workspace.",
+      "why": "Advanced frontier reasoning models within design tooling allow faster layout generation and smarter design token manipulation.",
+      "forTeam": "Designers should test Astra inside Figma Make to evaluate prompt precision when structuring design systems and mockups.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fenp1Rzl1MzN6dEd0OEtxVkszMWNaU1lmeWxsZzd4aC02TGdkS3FPd3NQZ19BUnduZmdMY2ZRU00xYjZHNnhKdzQycWxOekV2WlhyUWVLQ1Ffc0pGbTlZbVd0azhvRGhV?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "figma-plugins-automate-component-documentation",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma plugins automate component documentation",
+      "summary": "A review of modern Figma plugins demonstrates automated generation of component specs, including anatomy diagrams, variant matrices, spacing rules, and color palettes. The tools replace manual specification drawing that previously required extensive documentation time.",
+      "why": "Automating component sheets ensures design system handoffs remain up to date without siphoning hours from interface exploration.",
+      "forTeam": "Designers working on component libraries should test automated documentation plugins to generate component token tables before developer handoff.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@beingmani/still-documenting-components-by-hand-these-6-figma-plugins-do-it-for-you-b0c3eafdd1fc?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "dxd-studio-crafts-typographic-packaging-for-maowoo",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "DXD Studio crafts typographic packaging for Maowoo",
+      "summary": "Shenzhen-based DXD Studio created brand packaging for cat food brand Maowoo by transforming Chinese characters into a deadpan feline face. The visual identity extends the logomark across vibrant tin cans and structured bakery-style carriers.",
+      "why": "The project demonstrates how character glyphs can be repurposed into emotive, scalable brand marks without secondary illustration.",
+      "forTeam": "Brand designers should review the Maowoo identity system for inspiration on integrating typography directly into character illustration.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/maowoo-playful-cat-food-packaging-design-dxd-studio/"
+        }
+      ]
+    },
+    {
+      "id": "spatial-navigation-emerges-as-the-next-paradigm-for-ai-inter",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Spatial navigation emerges as the next paradigm for AI interfaces",
+      "summary": "A design essay on UX Collective argues that conversational text answers have reached diminishing returns in AI products. The author makes the case that future AI interfaces must provide clear spatial territories and navigable mental models rather than endless conversational responses.",
+      "why": "Dashboards and productivity tools require persistent visual states and maps rather than transient chat bubbles.",
+      "forTeam": "Product designers creating AI-powered client products should emphasize visual state over simple conversational answer feeds.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/stop-answering-me-show-me-where-i-am-ccb60129ade9?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "protocol-for-auditing-ai-prototypes-against-employee-workflo",
+      "section": "experiment",
+      "team": "design",
+      "featured": false,
+      "title": "Protocol for auditing AI prototypes against employee workflows",
+      "summary": "At The Shifting 2026 conference, a design lead introduced an auditing framework for AI-generated prototypes using a fictional shift management tool. The methodology tests whether interfaces that appear visually polished hold up against operational logic, real-world error states, and employee shift schedules.",
+      "why": "AI UI generators regularly construct plausible-looking interfaces that break down entirely under real operational constraints.",
+      "forTeam": "Take an AI-generated interface built this week and stress-test every edge case, error message, and non-standard input flow before sharing it with clients.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/it-looked-great-it-was-also-wrong-how-to-review-ai-prototypes-before-they-reach-users-165b39047424?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "a-10-point-checklist-to-clean-up-ai-generated-interfaces",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "A 10-point checklist to clean up AI-generated interfaces",
+      "summary": "A new design guide details ten fixes to eliminate common AI design tropes generated by tools like Cursor and v0. Recommendations target the removal of default violet gradients, identical four-card KPI rows, and repetitive dummy business data.",
+      "why": "Unchecked AI drafts produce uniform, derivative digital products that hurt brand differentiation for early-stage clients.",
+      "forTeam": "Designers and developers should run generated UI prototypes through the checklist to replace synthetic gradients with custom brand tokens.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/how-to-make-an-ai-generated-ui-stop-looking-ai-generated-a-10-point-checklist-110308e14e26?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "empirical-study-analyzes-111-ai-generated-home-screens",
+      "section": "trends",
+      "team": "design",
+      "featured": false,
+      "title": "Empirical study analyzes 111 AI-generated home screens",
+      "summary": "A benchmark study evaluated ten models from three providers across twelve app briefs, examining 414 design decisions and 111 generated home screens. The data reveals heavy visual convergence by application category, noting that prompting models to 'avoid clichés' merely creates new repetitive patterns.",
+      "why": "Relying purely on LLM UI generation guarantees visual homogeneity unless designers impose deliberate structural constraints.",
+      "forTeam": "Designers should establish bespoke layout grids and distinct visual hierarchies before using generation tools for UI composition.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/do-all-ai-generated-apps-look-the-same-i-measured-it-7eecf66c4c02?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "klim-type-foundry-releases-signifier-revival",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Klim Type Foundry releases Signifier revival",
+      "summary": "Klim Type Foundry has released Signifier, an updated typography system that recasts 17th-century Fell Types. Typographer Kris Sowersby merged historical English Roman proportions with sharp, modern Bézier machine logic.",
+      "why": "Signifier showcases how historical print serifs can be rendered with modern digital precision for luxury and editorial editorial interfaces.",
+      "forTeam": "Brand and typography designers should study Signifier's digital Bézier curves when selecting editorial serif typefaces for web branding.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-klim-type-foundry-recasts-fell-types-signifier/"
+        }
+      ]
+    },
+    {
+      "id": "ios-27-3-brings-adaptive-dark-mode-to-safari-and-redesigns-h",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "IOS 27.3 brings Adaptive Dark Mode to Safari and redesigns Health",
+      "summary": "Apple released iOS 27.3 with an overhaul of the native Health app and expanded Siri capabilities. For web and app developers, the update introduces Adaptive Dark Mode for Safari alongside face unlock improvements for iPhone Duo.",
+      "why": "Safari's Adaptive Dark Mode can dynamically restyle web interfaces, altering client-side color contrast and theme implementations.",
+      "forTeam": "Front-end developers should audit web application dark mode styles to ensure custom themes render cleanly under Safari's adaptive mode.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261214/p39#a261214p39"
+        }
+      ]
+    },
+    {
+      "id": "studio-nari-redesigns-graze-with-technical-mono-and-soft-hea",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio NARI redesigns Graze with technical mono and soft headlines",
+      "summary": "Studio NARI completed a visual brand identity overhaul for snack brand Graze based on the positioning 'We think. You eat.' The visual system pairs a technical monospace typeface representing product care with a soft, rounded headline face.",
+      "why": "Contrasting precise monospaced body type with approachable display lettering provides an effective framework for modern consumer FMCG branding.",
+      "forTeam": "Branding designers should examine NARI's typographic pairing when building identity guidelines for health and food client packaging.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/packaging-graze-brand-identity-studio-nari/"
+        }
+      ]
+    },
+    {
+      "id": "css-tricks-explains-caching-behavior-in-css-random",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "CSS-Tricks explains caching behavior in CSS random()",
+      "summary": "A technical breakdown on CSS-Tricks explores the implications of caching when using the CSS random() function. The author explains how random values are evaluated and preserved across rendering cycles compared to traditional asset caching.",
+      "why": "Understanding how modern browsers cache dynamic CSS expressions prevents unintended animation jumps and unexpected re-renders.",
+      "forTeam": "Front-end engineers experimenting with generative CSS styling should review the evaluation lifecycle of randomized stylesheet properties.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/css-random-cache/"
+        }
+      ]
+    },
+    {
+      "id": "adam-perlis-on-building-alone-and-the-designer-advantage",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Adam Perlis on building alone and the designer advantage",
+      "summary": "In an interview with Codrops, Academy UX founder Adam Perlis outlines why product designers possess distinct advantages when building digital products alone. He emphasizes building robust design systems before designing individual screens and prioritizing user interviews.",
+      "why": "Modern tooling enables designers to build and deploy functioning apps directly, emphasizing upfront systems thinking.",
+      "forTeam": "Designers should practice establishing comprehensive component and token sets before diving into individual user screens.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "tympanus.net",
+          "url": "https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-designs-expressive-identity-for-la-jolla-playhouse",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram designs expressive identity for La Jolla Playhouse",
+      "summary": "Pentagram launched a new visual identity for La Jolla Playhouse, combining gritty black-and-white silhouettes, tight percussive crops, and San Diego coastal color tones. The brand captures theatrical movement across print, physical signage, and digital portals.",
+      "why": "The identity demonstrates high-impact graphic tension using restricted photographic crops and stark contrast.",
+      "forTeam": "Visual designers should look at Pentagram's cropping rules to add rhythm and visual energy to cultural event brand systems.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/la-jolla-playhouse-expressive-brand-identity-pentagram/"
+        }
+      ]
+    },
+    {
+      "id": "muzli-showcases-spotify-wrapped-2026-motion-system",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Muzli showcases Spotify Wrapped 2026 motion system",
+      "summary": "Muzli's weekly design collection highlights the newly released Spotify Wrapped 2026 motion system, developed by Toronto studio Vucko in collaboration with Spotify's internal design team. The release includes a Walkman retro tribute and Chrome's year-end CSS tools.",
+      "why": "Year-end recap systems represent the benchmark for animated data visualization and personalized motion templates.",
+      "forTeam": "Motion designers should review Vucko's toolkit to explore how dynamic data variables drive modular typographic motion.",
+      "published": "2026-12-14",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/weekly-designers-update-571-14bf7e7f5671?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "guide-to-css-starting-style-for-smooth-dom-entry-transitions",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Guide to CSS @starting-style for smooth DOM entry transitions",
+      "summary": "A Piccalilli tutorial breaks down the CSS @starting-style rule, which enables smooth transitions for elements entering the DOM or shifting out of display: none. Without @starting-style, elements lack an initial state and snap into view without triggering CSS transitions.",
+      "why": "Using native @starting-style replaces bulky JavaScript animation hooks and dialog entry libraries with pure CSS transitions.",
+      "forTeam": "Front-end developers should replace custom JavaScript modal animations with native @starting-style rules in component libraries.",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/a-primer-on-the-starting-style-rule/?ref=main-rss-feed"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-archify",
+      "name": "Archify",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "An agent skill that parses codebases and briefs into ten interactive diagram styles, video stories, and PR walkthroughs.",
+      "for": "Designers and developers who need instant, accurate architectural visuals from code and specs.",
+      "url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "id": "tool-blender-skills",
+      "name": "Blender Skills",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "A collection of 94 specialized Blender skills for coding agents, establishing an MCP-powered 3D pipeline from blockout to engine export.",
+      "for": "3D and motion designers looking to automate repetitive 3D modeling and export pipelines using Claude Code or Cursor.",
+      "url": "https://github.com/arjun988/blender-skills"
+    },
+    {
+      "id": "tool-agent-device",
+      "name": "Agent-Device",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A multi-platform device layer with a CLI, MCP server, and typed Node.js API to control web, mobile, TV, and desktop apps on emulators and hardware.",
+      "for": "Mobile and front-end developers automating cross-platform UI validation and device testing with agents.",
+      "url": "https://github.com/callstack/agent-device"
+    },
+    {
+      "id": "tool-icon-design-skill",
+      "name": "Icon Design Skill",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "An agent skill for Claude Code, Codex, and Cursor that generates custom SVG icon sets matching an existing application's aesthetic.",
+      "for": "Product designers who need uniform, production-ready vector icons tailored directly to an existing design system.",
+      "url": "https://github.com/Jaksenc/icon-design"
+    },
+    {
+      "id": "tool-hyperframes",
+      "name": "HyperFrames",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "HeyGen's open-source video editor that renders MP4 files directly from HTML templates and accepts instructions from AI coding agents.",
+      "for": "Design engineers looking to produce programmatic motion graphics and social video cards from HTML and CSS.",
+      "url": "https://github.com/heygen-com/hyperframes"
+    }
+  ]
+}

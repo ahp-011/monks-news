@@ -1,0 +1,549 @@
+{
+  "number": 21,
+  "date": "2026-12-16",
+  "headline": "Figma Canvas Agent Upgrades and Gemini Desktop Automation",
+  "dontMiss": [
+    "Test commenting on a Figma frame with layout change requests to try the updated canvas agent.",
+    "Install Context Mode locally to cut context window usage during Claude Code and Copilot CLI sessions.",
+    "Try Liquid Glass UI components in a React project to inspect WebGL2 glass refraction effects."
+  ],
+  "brief": [
+    {
+      "story": "figma-updates-canvas-agent-with-preference-memory-and-commen",
+      "title": "Figma agent updates introduce preference memory and comment action support.",
+      "text": "The agent can now read design comment feedback and persist user settings across chat sessions."
+    },
+    {
+      "story": "google-opens-free-gemini-computer-use-on-macos",
+      "title": "Google releases free Gemini computer use capabilities on macOS.",
+      "text": "Users can run background desktop tasks with live preview streaming directly inside the chat app."
+    },
+    {
+      "story": "liquid-glass-ui-brings-webgl2-glass-refraction-to-react",
+      "title": "Liquid Glass UI offers WebGL2 glass refraction components for React.",
+      "text": "The open-source library provides buttons, tabs, and sliders drawn with real visual refraction."
+    },
+    {
+      "story": "google-releases-gemini-decision-2-model-with-multimodal-upgr",
+      "title": "Google launches Gemini Decision 2 with improved multimodal routing.",
+      "text": "The frontier model enhances long-context processing across text, audio, video, and PDF documents."
+    },
+    {
+      "story": "kimi-k3-1-pro-open-weight-model-arrives-in-github-copilot",
+      "title": "GitHub Copilot integrates Kimi K3.1 Pro for multi-step coding.",
+      "text": "Moonshot AI's open-weight model is now available across Copilot IDE extensions."
+    }
+  ],
+  "stories": [
+    {
+      "id": "figma-updates-canvas-agent-with-preference-memory-and-commen",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Figma updates canvas agent with preference memory and comment actions",
+      "summary": "Figma released nine updates to its canvas agent. The agent now remembers preferences across chat sessions and can act directly on feedback left in design comments.",
+      "why": "It allows product designers to automate repetitive component edits directly within team files based on comment threads.",
+      "forTeam": "Test commenting on a Figma frame with specific layout adjustments to let the agent apply edits automatically.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/9-figma-agent-updates/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Figma blog: Explore, design, and build with the Figma plugin in ChatGPT",
+          "url": "https://www.figma.com/blog/figma-plugin-in-chatgpt/"
+        }
+      ]
+    },
+    {
+      "id": "google-opens-free-gemini-computer-use-on-macos",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Google opens free Gemini computer use on macOS",
+      "summary": "Google enabled free computer use capabilities inside the macOS Gemini app. It executes repetitive desktop tasks in a background window while providing a live preview feed inside chat.",
+      "why": "Designers and developers can offload routine file management and data extraction tasks without leaving their workspace.",
+      "forTeam": "Run background desktop tasks while continuing design or front-end work in the foreground.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261215/p39#a261215p39"
+        },
+        {
+          "name": "GitHub: saadkamal/opensky: An experimental open-source alternative to OpenAI…",
+          "url": "https://github.com/saadkamal/opensky"
+        }
+      ]
+    },
+    {
+      "id": "liquid-glass-ui-brings-webgl2-glass-refraction-to-react",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Liquid Glass UI brings WebGL2 glass refraction to React",
+      "summary": "Liquid Glass UI is an open-source React component library providing buttons, tabs, cards, sliders, and menus. The components render native WebGL2 refraction effects for realistic glass visual presentation.",
+      "why": "It gives front-end engineers turn-key, interactive liquid glass visual elements without building custom shaders from scratch.",
+      "forTeam": "Experiment with Liquid Glass UI buttons in web prototypes that require modern material depth.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "liquidglass.onemorethink.dev",
+          "url": "https://liquidglass.onemorethink.dev/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: juliangarnier/anime",
+          "url": "https://github.com/juliangarnier/anime"
+        }
+      ]
+    },
+    {
+      "id": "figma-details-infrastructure-behind-platform-code-evolution",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma details infrastructure behind platform code evolution",
+      "summary": "Figma detailed its transition from a static site exporter to a full-stack code platform over the past two years. The update explains the underlying canvas infrastructure designed to bridge design systems and live code.",
+      "why": "Understanding canvas code execution helps designers structure component tokens for seamless developer handoff.",
+      "forTeam": "Review component property definitions in design libraries to match full-stack canvas requirements.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/how-we-brought-code-to-the-figma-platform/"
+        }
+      ]
+    },
+    {
+      "id": "research-highlights-ux-flaws-in-agent-permission-approval-sc",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Research highlights UX flaws in agent permission approval screens",
+      "summary": "UX Collective research reveals that users approve 97% of command requests in AI coding tools like Claude Code without reading them. The study proposes moving beyond simple single-click approval buttons to build meaningful human oversight.",
+      "why": "Designing real agency in AI tools prevents user fatigue and catastrophic automated edits in production workflows.",
+      "forTeam": "Audit agent confirmation dialogs in client dashboards to replace generic approve buttons with contextual risk summaries.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/human-in-the-loop-ai-needs-more-than-an-approve-button-682a1b9e45d3?source=rss----138adf9c44c---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "UX Collective: How a 40-year-old design solution can help a new AI problem",
+          "url": "https://uxdesign.cc/how-a-40-year-old-design-solution-can-help-a-new-ai-problem-c15fd3f0965f?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "five-ux-patterns-for-designing-honest-ai-uncertainty",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Five UX patterns for designing honest AI uncertainty",
+      "summary": "Bootcamp published five practical interaction patterns for displaying model uncertainty in UI interfaces. The patterns address the visual tendency of language models to render incorrect output with uniform confidence.",
+      "why": "FinTech and EdTech client interfaces require clear visual confidence markers to prevent user misinterpretation.",
+      "forTeam": "Implement confidence ranges or explicit visual states when presenting AI-generated data in client web apps.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/ai-sounds-sure-even-when-its-wrong-5-ways-to-design-honest-uncertainty-06b00a92eaa1?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "baymard-research-details-nine-rules-for-effective-product-fi",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Baymard research details nine rules for effective product filtering",
+      "summary": "Baymard Institute data shows that 58% of desktop and 78% of mobile e-commerce sites are rated mediocre or worse for product filtering. A detailed breakdown outlines nine rules to fix mobile list interaction and filter usability.",
+      "why": "Product designers working on SaaS and retail platforms can immediately fix high-friction filter layouts.",
+      "forTeam": "Apply Baymard filter guidelines to mobile search and filter drawers on client web projects.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/illumination/filter-ux-9-rules-for-product-filters-people-actually-use-5cef115559e1?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "adobe-lightroom-mobile-redesign-introduces-dedicated-home-ta",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Adobe Lightroom Mobile redesign introduces dedicated home tab",
+      "summary": "Adobe redesigned Lightroom Mobile after analytics showed 60% of new users dropped off before their first edit and habit retention fell to 12%. Adding a home tab directly connects users with core editing tools immediately upon landing.",
+      "why": "Onboarding architecture directly impacts long-term habit formation in complex mobile productivity applications.",
+      "forTeam": "Re-evaluate client app landing screens to ensure core actions are accessible within one tap of launch.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/adding-home-to-lightroom-mobile-47f541b742ed?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "preventing-code-and-component-drift-in-design-systems",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Preventing code and component drift in design systems",
+      "summary": "Sidebar published a technical framework for preventing design system drift. The guide addresses how AI-generated front-end code often loses maintainable component connections despite looking visually accurate.",
+      "why": "System designers must protect design token mappings when front-end teams integrate AI code generation into build pipelines.",
+      "forTeam": "Establish automated token validation checks between Figma variables and front-end component props.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "figma.com",
+          "url": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+        }
+      ]
+    },
+    {
+      "id": "stunt-merch-strategies-emerge-as-effective-brand-identity-to",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Stunt merch strategies emerge as effective brand identity tools",
+      "summary": "Creative Bloq analyzed the branding impact of non-traditional merchandise physical collaborations. Strategic physical artifacts generate viral brand visibility beyond standard digital campaign touchpoints.",
+      "why": "Brand identity projects can leverage targeted physical touchpoints to amplify client brand launches.",
+      "forTeam": "Consider physical brand touchpoints during preliminary creative direction for marketing clients.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/features/is-stunt-merch-the-ultimate-slept-on-branding-tool"
+        }
+      ]
+    },
+    {
+      "id": "designer-selection-becomes-central-in-high-volume-ai-explora",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Designer selection becomes central in high-volume AI exploration",
+      "summary": "Muzli explored the evolving role of designers when working alongside AI tools that generate dozens of layout variations instantly. The analysis emphasizes that curation and taste remain the primary design differentiators.",
+      "why": "Faster iteration requires designers to focus on rapid decision-making and precise evaluation rather than manual drafting.",
+      "forTeam": "Practice swift variant filtering by defining clear visual criteria before prompting layout tools.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/ai-makes-a-hundred-options-you-still-have-to-choose-one-b4fadae99ec3?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Muzli: How to tell if AI is making your design better, not just faster",
+          "url": "https://medium.muz.li/how-to-tell-if-ai-is-making-your-design-better-not-just-faster-f0664f796b61?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "the-frame-sizing-css-property-automatically-fits-frame-dimen",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "The frame-sizing CSS property automatically fits frame dimensions",
+      "summary": "CSS-Tricks documented the frame-sizing CSS property, which dynamically sets iframe dimensions to match embedded document dimensions.",
+      "why": "Front-end developers can eliminate complex dynamic height scripts when embedding third-party micro-frontend views.",
+      "forTeam": "Test frame-sizing in responsive web layouts requiring embedded inline content frames.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "css-tricks.com",
+          "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/"
+        }
+      ]
+    },
+    {
+      "id": "motion-animation-engine-updates-library-support-for-react-an",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Motion animation engine updates library support for React and Vue",
+      "summary": "Motion released updates to its JavaScript animation engine, featuring dedicated packages for React and Vue. The library provides a simple unified API for layout, SVG, and UI gestures.",
+      "why": "App developers gain high-performance animation primitives for complex micro-interactions across web frameworks.",
+      "forTeam": "Standardize motion primitives using Motion across web app client deliverables.",
+      "published": "2026-12-16",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/motiondivision/motion"
+        }
+      ]
+    },
+    {
+      "id": "konva-js-provides-2d-canvas-scene-graph-for-interactive-edit",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Konva.js provides 2D canvas scene graph for interactive editors",
+      "summary": "Konva.js offers an HTML5 Canvas framework designed for building whiteboards, design tools, and visual editors. Its scene graph assigns event handling, drag-and-drop mechanics, and transform controls to individual canvas shapes.",
+      "why": "Engineers building custom Webflow/Framer extensions or dashboard design surfaces get out-of-the-box canvas interactions.",
+      "forTeam": "Use Konva for browser-based visual editing components in client web apps.",
+      "published": "2026-12-16",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/konvajs/konva"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: juliangarnier/anime",
+          "url": "https://github.com/juliangarnier/anime"
+        }
+      ]
+    },
+    {
+      "id": "apple-releases-developer-betas-across-ios-27-4-and-macos-27-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Apple releases developer betas across iOS 27.4 and macOS 27.4",
+      "summary": "Apple made developer beta versions available for iOS 27.4, iPadOS 27.4, macOS 27.4, visionOS 27.4, and watchOS 27.4.",
+      "why": "Mobile engineers can verify app compatibility and target new platform APIs ahead of public OS releases.",
+      "forTeam": "Download the iOS 27.4 beta to test client app builds against upcoming system runtime changes.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "Apple Developer",
+          "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4"
+        }
+      ]
+    },
+    {
+      "id": "vercel-adds-hosting-support-for-entire-git-repositories",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel adds hosting support for Entire Git repositories",
+      "summary": "Vercel expanded its deployment platform to natively support Git repositories hosted on Entire.",
+      "why": "Web teams using non-standard version control hosting can integrate Vercel continuous deployment directly.",
+      "forTeam": "Connect Vercel deployment workflows for projects hosted outside traditional Git providers.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/vercel-now-supports-git-repositories-hosted-on-entire"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Vercel: How we make Vercel Flags fast",
+          "url": "https://vercel.com/blog/how-we-make-vercel-flags-fast"
+        }
+      ]
+    },
+    {
+      "id": "google-releases-gemini-decision-2-model-with-multimodal-upgr",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Google releases Gemini Decision 2 model with multimodal upgrades",
+      "summary": "Google launched Gemini Decision 2, an upgraded frontier model with improvements in long-context processing, routing tasks, and native multimodal support across text, image, audio, video, and PDF inputs.",
+      "why": "Multimodal API upgrades enable richer feature integration into client SaaS applications.",
+      "forTeam": "Evaluate Gemini Decision 2 for long-document context parsing in multi-tenant portal projects.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "Gemini",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Techmeme: Google releases Gemini Decision 2, saying it is faster and improves…",
+          "url": "https://www.techmeme.com/261215/p43#a261215p43"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3-1-pro-open-weight-model-arrives-in-github-copilot",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Kimi K3.1 Pro open-weight model arrives in GitHub Copilot",
+      "summary": "Moonshot AI's Kimi K3.1 Pro open-weight model is now generally available within GitHub Copilot for multi-step coding tasks.",
+      "why": "Developers gain an additional open-weight reasoning model directly inside their primary IDE.",
+      "forTeam": "Switch your GitHub Copilot active model to Kimi K3.1 Pro when executing complex multi-file refactoring.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub changelog: GitHub Copilot models deprecated on December 14, 2026",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+        }
+      ]
+    },
+    {
+      "id": "github-copilot-adds-cloud-session-computer-use-capability",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "GitHub Copilot adds cloud session computer use capability",
+      "summary": "GitHub Copilot introduced cloud session computer use, allowing developers to execute, test, and debug applications in cloud environments without local setup.",
+      "why": "Engineers can isolate execution environments and test web app builds without cluttering local machines.",
+      "forTeam": "Use cloud sessions for automated app test runs during code review processes.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub changelog: Pull request artifacts are now in public preview",
+          "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+        },
+        {
+          "name": "GitHub changelog: Agent Merge in the cloud adds review fixes and easier rollout",
+          "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+        }
+      ]
+    },
+    {
+      "id": "context-mode-plugin-reduces-agent-context-consumption-by-99",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Context Mode plugin reduces agent context consumption by 99%",
+      "summary": "Context Mode released a free, local plugin compatible with 11 coding agents including Claude Code and Copilot CLI. By routing tool output through a sandbox and SQLite FTS5 search, it keeps raw execution logs out of the context window to reduce token usage by 99%.",
+      "why": "Engineers running long coding agent sessions can drastically trim context limits and API costs during development.",
+      "forTeam": "Install Context Mode locally to prevent context window bloat during agentic coding sessions.",
+      "published": "2026-12-16",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mksglu/context-mode"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "ponytail-5-rebuild-reduces-agent-code-output-while-boosting-",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Ponytail 5 rebuild reduces agent code output while boosting test coverage",
+      "summary": "The open-source Ponytail 5 skill framework was rebuilt to optimize coding agent output. Benchmarks show a 53% code reduction and 45% token savings while shipping 98% of risky logic with accompanying tests.",
+      "why": "AI engineering workflows benefit from concise, tested code generations rather than verbose scripts.",
+      "forTeam": "Integrate Ponytail rules into agent project files to maintain tight, test-driven codebases.",
+      "published": "2026-12-16",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "id": "practice-mapping-git-workflows-directly-to-design-system-con",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Practice mapping Git workflows directly to design system concepts",
+      "summary": "A designer documented a practical Git glossary translated into designer terms, mapping concepts like repositories to Figma team projects and forks to full project copies.",
+      "why": "Cross-discipline vocabulary bridges collaboration gaps between UI designers and front-end developers during feature builds.",
+      "forTeam": "Spend 15 minutes reviewing team component workflows and map versioning terms between Figma and GitHub.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/git-glossary-in-designer-terms-043246e02996?source=rss----48e972f5c24e---4"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-liquid-glass-ui",
+      "name": "Liquid Glass UI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "WebGL2 liquid glass UI component library for React with native refraction.",
+      "for": "Front-end developers building web interfaces with modern material depth.",
+      "url": "https://liquidglass.onemorethink.dev/"
+    },
+    {
+      "id": "tool-context-mode",
+      "name": "Context Mode",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Local plugin that uses SQLite FTS5 to keep tool output out of coding agent context windows.",
+      "for": "Developers running long Claude Code or Copilot agent sessions.",
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "id": "tool-opensky",
+      "name": "Opensky",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 7,
+      "text": "Open-source desktop agent alternative for voice and text control across macOS, Windows, and Linux.",
+      "for": "Designers and developers looking for cross-platform desktop automation.",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "id": "tool-kimi-k3-1-pro",
+      "name": "Kimi K3.1 Pro",
+      "kind": "ai",
+      "team": "dev",
+      "rating": 8,
+      "text": "Open-weight multi-step reasoning model integrated into GitHub Copilot.",
+      "for": "Engineers delegating multi-file refactoring and complex bug fixes.",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    },
+    {
+      "id": "tool-pixel-character-craft",
+      "name": "Pixel Character Craft",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Nano Banana 3 agent skill and grid extractor for generating 2D game pixel character sprites.",
+      "for": "Product designers creating game or app icon sprites.",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    }
+  ]
+}

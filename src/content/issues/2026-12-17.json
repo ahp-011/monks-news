@@ -1,0 +1,544 @@
+{
+  "number": 22,
+  "date": "2026-12-17",
+  "headline": "Gemini Live Duplex 1 and Claude Sign-In Drop for Agency Builds",
+  "dontMiss": [
+    "Test the overshooting values in linear() easing functions to build springy mobile and web micro-interactions.",
+    "Review Adobe's new generative AI toggle setting to establish standard compliance protocols for client asset creation.",
+    "Audit client web applications against the new GitHub CLI short-lived OAuth token policy for secure local builds."
+  ],
+  "brief": [
+    {
+      "story": "google-launches-gemini-live-duplex-1-with-full-duplex-audio-",
+      "title": "Google launches Gemini Live Duplex 1.",
+      "text": "Google's new model handles full-duplex audio, video, and text simultaneously."
+    },
+    {
+      "story": "anthropic-lets-developers-add-claude-as-a-sign-in-option-for",
+      "title": "Claude adds sign-in option for web apps.",
+      "text": "Developers can now integrate Claude accounts for native authentication in plugins and platforms."
+    },
+    {
+      "story": "figma-sites-is-coming-to-an-end-prompting-a-review-of-protot",
+      "title": "Figma Sites is winding down.",
+      "text": "The team must evaluate alternative deployment workflows for client landing pages."
+    },
+    {
+      "story": "expo-sdk-59-beta-becomes-available-for-cross-platform-mobile",
+      "title": "Expo SDK 59 Beta rolls out.",
+      "text": "React Native developers can test upcoming mobile framework updates on current projects."
+    },
+    {
+      "story": "why-ai-prototypes-look-finished-before-usability-decisions-a",
+      "title": "Why AI prototypes look finished before usability decisions are tested.",
+      "text": "UX writers and designers note that generative prototyping tools produce polished UI too quickly, masking fundamental structural flaws before testing begins.…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "google-launches-gemini-live-duplex-1-with-full-duplex-audio-",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Google launches Gemini Live Duplex 1 with full-duplex audio and visual capabilities",
+      "summary": "Google announced Gemini Live Duplex 1 and Gemini Live 1, featuring low-latency audio-visual dialogue. Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, outperforming prior generation audio models.",
+      "why": "Real-time, multi-modal interfaces are becoming standard requirements for interactive client applications and voice agents.",
+      "forTeam": "Experiment with the new APIs to prototype zero-latency voice features for mobile and web client projects.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261216/p62#a261216p62"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Gemini: Pushing the frontier of natural conversations with Gemini Live 1 and…",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "name": "Techmeme: Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis'…",
+          "url": "https://www.techmeme.com/261216/p63#a261216p63"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-lets-developers-add-claude-as-a-sign-in-option-for",
+      "section": "industry",
+      "team": "dev",
+      "featured": true,
+      "title": "Anthropic lets developers add Claude as a sign-in option for web apps and plugins",
+      "summary": "Anthropic launched a beta feature allowing users to sign up or sign in to supported plugins, websites, and apps using their Claude account. Early supporters include Airtable, Vercel, and Zapier.",
+      "why": "Expanding authentication options lets developers tap directly into active AI developer ecosystems for SaaS platforms.",
+      "forTeam": "Test the Claude sign-in beta in upcoming SaaS client dashboards and plugin integrations.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261216/p60#a261216p60"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "shattered.io: Claude Code vs Codex: $20 Plans, $8/$40 Token Rates",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0tEcjZqT0RsTUhQZC1lZUItc0xiVVJBNENOLUMxUXZ1eXhFWjdwSkM4MHIwbVVlU1FPRVFhVWpOdUdTdnVjVHdPTlVpNWd1T3I4Zzh2RE5pc2ZCTGd0MkVyakZtaDZUQUc0c2NWTVBpeHJqR3F2dVZhWTNQbkg4ZTEyYWxUbDFMeWFEZGxtLTJiUXNvN3M3UkVB?oc=5"
+        },
+        {
+          "name": "Fello AI: OpenCode vs Claude Code: Which to Use Now That Your Claude Plan…",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51ZkpFN3VUZ1BpeUo4WG56S2VSZkZzVWl5cTh0YmU0cVZPQ21MLVB5Nm9zeTBUUTNIb2I1bTlCWWpPX0doNk1SODZ6cFlkS3hjQmFXVEk1NA?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "figma-sites-is-coming-to-an-end-prompting-a-review-of-protot",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Figma Sites is coming to an end, prompting a review of prototyping handoffs",
+      "summary": "Figma announced that Figma Sites is shutting down, requiring design teams to adjust their website publishing and prototyping workflows. Designers must transition client landing pages back to traditional hosting stacks.",
+      "why": "Many teams rely on Figma prototyping tools for rapid presentation; losing direct site publishing alters the feedback loop.",
+      "forTeam": "Migrate existing experimental Figma site prototypes to Webflow or Framer production workflows.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@work.rana29/figma-sites-is-coming-to-an-end-whats-next-f165d7494e4b?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Digital Boom: Figma Sites Is Going Away: What Happens to Your Website",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NemVVQkk3VGFjdjQ3NHBTbUdTZXR0YWJKbkpPY0hBTVdJZVF5QjdNQ2thN2xnTXNMXzdQcWg2bGNyREFnS1k0bEN0UkJfVDBCMFROOHVqdy14VHBVNkIzYXRKbG5Rcnc?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "why-ai-prototypes-look-finished-before-usability-decisions-a",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Why AI prototypes look finished before usability decisions are tested",
+      "summary": "UX writers and designers note that generative prototyping tools produce polished UI too quickly, masking fundamental structural flaws before testing begins. Teams are forced to re-evaluate early-stage usability rules.",
+      "why": "High-fidelity mockups generated in seconds can prevent stakeholders from critically evaluating core user flows and information architecture.",
+      "forTeam": "Enforce wireframing steps in Figma before generating high-fidelity UI screens for client review.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/ai-made-our-prototypes-look-finished-before-anyone-decided-anything-32cb185a1139?source=rss----138adf9c44c---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: How to Build Disgustingly Good Taste in the AI Era",
+          "url": "https://medium.com/design-bootcamp/how-to-build-disgustingly-good-taste-in-the-ai-era-0f4410cce5cf?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-the-moment-an-interface-must-pause-stop-or-hand-of",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing the moment an interface must pause, stop, or hand off to a person",
+      "summary": "Product review discussions emphasize that reducing clicks is not always optimal when handling high-risk tasks like financial transfers or care workflows. Strategic delays and explicit human hand-offs improve safety.",
+      "why": "Blindly smoothing out every friction point in FinTech and Health apps can compromise security and user comprehension.",
+      "forTeam": "Audit high-stakes user journeys in current client apps to ensure intentional confirmation stops are preserved.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/designing-the-moment-an-interface-says-no-48ee9a3ac24a?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Zero-open retention: people stop opening the app, not using it",
+          "url": "https://medium.com/design-bootcamp/zero-open-retention-people-stop-opening-the-app-not-using-it-b6cf0e563d50?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "what-party-game-onboarding-teaches-about-the-first-minute-in",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "What party game onboarding teaches about the first minute in mobile apps",
+      "summary": "Designers note that users opening a new interactive app prefer immediate engagement over reading feature walkthroughs or intro carousels. Good onboarding moves users directly to the core interactive loop.",
+      "why": "Complex onboarding screens cause immediate drop-offs in consumer mobile apps and SaaS trials.",
+      "forTeam": "Strip out intro feature tours from upcoming mobile app onboarding flows and start the core task immediately.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/good-onboarding-gets-people-to-the-fun-part-1d36d4acf95f?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Your default setting is your real AI strategy",
+          "url": "https://medium.com/design-bootcamp/your-default-setting-is-your-real-ai-strategy-0ab8bc5e732a?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "six-steps-to-take-before-opening-an-empty-figma-file-for-a-p",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Six steps to take before opening an empty Figma file for a product redesign",
+      "summary": "Designers advise avoiding the color picker during the first days of a product redesign, focusing instead on defining clear metrics, auditing existing user pain points, and mapping structural requirements.",
+      "why": "Jumping straight into UI styling wastes hours on components that may not address core business problems.",
+      "forTeam": "Document core user pain points and project objectives before opening a blank design canvas.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/youre-about-to-redesign-an-app-start-here-6262c7600953?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Stop Designing Dashboards From Scratch: How I Ship SaaS & Mobile…",
+          "url": "https://blog.prototypr.io/stop-designing-dashboards-from-scratch-how-i-ship-saas-mobile-mvps-faster-with-a-47-screen-ui-7b2f5e962c29?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "christoph-koeberlin-expands-monospace-typography-with-pangea",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Christoph Koeberlin expands monospace typography with Pangea Mono",
+      "summary": "Fontwerk released Pangea Mono, a variable-weight monospace typeface family pairing two optical sizes to balance readability with distinct character shapes.",
+      "why": "Monospace typography is increasingly used in modern dashboard interfaces, developer tools, and data-dense FinTech web apps.",
+      "forTeam": "Test Pangea Mono variables in upcoming developer dashboard typography scales.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-christoph-koeberlins-expressive-pangea-mono/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Sanity by Bleed: Visual Brand Identity for a Content OS",
+          "url": "https://abduzeedo.com/sanity-bleed-visual-brand-identity-content-os/"
+        }
+      ]
+    },
+    {
+      "id": "the-collected-works-builds-space-doctors-brand-identity-on-g",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "The Collected Works builds Space Doctors brand identity on generative Chladni patterns",
+      "summary": "Branding agency The Collected Works developed a visual identity for cultural strategy consultancy Space Doctors using Chladni patterns to translate hidden frequencies into a generative system.",
+      "why": "Generative brand systems provide flexible design tokens that scale across digital platforms and print materials.",
+      "forTeam": "Explore generative pattern generation for upcoming brand identity projects in the studio.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/space-doctors-brand-identity-tunes-culture/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Creative Bloq: The Dune logo evolved from design disaster to genius",
+          "url": "https://www.creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius"
+        }
+      ]
+    },
+    {
+      "id": "overshooting-1-0-in-linear-easing-functions-for-springy-web-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Overshooting 1.0 in linear() easing functions for springy web animations",
+      "summary": "Frontend guides highlight that CSS linear() easing functions can accept values outside the standard 0-to-1 range to produce springy, wobbly, or snappy mechanical movements efficiently.",
+      "why": "Native CSS easing removes the need for heavy JavaScript animation libraries on landing pages and web apps.",
+      "forTeam": "Implement overshooting linear() values in CSS transitions to give web UI components physical feedback.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/overshooting-linear/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "CSS-Tricks: Remixable Scrollytelling With Animation Timelines",
+          "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/"
+        }
+      ]
+    },
+    {
+      "id": "expo-sdk-59-beta-becomes-available-for-cross-platform-mobile",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Expo SDK 59 Beta becomes available for cross-platform mobile developers",
+      "summary": "Expo released SDK 59 Beta, bringing updated libraries, tooling enhancements, and framework patches for React Native cross-platform applications.",
+      "why": "Keeping mobile stacks updated ensures better performance and access to native device APIs for iOS and Android apps.",
+      "forTeam": "Review upgrade notes in Expo SDK 59 Beta for compatibility with ongoing mobile builds.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "Expo",
+          "url": "https://expo.dev/changelog/sdk-59-beta"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: ionic-team/ionic-framework",
+          "url": "https://github.com/ionic-team/ionic-framework"
+        }
+      ]
+    },
+    {
+      "id": "fiber-web-framework-targets-zero-memory-allocation-for-go-ba",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Fiber web framework targets zero memory allocation for Go backends",
+      "summary": "Go web framework Fiber, built on Fasthttp, offers zero memory allocation routing designed to ease high-performance API development for web and SaaS applications.",
+      "why": "High-throughput API backends require minimal overhead to support real-time frontend applications smoothly.",
+      "forTeam": "Benchmark Fiber routing performance when architecting new headless API microservices.",
+      "published": "2026-12-17",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/gofiber/fiber"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: ant-design/ant-design",
+          "url": "https://github.com/ant-design/ant-design"
+        }
+      ]
+    },
+    {
+      "id": "motion-canvas-programmatically-generates-vector-animations-u",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Motion Canvas programmatically generates vector animations using TypeScript",
+      "summary": "Motion Canvas combines a TypeScript generator library with a real-time preview editor to create informative vector animations and technical explainers.",
+      "why": "Programmatic animation tools let developers create precise UI transitions and product demo assets using code.",
+      "forTeam": "Test Motion Canvas for building complex technical product walkthrough videos for client pitches.",
+      "published": "2026-12-17",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/motion-canvas/motion-canvas"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: jonobr1/two.js",
+          "url": "https://github.com/jonobr1/two.js"
+        }
+      ]
+    },
+    {
+      "id": "gifenc-offers-fast-pure-javascript-gif-encoding-in-browser-a",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Gifenc offers fast, pure-JavaScript GIF encoding in browser and Node.js",
+      "summary": "Gifenc provides a lightweight, pure-JavaScript GIF encoder optimized for V8, supporting standard features, transparency, and multi-core web worker processing with a tiny footprint.",
+      "why": "Generating animated previews locally in the browser reduces server dependencies for SaaS screen capture features.",
+      "forTeam": "Integrate Gifenc into web apps that require client-side animated export capabilities.",
+      "published": "2026-12-17",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mattdesl/gifenc"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Vercel: Vercel Flags now shows SDK key usage",
+          "url": "https://vercel.com/changelog/vercel-flags-now-shows-sdk-key-usage"
+        }
+      ]
+    },
+    {
+      "id": "debugging-mobile-applications-on-real-physical-devices-and-o",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Debugging mobile applications on real physical devices and OS variants",
+      "summary": "Technical guides outline common mobile app debugging challenges across different device models, OS versions, and unstable network conditions on iOS and Android.",
+      "why": "Emulators often fail to catch hardware-specific rendering bugs or network failure edge cases.",
+      "forTeam": "Test ongoing mobile app builds on physical iOS and Android test devices before client handoff.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: ionic-team/ionic-framework",
+          "url": "https://github.com/ionic-team/ionic-framework"
+        }
+      ]
+    },
+    {
+      "id": "geminidock-turns-macos-gemini-app-into-a-background-cli-and-",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "GeminiDock turns macOS Gemini app into a background CLI and MCP subagent",
+      "summary": "The open-source GeminiDock project enables developers to run the native macOS Gemini app as a zero-popup background subagent via CLI and MCP for direct tool invocation by Claude Code and Cursor.",
+      "why": "Running local AI subagents directly from terminal environments streamlines automation workflows for developers.",
+      "forTeam": "Install GeminiDock to test local model integration inside Cursor and Claude Code setups.",
+      "published": "2026-12-16",
+      "buzz": "841 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/hejingzhouai/geminidock"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd0hGTmtjbC1JTVRXbnU0ZWFCbC1wT3NzUWtGQWVxRGtyWHNPTFhpVTVGc3F3Q2M1aDlNY3VKMUtyNG5XRi1vcW0yajEyaS1sS3RqYzZ3cmZ4Wm5EYy1LMWhSZlBzci1WakZIbGhIQlZpNVQ2STdVSVpMSjQxNjZHbmU3YTNYSkE?oc=5"
+        },
+        {
+          "name": "Also covered by CX Today",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmIyTmx3Ti1JbnhwQ3phc0Z0emgwejVtWmRkTHYwSkFiLWhfdzR1azN1V3RpSlhkazg4Y2JJaWZZT3lHOUllQk96YjdwaFl1R20tbEUwMFdBR0trNFVubUNNV05SWjlHUnpkdzdEV2N4eTNGanpQMnAyRnlHSGx3ZTVmeFl1dGFrcDNhOHd4YjduLURsWGpWaE5PdDZMQ21iUkxV?oc=5"
+        },
+        {
+          "name": "GitHub: walidboulanouar/freefall: The #1 open-source alternative to OpenAI…",
+          "url": "https://github.com/walidboulanouar/freefall"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-best-practices-repository-outlines-agentic-engin",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Claude code best practices repository outlines agentic engineering workflows",
+      "summary": "Trending GitHub repositories outline structured practices for moving from basic vibe coding to robust agentic engineering using custom commands, subagents, and development skills.",
+      "why": "Unstructured agent prompts lead to inconsistent code quality; adopting structured engineering skills improves agent reliability.",
+      "forTeam": "Review repository subagent configurations to standardize local AI coding assistant workflows.",
+      "published": "2026-12-17",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        },
+        {
+          "name": "GitHub: priyankavergadia/fde-cookbook: How to become a top 1% Forward…",
+          "url": "https://github.com/priyankavergadia/fde-cookbook"
+        }
+      ]
+    },
+    {
+      "id": "production-agentic-rag-course-offers-hands-on-design-for-res",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Production agentic RAG course offers hands-on design for research assistants",
+      "summary": "Open-source curriculum guides developers through building production-grade Retrieval-Augmented Generation systems and arXiv paper curation pipelines from the ground up.",
+      "why": "Clients increasingly request robust internal RAG assistants that require reliable document parsing and context retrieval.",
+      "forTeam": "Run through the open-source RAG course modules to refine vector search pipelines for client knowledge bases.",
+      "published": "2026-12-17",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Hugging Face Papers: Finding scientific opportunities for artificial intelligence",
+          "url": "https://huggingface.co/papers/2612.23625"
+        }
+      ]
+    },
+    {
+      "id": "supabase-plugin-integrates-with-antigravity-for-automated-ba",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Supabase plugin integrates with Antigravity for automated backend builds",
+      "summary": "Supabase released an official plugin for the Antigravity marketplace, allowing coding agents to directly build, query, and ship database schemas on Supabase backends.",
+      "why": "Direct database agent integrations accelerate full-stack MVP development for SaaS and startup clients.",
+      "forTeam": "Install the Supabase plugin in Antigravity to speed up backend scaffolding for new MVPs.",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub changelog: Assign code scanning alerts to agentic autofix via REST API",
+          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-motion-canvas",
+      "name": "Motion Canvas",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "TypeScript library and real-time editor for programmatic vector animations.",
+      "for": "Developers building technical product demos and animated explainers.",
+      "url": "https://github.com/motion-canvas/motion-canvas"
+    },
+    {
+      "id": "tool-gifenc",
+      "name": "Gifenc",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Fast, lightweight pure-JavaScript GIF encoder supporting workers and browser environments.",
+      "for": "Frontend developers implementing client-side media export tools.",
+      "url": "https://github.com/mattdesl/gifenc"
+    },
+    {
+      "id": "tool-geminidock",
+      "name": "GeminiDock",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Turns the macOS Gemini app into a zero-popup background CLI and MCP subagent.",
+      "for": "Developers running local AI toolchains inside Cursor and Claude Code.",
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "id": "tool-supabase-antigravity-plugin",
+      "name": "Supabase Antigravity Plugin",
+      "kind": "ai",
+      "team": "dev",
+      "rating": 9,
+      "text": "Enables AI coding agents to build, query, and deploy directly on Supabase backends.",
+      "for": "Full-stack developers shipping rapid SaaS MVPs.",
+      "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace"
+    }
+  ]
+}

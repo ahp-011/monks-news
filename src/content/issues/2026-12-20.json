@@ -1,0 +1,500 @@
+{
+  "number": 25,
+  "date": "2026-12-20",
+  "headline": "Configurable spring animations in pure CSS using mixins and custom functions",
+  "dontMiss": [
+    "Test your app's mobile navigation for predictive back behavior using SDK 35 defaults before handing off to developers.",
+    "Add an AGENTS.md file to your project repository to establish clear formatting and style standards for AI coding assistants.",
+    "Review mobile checkout and product flows against real-world edge cases like slow connections and empty states."
+  ],
+  "brief": [
+    {
+      "story": "configurable-spring-animations-in-pure-css-with-css-mixins",
+      "title": "Spring animations move into pure CSS with mixins.",
+      "text": "Experimental CSS custom functions and mixins let you run spring physics solvers directly in stylesheets using the linear() easing function."
+    },
+    {
+      "story": "four-reasons-why-predictive-back-isn-t-working-in-your-andro",
+      "title": "Predictive back animations fail without proper configuration.",
+      "text": "Targeting SDK 35 turns predictive back on by default, but standard layouts require explicit gesture transitions to animate correctly."
+    },
+    {
+      "story": "agents-md-gives-ai-coding-assistants-project-specific-direct",
+      "title": "AGENTS.md guides coding assistants on project standards.",
+      "text": "Teams are using AGENTS.md files to give AI agents persistent direction regarding project-specific coding conventions and styling rules."
+    },
+    {
+      "story": "calculating-animation-speed-with-css-typed-arithmetic",
+      "title": "Constant-speed animations solved with CSS typed arithmetic.",
+      "text": "CSS typed arithmetic allows developers to derive constant-speed durations so elements traveling different distances arrive simultaneously."
+    },
+    {
+      "story": "login-ux-analysis-highlights-passkey-adoption-and-rules",
+      "title": "Passkey sign-ins reach a 93 percent success rate.",
+      "text": "FIDO 2026 data shows passkeys performing reliably across modern login flows, reducing friction compared to traditional passwords."
+    }
+  ],
+  "stories": [
+    {
+      "id": "configurable-spring-animations-in-pure-css-with-css-mixins",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Configurable spring animations in pure CSS with CSS mixins",
+      "summary": "With the experimental CSS custom functions and mixins specification, developers can move entire spring physics solvers into CSS stylesheets using the linear() easing function. This removes the need for JavaScript-based spring calculators in UI components.",
+      "why": "Enables fluid, native-feeling UI motion without heavy JavaScript animation libraries.",
+      "forTeam": "Test CSS linear() easing combined with custom mixins for micro-interactions on upcoming web builds.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/19/configurable-spring-animations-in-pure-css-with-css-mixins/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bram.us: CSS animation-speed with CSS Typed Arithmetic",
+          "url": "https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/"
+        }
+      ]
+    },
+    {
+      "id": "four-reasons-why-predictive-back-isn-t-working-in-your-andro",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Four reasons why predictive back isn’t working in your Android app",
+      "summary": "When targeting SDK 35, predictive back gestures are enabled by default, but many apps fail to animate because navigation graphs and custom transition handlers lack proper callback hooks.",
+      "why": "Android applications targeting modern SDKs must support fluid gesture transitions to meet quality standards.",
+      "forTeam": "Audit current Android project navigation stacks to ensure predictive back callbacks are properly configured.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@ramadan123sayed/predictive-back-isnt-working-in-your-app-the-four-reasons-why-fb5de23a1821?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: What’s in the design, and what happens in the app",
+          "url": "https://medium.com/@mohamedebrahim7/whats-in-the-design-and-what-happens-in-the-app-645fd8b75fcc?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "taste-skill-gives-coding-agents-art-direction-and-browser-ch",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": true,
+      "title": "Taste skill gives coding agents art direction and browser checks",
+      "summary": "Taste Skill 2.6 equips coding agents with art direction rules, reference image handling, and automated browser checks to prevent generic-looking AI page generation when building web layouts and dashboards.",
+      "why": "Bridges the gap between raw AI code output and polished, professional agency-grade UI design.",
+      "forTeam": "Add the taste skill configuration to local agent directories to enforce design consistency on generated prototypes.",
+      "published": "2026-12-20",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Leonxlnx/taste-skill"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "id": "agents-md-gives-ai-coding-assistants-project-specific-direct",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "AGENTS.md gives AI coding assistants project-specific direction",
+      "summary": "Developers are utilizing AGENTS.md configuration files to instruct coding assistants on project standards, naming conventions, and architectural rules before tasks begin.",
+      "why": "Ensures AI-generated code aligns strictly with existing codebase conventions and design system tokens.",
+      "forTeam": "Create an AGENTS.md file in active client repositories detailing formatting and component import rules.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mohannagabhiru/agents-md-giving-ai-agents-direction-d94c086e1ac9?source=rss------vibe_coding-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "id": "calculating-animation-speed-with-css-typed-arithmetic",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Calculating animation speed with CSS typed arithmetic",
+      "summary": "Using CSS typed arithmetic, developers can derive constant-speed durations for elements traveling varying distances, preventing shorter elements from crawling while longer ones race ahead.",
+      "why": "Maintains uniform motion velocity across elements of different sizes in responsive interfaces.",
+      "forTeam": "Implement CSS typed arithmetic for grid item reveal animations to maintain consistent pacing.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/19/css-animation-speed-with-css-typed-arithmetic/"
+        }
+      ]
+    },
+    {
+      "id": "login-ux-analysis-highlights-passkey-adoption-and-rules",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Login UX analysis highlights passkey adoption and rules",
+      "summary": "FIDO 2026 data indicates passkey sign-ins succeed 93 percent of the time, prompting updated design guidelines for authentication screens combining passkeys and fallback passwords.",
+      "why": "Authentication flows directly impact user conversion rates across FinTech and SaaS client platforms.",
+      "forTeam": "Incorporate primary passkey prompts and streamlined fallback states into upcoming authentication wireframes.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/login-ux-in-2026-passkeys-passwords-and-8-rules-for-sign-in-that-works-f5b9343bf635?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "gold-foil-craft-and-symmetrical-borders-define-book-design",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Gold-foil craft and symmetrical borders define book design",
+      "summary": "Destino’s design for Thom Bleasdale’s publication pairs gold foil stamping with clean symmetrical borders on a solid black hardcover to establish tactile contrast.",
+      "why": "Inspires physical branding, packaging, and high-end print collateral treatments for luxury clients.",
+      "forTeam": "Explore foil stamping and textured substrate finishes for upcoming high-end branding proposals.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/"
+        }
+      ]
+    },
+    {
+      "id": "byron-brand-identity-refresh-leans-into-witty-ink-illustrati",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Byron brand identity refresh leans into witty ink illustrations",
+      "summary": "Interstate Creative Partners refreshed the Byron brand identity using witty ink illustrations, archival shopfront references, and distinct British character across physical locations.",
+      "why": "Demonstrates how mature restaurant and retail brands modernize their identity without losing heritage.",
+      "forTeam": "Use illustrated brand assets and custom typography pairings when pitching identity refreshes for hospitality clients.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/byron-20-brand-identity-interstate-creative-partners/"
+        }
+      ]
+    },
+    {
+      "id": "design-harder-book-design-pairs-red-skivertex-with-bold-essa",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Design Harder book design pairs red Skivertex with bold essays",
+      "summary": "No Ideas crafted book design for Erik Carter's Design Harder by pairing bold red Skivertex covers with stark typography across seven core essays.",
+      "why": "Provides layout and typography inspiration for editorial, publishing, and creative portfolio projects.",
+      "forTeam": "Experiment with high-contrast colored cover materials and robust editorial grids in agency pitch decks.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/design-harder-book-design-no-ideas-erik-carter/"
+        }
+      ]
+    },
+    {
+      "id": "reviewing-graphic-design-trend-predictions-and-outcomes",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Reviewing graphic design trend predictions and outcomes",
+      "summary": "Industry reviews reflect on graphic design trends projected a year prior, examining which aesthetic directions gained traction and which proved transient.",
+      "why": "Helps designers filter out short-lived aesthetic fads in favor of enduring visual identities.",
+      "forTeam": "Audit current mood boards to ensure client brand concepts rely on solid typography rather than fleeting visual gimmicks.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong"
+        }
+      ]
+    },
+    {
+      "id": "ux-case-study-redesigns-shein-to-simplify-shopping-flows",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "UX case study redesigns SHEIN to simplify shopping flows",
+      "summary": "A detailed UX case study explores streamlining product discovery, reducing visual clutter, and simplifying checkout flows for high-volume e-commerce platforms.",
+      "why": "E-commerce conversion optimization is a core requirement for FMCG and retail client projects.",
+      "forTeam": "Review category navigation patterns in current e-commerce wireframes to reduce cognitive load for mobile shoppers.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@dushyantmishra09/redesigning-shein-a-ux-case-study-to-make-shopping-effortless-9955cf54d881?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "designing-for-complexity-in-enterprise-ux-applications",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing for complexity in enterprise UX applications",
+      "summary": "Analysis of enterprise software interfaces emphasizes that users value functional density, predictable spacing, and efficient data tables over superficial minimalism.",
+      "why": "B2B SaaS dashboards and multi-tenant platforms require deep attention to data density and workflow efficiency.",
+      "forTeam": "Refine spacing tokens and information hierarchy in complex dashboard tables to improve readability.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@disha.lahiri25/designing-for-complexity-why-enterprise-ux-deserves-more-attention-b723c237b5ea?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "bridging-the-gap-between-figma-designs-and-coded-app-realiti",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Bridging the gap between Figma designs and coded app realities",
+      "summary": "UX guidance reminds designers to test interface components against real-world edge cases like long text strings, empty states, loading spinners, and error handling before handoff.",
+      "why": "Prevents broken layouts during front-end development and reduces costly redesign cycles.",
+      "forTeam": "Stress-test Figma auto-layout components with maximum character counts and empty data states before handoff.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mohamedebrahim7/whats-in-the-design-and-what-happens-in-the-app-645fd8b75fcc?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "rebuilding-ui-workflows-with-a-shared-code-graph-and-harness",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Rebuilding UI workflows with a shared code graph and harness",
+      "summary": "A case study details how utilizing a smaller design scope, a shared code graph, and a design-system harness called Studio transformed the UI shipping process.",
+      "why": "Connecting design tokens directly to code graphs accelerates multi-platform product delivery.",
+      "forTeam": "Establish synchronized token links between Figma design systems and front-end repositories.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@ambrosetaylor/what-i-learned-about-harness-design-b2e8af132fe0?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "designing-core-screens-for-furniture-shopping-mobile-applica",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing core screens for furniture shopping mobile applications",
+      "summary": "An exploration of furniture e-commerce UX outlines best practices for designing core screens including sign-up, browsing, product detail pages, cart management, and tracking.",
+      "why": "Mobile app prototyping for retail and commerce requires robust foundational screens that scale across devices.",
+      "forTeam": "Use standardized e-commerce screen skeletons as a baseline for mobile shopping app wireframes.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mdrakibulhasan.26/how-id-design-a-furniture-shopping-app-s-core-screens-and-what-most-kits-get-wrong-78dedcc0d7ee?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "the-big-data-ranking-framework-for-complex-user-interfaces",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "The big data ranking framework for complex user interfaces",
+      "summary": "A structured UX framework addresses how to surface the most valuable data records to users when displaying large datasets with uneven parameter weightings.",
+      "why": "FinTech and EdTech platforms frequently handle dense data tables that require intelligent prioritization.",
+      "forTeam": "Apply weighted data ranking principles when designing dashboard sorting and filtering interfaces.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-big-data-ranking-framework-8b53a579d5b2?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "human-taste-remains-vital-as-ai-generates-cheap-design-varia",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Human taste remains vital as AI generates cheap design variations",
+      "summary": "Reflections on AI-generated design highlight that while AI can instantly produce multiple aligned UI layouts, human aesthetic judgment and strategic decision-making remain essential.",
+      "why": "Designers add value by knowing which layout variation is structurally correct for the user's context.",
+      "forTeam": "Use AI to rapidly generate layout explorations, then apply rigorous design critique to select the final direction.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/when-everyone-can-build-taste-is-the-whole-game-475a270bf9ab?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-the-16-essential-screens-for-e-commerce-mobile-app",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing the 16 essential screens for e-commerce mobile apps",
+      "summary": "A practical guide outlines the 16 core screens required for modern e-commerce mobile applications and offers strategies for designing them efficiently.",
+      "why": "Speeds up the mobile app prototyping phase for travel, FMCG, and retail clients.",
+      "forTeam": "Reference the 16-screen checklist when scoping new mobile application design deliverables.",
+      "published": "2026-12-19",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mdrakibulhasan.26/the-16-screens-every-e-commerce-mobile-app-needs-and-how-to-design-them-faster-7a4820e2c61f?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "stardive-brings-voice-driven-real-time-agent-operation-to-io",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Stardive brings voice-driven real-time agent operation to iOS",
+      "summary": "An open-source Swift project named Stardive implements a voice-driven agent that operates iPhone interfaces in real time directly on the device.",
+      "why": "Expands possibilities for voice-activated mobile navigation and hands-free app interactions.",
+      "forTeam": "Explore Swift-based accessibility APIs and voice command integration patterns for iOS applications.",
+      "published": "2026-12-19",
+      "buzz": "525 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DanielOu1208/stardive"
+        }
+      ]
+    },
+    {
+      "id": "shadcn-ui-provides-composable-accessible-components-with-def",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Shadcn/ui provides composable accessible components with defaults",
+      "summary": "The shadcn/ui library continues to provide customizable, accessible component primitives designed for extension within modern React and Next.js applications.",
+      "why": "Forms a reliable foundation for building bespoke component libraries across web and SaaS projects.",
+      "forTeam": "Incorporate shadcn primitives into upcoming Next.js client dashboards to accelerate accessible front-end builds.",
+      "published": "2026-12-20",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/shadcn-ui/ui"
+        }
+      ]
+    },
+    {
+      "id": "matt-pocock-releases-agent-skills-for-real-engineering-workf",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Matt Pocock releases agent skills for real engineering workflows",
+      "summary": "A curated collection of agent skills provides practical instructions for coding assistants to handle real-world software development tasks rather than unverified vibe coding.",
+      "why": "Improves the reliability and structure of code generated by AI coding assistants in production environments.",
+      "forTeam": "Review published agent skill definitions to integrate structured coding guardrails into local development setups.",
+      "published": "2026-12-20",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "id": "testing-ai-coded-apps-when-standard-save-buttons-fail-silent",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Testing AI-coded apps when standard save buttons fail silently",
+      "summary": "A guide on evaluating AI-generated applications highlights common pitfalls where UI actions appear successful visually while failing underlying database operations, offering regression test prompts.",
+      "why": "Prevents silent data failures in AI-assisted SaaS prototypes and minimum viable products.",
+      "forTeam": "Run automated regression tests on form submission flows built by coding assistants to verify backend persistence.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@alexandrelecorre.pro/vibe-coding-test-ai-built-app-opendive-0899b1cc064d?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "lessons-learned-from-debugging-ai-coding-assistant-confessio",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Lessons learned from debugging AI coding assistant confessions",
+      "summary": "An analysis of common AI coding assistant errors outlines practical rules and verification steps derived from frequent agent corrections during development.",
+      "why": "Helps developers establish better review habits when supervising autonomous coding agents.",
+      "forTeam": "Adopt a strict code-review checklist for all pull requests generated by AI coding tools.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@prbabu01/lessons-from-ai-confessions-95ded0afe9e2?source=rss------vibe_coding-5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-taste-skill",
+      "name": "Taste Skill",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "Provides coding agents with art direction rules, reference images, and automated browser checks for web design.",
+      "for": "Developers and designers building web layouts and dashboards with AI assistants.",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "id": "tool-shadcn-ui",
+      "name": "Shadcn/ui",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 10,
+      "text": "Composable, accessible UI component library built for code customization and extension.",
+      "for": "Front-end developers building design systems and SaaS platform interfaces.",
+      "url": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "id": "tool-divemakeup",
+      "name": "Divemakeup",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Open-source desktop agent harness with real-time voice, screen annotation, and BYOK multi-model support.",
+      "for": "Developers automating desktop tasks and testing multi-modal AI workflows.",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "id": "tool-stardive",
+      "name": "Stardive",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Voice-driven agent operating iPhone interfaces in real time using Swift on device.",
+      "for": "Mobile developers exploring voice control and accessibility automation on iOS.",
+      "url": "https://github.com/DanielOu1208/stardive"
+    }
+  ]
+}

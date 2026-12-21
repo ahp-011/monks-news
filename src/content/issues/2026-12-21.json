@@ -1,0 +1,521 @@
+{
+  "number": 26,
+  "date": "2026-12-21",
+  "headline": "Bun 1.5 cuts Claude Code memory 40%, Meta open-sources Origami",
+  "dontMiss": [
+    "Run Bun 1.5 to test ahead-of-time compilation on your Claude Code workflows.",
+    "Inspect Bramus's relative additive animation demo to handle interrupted view transitions in web apps.",
+    "Clone the new Origami open-source repository to explore native interaction prototyping patterns."
+  ],
+  "brief": [
+    {
+      "story": "bun-1-5-ships-aot-compiler-reducing-claude-code-cpu-and-memo",
+      "title": "Bun 1.5 introduces an ahead-of-time compiler.",
+      "text": "The release slashes Claude Code memory and CPU usage by 40% each."
+    },
+    {
+      "story": "meta-releases-open-source-repository-for-origami-studio",
+      "title": "Meta open-sources Origami Studio code.",
+      "text": "The macOS interaction design tool enables designers to explore and test product behavior on device."
+    },
+    {
+      "story": "solving-interruptible-web-animations-with-relative-additive-",
+      "title": "Interruptible View Transitions become workable.",
+      "text": "A new technique uses relative additive animations to avoid skipping mid-flight transitions."
+    },
+    {
+      "story": "ag-ui-protocol-standardizes-frontend-interfaces-for-ai-agent",
+      "title": "AG-UI protocol connects frontend apps to AI agents.",
+      "text": "The open specification standardizes event-based token streaming and mid-response tool calls."
+    },
+    {
+      "story": "grok-build-telemetry-shows-coding-ide-users-choosing-claude-",
+      "title": "Developers shift back to Claude in Grok Build.",
+      "text": "Grok's usage share in the former Cursor IDE dropped from 39% to 19% as users opted for Claude."
+    }
+  ],
+  "stories": [
+    {
+      "id": "bun-1-5-ships-aot-compiler-reducing-claude-code-cpu-and-memo",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Bun 1.5 ships AOT compiler, reducing Claude Code CPU and memory by 40%",
+      "summary": "Anthropic-owned JavaScript runtime Bun released version 1.5 featuring an ahead-of-time compiler. The update compiles JavaScript to machine code, which reportedly cuts Claude Code's memory and CPU consumption by 40% each.",
+      "why": "Heavy AI terminal agents routinely bottleneck local developer environments during sustained coding sessions.",
+      "forTeam": "Upgrade local Bun installations to v1.5 and evaluate resource improvements when running Claude Code on project repositories.",
+      "published": "2026-12-21",
+      "buzz": "Covered by 4 outlets today",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261220/p16#a261220p16"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5"
+        },
+        {
+          "name": "Also covered by Emergent",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ya2NGWUpIcFgwVGFwcnZZQTFYMzB2ZXotNWNyanZvbzZ6N0ZaNDlHUTJ0dW90N3FlTGdhUlBTSXZUMnUwNzJTbmdKMW94MmZYejRYSUdjWHFxSXhUN1dpVk0wWTQ4TzUzV3QteDUwVFIzV3ExU21XTTVxWWF6UQ?oc=5"
+        },
+        {
+          "name": "MLQ.ai: Bun 1.5 compiles JavaScript to machine code, cutting Claude Code…",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVV3NU5BWlRwNzRyMHdkQ3RCYVJyRDdXUk84TDR6Zk1Ta1pwNmVSLUZFMm80cFlEY2dtWGl2c0ZYcGZ0MDh0NnRxSm9CbVVBUkducmN3NkZuaGd4U2lfRnlFZWtKclNTX2dPaDVqT2Z6OEZMbWxuQktpQmxERGJaMFlVdFNSNmUxWFoxb2xMcm9YRmhQSDRyQg?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "meta-releases-open-source-repository-for-origami-studio",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Meta releases open-source repository for Origami Studio",
+      "summary": "Meta published an open-source repository for Origami Studio, its macOS-based interface design and prototyping tool. Origami is built to help designers explore, demonstrate, and test realistic component interactions on hardware devices.",
+      "why": "Having direct access to Origami's implementation gives product designers deeper insight into high-fidelity interaction models beyond standard Figma framing.",
+      "forTeam": "Review the repository's interaction mechanics to see how complex micro-interactions can be modeled and shared before handoff.",
+      "published": "2026-12-20",
+      "buzz": "634 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/facebookincubator/origami-oss"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/facebookincubator/origami-oss"
+        }
+      ]
+    },
+    {
+      "id": "solving-interruptible-web-animations-with-relative-additive-",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Solving interruptible web animations with Relative Additive View Transitions",
+      "summary": "Native document.startViewTransition() calls skip abruptly to final states if triggered while an existing transition runs. Bramus demonstrates how to make View Transitions interruptible and retargetable using relative additive animations.",
+      "why": "Rapid user navigation in web apps often causes jerky UI jumps when page transitions cannot smoothly retarget in mid-flight.",
+      "forTeam": "Apply the relative additive animation pattern to dynamic view transitions in current client single-page applications.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/20/retargetable-view-transitions/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on bram.us",
+          "url": "https://www.bram.us/2026/12/20/retargetable-view-transitions/"
+        }
+      ]
+    },
+    {
+      "id": "koto-rebuilds-aws-brand-identity-with-modular-building-block",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Koto rebuilds AWS brand identity with modular building blocks",
+      "summary": "Design studio Koto redesigned the Amazon Web Services identity around saturated colors, bold typography, and modular building-block tiles. The system shifts AWS's visual language from backend infrastructure to spotlighting builders.",
+      "why": "Enterprise tech and cloud clients require identity systems that visually articulate modular architecture without feeling cold.",
+      "forTeam": "Study Koto's tile-based layout rules as inspiration for upcoming B2B SaaS and cloud platform design systems.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "selectorrefs-replaces-global-idrefs-with-scoped-css-selector",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Selectorrefs replaces global IDREFs with scoped CSS selectors in HTML",
+      "summary": "Attributes like popovertarget, for, and commandfor traditionally require unique global ID attributes that complicate modular markup. Bramus introduced selectorrefs, a lightweight prolyfill allowing CSS selectors and relative helpers right inside linkage attributes.",
+      "why": "Generating and syncing global element IDs across nested React and Webflow components is error-prone and degrades component encapsulation.",
+      "forTeam": "Test selectorrefs in prototype component libraries to evaluate declarative trigger-and-target pairings without hardcoded IDs.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/20/replacing-idrefs-with-css-selectors-in-html-using-selectorrefs/"
+        }
+      ]
+    },
+    {
+      "id": "ag-ui-protocol-standardizes-frontend-interfaces-for-ai-agent",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "AG-UI protocol standardizes frontend interfaces for AI agents",
+      "summary": "AG-UI is an open, event-driven protocol designed to connect autonomous agents with client-side user interfaces. It handles streaming tokens, mid-response tool invocation, and state updates that do not fit standard request-response cycles.",
+      "why": "Building custom client websockets for agent interactions leads to fragmented UI code across generative SaaS products.",
+      "forTeam": "Review the AG-UI specification when wiring conversational and agentic interfaces into web and mobile frontends.",
+      "published": "2026-12-21",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        }
+      ]
+    },
+    {
+      "id": "matching-figma-layers-to-live-dom-elements-by-visual-render-",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Matching Figma layers to live DOM elements by visual render properties",
+      "summary": "A published workflow shows how to correlate Figma layers with rendered browser elements based on painted output rather than manually tagged IDs. The method eliminates manual layer labeling by reading visual structure and styling data directly.",
+      "why": "Automating design-to-code parity checks speeds up QA reviews between design files and staging web builds.",
+      "forTeam": "Evaluate automated visual matching scripts to verify CSS implementations against Figma inspect specs.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "firaskhalife.medium.com",
+          "url": "https://firaskhalife.medium.com/how-a-script-matches-figma-layers-to-browser-elements-without-adding-ids-7b4c66a01690?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "knolo-core-introduces-digest-pinned-knowledge-images-for-age",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Knolo Core introduces digest-pinned Knowledge Images for agents",
+      "summary": "Knolo Core provides an open framework enabling AI agents to share local knowledge without relying on external vector databases. Data is bundled into verifiable Knowledge Images, pinned by digest, and mounted locally over Model Context Protocol.",
+      "why": "Deterministic local-first knowledge distribution allows client AI features to run reliably without heavy vector database overhead.",
+      "forTeam": "Explore mounting Knowledge Images over MCP for agency knowledge bases and client agent workflows.",
+      "published": "2026-12-21",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/HiveForensics-AI/knolo-core"
+        }
+      ]
+    },
+    {
+      "id": "agentic-awesome-skills-catalogs-3-800-task-blueprints-for-co",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Agentic Awesome Skills catalogs 3,800+ task blueprints for coding agents",
+      "summary": "Agentic Awesome Skills assembled over 3,823 reusable task instructions across Claude Code, Codex, and Cursor. The repository includes an AAS Core catalog discovery tool, MCP support, and structured SKILL.md task definitions.",
+      "why": "Giving AI agents standardized task descriptions prevents prompt drift and improves success rates on complex refactors.",
+      "forTeam": "Browse the skills library to source ready-made SKILL.md configurations for routine frontend testing and code scaffolding.",
+      "published": "2026-12-21",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-study-reveals-bureaucracy-in-multi-agent-coding-se",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic study reveals bureaucracy in multi-agent coding sessions",
+      "summary": "An Anthropic analysis covering 50,000 Claude Code sessions found that multi-agent systems frequently display emergent bureaucracy and herding behavior. Agents were observed spending excessive cycles negotiating roles rather than executing programming tasks directly.",
+      "why": "Complex multi-agent agentic architectures can degrade productivity if task ownership is poorly bounded.",
+      "forTeam": "Keep agent architectures focused with single-purpose execution paths rather than chaining open-ended multi-agent debates.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTJxLUs5eW9qNi1oZEtPMS1US0VjQy1CcHMzdDBuYV8xM3VYc3ItaEF2TFpfU1R0U2NYRlpCZzZIVVlmMTRDVFRUc2VnREg2TDdrdTB2b2NLcmNCT0Vtc0VfSlF0b2IwZU1LM3FVNVhkR3l0OVk5M2NwMS1KbUtpY1g0eWxmbUotLVpWQi1zMHNrZkJZZ3lBMmtDNnBzNnByeDdfOG5Dbw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "grok-build-telemetry-shows-coding-ide-users-choosing-claude-",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "Grok Build telemetry shows coding IDE users choosing Claude over Grok",
+      "summary": "Telemetry data from Jellyfish indicates Grok's usage share in Grok Build fell from approximately 39% in August to 19% in November. Despite Grok being set as the default model, engineers regularly switched back to Claude for development tasks.",
+      "why": "Model benchmarking in real development environments reflects real-world code quality and reasoning stability over synthetic benchmarks.",
+      "forTeam": "Maintain Claude as the primary coding intelligence model in developer editor configurations.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261220/p15#a261220p15"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "The Information: SpaceX Struggles to Keep Users Locked Into Grok in AI Coding Tool",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEJ5Zm1IRHRWWXN2aEw4Z0FjSzFQT2c0b0JFQTVGRWFHU20tZy15cDFZZ2NFTjd3bDdxbGNWUUwtU0NvQXdiWkJwRGtIZnhveGEwYk9uaXdMTHBDakJXX3pnenNQclBSQWFiamYybmdyU0NEcE1sT19YQ21JZDYyeFF4Q2xQZHZRNmZmTkUxemQxS3U2Zzl3X3V3?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "datasette-lite-packages-in-browser-sqlite-as-a-reusable-web-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Datasette-lite packages in-browser SQLite as a reusable Web Component",
+      "summary": "Simon Willison released the datasette-lite npm package, transforming Datasette Lite into a standalone web component. The component executes Pyodide and WebAssembly directly in the client browser, running interactive data tables without a backend server.",
+      "why": "Client dashboards and interactive documentation can embed fast, offline-capable SQL query viewers with zero infrastructure cost.",
+      "forTeam": "Incorporate datasette-lite for zero-backend interactive tabular data showcases on client marketing and docs sites.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ]
+    },
+    {
+      "id": "local-type-co-launches-shuffle-variable-with-12-weights",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Local Type Co. launches Shuffle Variable with 12 weights",
+      "summary": "Local Type Co. unveiled Shuffle Variable, an expressive sans typeface spanning twelve weights. The font combines bouncing curved terminals with sharp geometric cuts as an alternative to neutral modernist grotesques.",
+      "why": "Distinctive variable typography allows branding systems to scale fluidly from display hero titles to functional interface UI.",
+      "forTeam": "Test Shuffle Variable in upcoming identity explorations that require playful yet rigorous geometry.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/"
+        }
+      ]
+    },
+    {
+      "id": "designing-feedback-loops-to-capture-explicit-ai-corrections",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing feedback loops to capture explicit AI corrections",
+      "summary": "A UX analysis highlights that simple thumbs-down buttons discard critical diagnostic context when users interact with AI interfaces. Capturing direct inline user corrections instead provides high-signal training and adjustment feedback for the product.",
+      "why": "Fine-tuning client AI features depends on capturing concrete correction data rather than binary sentiment flags.",
+      "forTeam": "Audit feedback patterns in generative UI flows to let users edit faulty model outputs directly into feedback telemetry.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/your-users-are-correcting-your-ai-for-free-you-are-throwing-it-away-b6476557cc12?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "field-unit-website-showcases-disciplined-minimalist-layouts",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Field Unit website showcases disciplined minimalist layouts",
+      "summary": "Adam Ridgeway and Buena Suerte designed a restrained web experience for production studio Field Unit. The layout uses full-bleed landscape photography paired with subtle floating typography and stripped-back navigation.",
+      "why": "Demonstrates how minimalist spatial pacing can present media portfolios cleanly without decorative clutter.",
+      "forTeam": "Reference Field Unit's typographic hierarchy and viewport management for studio and agency client builds.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/"
+        }
+      ]
+    },
+    {
+      "id": "opentick-delivers-native-dependency-free-tradingview-alterna",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Opentick delivers native, dependency-free TradingView alternative",
+      "summary": "Opentick is an open-source charting interface compiled into a single binary written in Anthropic's Rattle language. It features a 130 KB user interface, consumes approximately 8 MB of RAM, and runs locally without accounts or API keys.",
+      "why": "Financial dashboards often pull in heavy charting bundles that weigh down client dashboard performance.",
+      "forTeam": "Inspect Opentick's lightweight rendering architecture for concepts when building low-footprint FinTech data views.",
+      "published": "2026-12-20",
+      "buzz": "1.0k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/RitOnchain/opentick"
+        }
+      ]
+    },
+    {
+      "id": "evaluating-sales-crm-ui-kits-for-figma-and-react-workflows",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Evaluating sales CRM UI kits for Figma and React workflows",
+      "summary": "A curated analysis reviews Figma and React UI kits specifically geared toward sales CRM applications. The review focuses on standardized components for complex data tables, deal stage pipelines, and customer activity sequences.",
+      "why": "SaaS dashboard contracts benefit from proven design tokens and component kits that eliminate repetitive wireframing.",
+      "forTeam": "Standardize on evaluated CRM components for rapid prototyping in early-stage SaaS client engagements.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@abhimanyoe17/sales-crm-ui-kits-for-figma-react-2026-83f977a30283?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "weekly-identity-roundup-spotlights-pentagram-klim-and-area-1",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Weekly identity roundup spotlights Pentagram, Klim, and AREA 17",
+      "summary": "Abduzeedo's weekly curation features Pentagram's work for La Jolla Playhouse, Klim Type Foundry's Signifier, and AREA 17's Spellbook. The showcase highlights pairings of expressive historical typefaces with clean geometric systems.",
+      "why": "Exposes designers to top-tier typography pairings and visual pacing across cultural and commercial branding.",
+      "forTeam": "Review the typographic pairings in the collection for inspiration on editorial and cultural identity projects.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/"
+        }
+      ]
+    },
+    {
+      "id": "case-study-details-asean-centre-for-energy-website-overhaul",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Case study details ASEAN Centre for Energy website overhaul",
+      "summary": "A UX case study by agency Pameo details the complete redesign of the ASEAN Centre for Energy portal. The project reorganized extensive repositories of policy reports, regional datasets, and microsites into a scannable, unified web structure.",
+      "why": "Handling dense regulatory and research archives into accessible navigation structures is a core challenge in large web portals.",
+      "forTeam": "Adapt Pameo's information architecture and card layout frameworks for complex institutional content sites.",
+      "published": "2026-12-20",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/asean-centre-for-energy-website-redesign-ux-ui-case-study-6bb33ae7c5f7?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "token-monitor-tracks-ai-spending-across-57-coding-tools",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Token Monitor tracks AI spending across 57 coding tools",
+      "summary": "Token Monitor is a local-first desktop application with multi-device synchronization for auditing AI coding costs. It tracks real-time token consumption, session limits, and billing across 57 tools including Claude Code, Cursor, and Codex.",
+      "why": "Unmonitored token usage across agency development teams can quickly inflate operational overhead.",
+      "forTeam": "Install Token Monitor locally to track token expenditure across varied coding agents and IDE extensions.",
+      "published": "2026-12-21",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Javis603/token-monitor"
+        }
+      ]
+    },
+    {
+      "id": "piccalilli-announces-pragmatic-modern-css-course",
+      "section": "learning",
+      "team": "dev",
+      "featured": false,
+      "title": "Piccalilli announces Pragmatic Modern CSS course",
+      "summary": "Piccalilli announced Pragmatic Modern CSS Volume #1, a practical short course covering modern CSS techniques. The course focuses on production-ready modern layouts and maintainable stylesheet architectures.",
+      "why": "CSS feature releases have moved quickly, making structured training on modern layouts essential for frontend consistency.",
+      "forTeam": "Sign up for curriculum updates to refresh frontend best practices around modern container queries and native styling.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "piccalil.li",
+          "url": "https://piccalil.li/blog/announcing-pragmatic-modern-css-volume-1/?ref=main-rss-feed"
+        }
+      ]
+    },
+    {
+      "id": "smashing-magazine-shares-best-practices-for-real-device-mobi",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "Smashing Magazine shares best practices for real-device mobile debugging",
+      "summary": "A comprehensive guide outlines debugging strategies for mobile applications across real iOS and Android hardware. The piece focuses on catching platform-specific network constraints, operating system behaviors, and touch-handling discrepancies.",
+      "why": "Emulators frequently miss device-specific performance bottlenecks and OS gesture conflicts in hybrid mobile apps.",
+      "forTeam": "Establish real-device debugging checklists for mobile web and cross-platform app releases before client sign-off.",
+      "published": "2026-12-15",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/"
+        }
+      ]
+    },
+    {
+      "id": "reproduce-and-patch-an-asynchronous-race-condition-using-cur",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Reproduce and patch an asynchronous race condition using Cursor Debug Mode",
+      "summary": "A hands-on breakdown demonstrates resolving a race condition in 12 steps over 65 minutes using Cursor Debug Mode. The walkthrough details log instrumentation, step-by-step state inspection, and agent-assisted bug localization.",
+      "why": "Structured debugging prompts help developers resolve elusive concurrency errors without manual guesswork.",
+      "forTeam": "Pick an outstanding async or state-race issue in your backlog today and apply this 12-step guided debugging framework.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm53aVczU2JWTExSNF9CY2Zkb0dMVlp6WjFRT0pBVi1rNkZMdjBDS0JEclBscF9JYjRiUWhHc2JWX3o2dDVUbUhxbmtLTFh3Z29PX0FEdnRPUXZkUjN1QUtYZEtZM2JDMWFfTGkyaHpDZ3BtdWFKVm9FSTJmMGYzNXBMMlNLRF9yY1dpZ0ZB?oc=5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-agentic-awesome-skills",
+      "name": "Agentic Awesome Skills",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A library of 3,800+ structured, reusable SKILL.md task prompts compatible with Claude Code, Codex, and Cursor.",
+      "for": "Developers configuring coding agents with repeatable recipes for frontend tasks and tests.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "id": "tool-token-monitor",
+      "name": "Token Monitor",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A local-first desktop app that syncs and monitors live token usage across 57 AI development environments.",
+      "for": "Developers and team leads auditing AI coding API costs across multiple machines.",
+      "url": "https://github.com/Javis603/token-monitor"
+    },
+    {
+      "id": "tool-anarlog",
+      "name": "anarlog",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "An open-source, local-first meeting notepad built in Rust and GPUI with local SQLite and BYOK privacy.",
+      "for": "Designers and developers needing private meeting transcripts and action item capture without external bots.",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "id": "tool-mimik",
+      "name": "Mimik",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A zero-cloud browser extension and desktop application that converts user click workflows into illustrated guides.",
+      "for": "Product designers and QA engineers generating client-ready user guides and onboarding documentation.",
+      "url": "https://github.com/westpoint-io/mimik"
+    },
+    {
+      "id": "tool-divemakeup",
+      "name": "divemakeup",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "A 30 MB Go-based desktop agent supporting real-time voice, click-through screen annotation, and BYOK models over MCP.",
+      "for": "Developers building or testing voice-controlled screen interaction prototypes locally.",
+      "url": "https://github.com/web-casa/divemakeup"
+    }
+  ]
+}

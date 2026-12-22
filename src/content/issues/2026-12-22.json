@@ -1,0 +1,470 @@
+{
+  "number": 27,
+  "date": "2026-12-22",
+  "headline": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 into Copilot and Claude Code",
+  "dontMiss": [
+    "Run CSS Wrapped 2026 to audit new Chromium layout features your web app can adopt this week.",
+    "Test Claude Code on a single UI component brief using a local context file to bypass generic AI styling.",
+    "Check your team's Figma libraries for accessibility debt introduced by rapid AI screen generation."
+  ],
+  "brief": [
+    {
+      "story": "claude-opus-5-6-and-claude-sonnet-5-6-released-in-github-cop",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 land in GitHub Copilot.",
+      "text": "Anthropic's newest models are now generally available inside GitHub Copilot for developers."
+    },
+    {
+      "story": "bram-us-publishes-css-wrapped-2026-for-chromium-features",
+      "title": "Bram.us publishes CSS Wrapped 2026 detailing Chromium UI capabilities.",
+      "text": "The annual overview highlights all the new CSS and UI features shipped in Chromium over the past year."
+    },
+    {
+      "story": "addressing-the-accessibility-debt-of-rapid-ai-code-and-desig",
+      "title": "Smashing Magazine highlights the accessibility debt of vibe coding.",
+      "text": "Rapid AI generation often reproduces inaccessible design patterns that automated tests miss."
+    },
+    {
+      "story": "why-fashion-draping-parallels-product-design-prototyping",
+      "title": "Why fashion draping parallels product design prototyping.",
+      "text": "Exploring physical draping studios highlights how the medium you prototype in shapes the solutions you can imagine. The study argues that product design must…"
+    },
+    {
+      "story": "ego-and-the-rise-of-ai-slop-in-digital-design",
+      "title": "Ego and the rise of AI slop in digital design.",
+      "text": "The design community critiques the proliferation of AI slop—generic, uninspired web templates and visuals produced with minimal human intent. The article…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "claude-opus-5-6-and-claude-sonnet-5-6-released-in-github-cop",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 released in GitHub Copilot",
+      "summary": "Anthropic's newest Opus 5.6 and Sonnet 5.6 models are now generally available inside GitHub Copilot. Opus 5.6 takes the top spot on Artificial Analysis's Intelligence Index while matching prior models at a fraction of the cost per task.",
+      "why": "Upgrading underlying models inside Copilot directly impacts code generation quality for SaaS and mobile app development teams.",
+      "forTeam": "Switch your default Copilot model to test Opus 5.6 on complex multi-file feature implementations today.",
+      "published": "2026-12-22",
+      "buzz": "Covered by 5 outlets today",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "name": "Also covered by Techmeme",
+          "url": "https://www.techmeme.com/261221/p38#a261221p38"
+        },
+        {
+          "name": "Techmeme: Opus 5.6 tops Artificial Analysis's Intelligence Index, with (xhigh)…",
+          "url": "https://www.techmeme.com/261221/p45#a261221p45"
+        }
+      ]
+    },
+    {
+      "id": "bram-us-publishes-css-wrapped-2026-for-chromium-features",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Bram.us publishes CSS Wrapped 2026 for Chromium features",
+      "summary": "The Chrome DevRel team has released CSS Wrapped 2026, summarizing all the CSS and UI features shipped in Chromium throughout the year. The guide covers layout primitives, color spaces, and interactive state APIs.",
+      "why": "Reviewing shipped Chromium features helps front-end developers safely adopt modern layout rules without heavy polyfills.",
+      "forTeam": "Audit your team's current stylesheet codebase against the new layout features highlighted in the 2026 wrap-up.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/21/css-wrapped-2026/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on bram.us",
+          "url": "https://www.bram.us/2026/12/21/css-wrapped-2026/"
+        }
+      ]
+    },
+    {
+      "id": "addressing-the-accessibility-debt-of-rapid-ai-code-and-desig",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Addressing the accessibility debt of rapid AI code and design generation",
+      "summary": "Smashing Magazine warns that rapid vibe coding and AI-generated interfaces quickly accumulate accessibility debt. AI tools frequently output generic patterns that miss key keyboard navigation, contrast, and ARIA requirements.",
+      "why": "Agencies shipping FinTech, SaaS, and health applications must catch accessibility regression before production release.",
+      "forTeam": "Run a manual keyboard and screen reader audit on the latest AI-generated UI prototypes in your sprint.",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+        }
+      ]
+    },
+    {
+      "id": "why-fashion-draping-parallels-product-design-prototyping",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Why fashion draping parallels product design prototyping",
+      "summary": "Exploring physical draping studios highlights how the medium you prototype in shapes the solutions you can imagine. The study argues that product design must look beyond flat pixels to understand real context.",
+      "why": "Physical and tactile prototyping mentalities help UI/UX designers uncover edge cases that digital wireframes miss.",
+      "forTeam": "Incorporate paper or physical prototyping steps into your next early-stage mobile app user journey.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "ego-and-the-rise-of-ai-slop-in-digital-design",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Ego and the rise of AI slop in digital design",
+      "summary": "The design community critiques the proliferation of AI slop—generic, uninspired web templates and visuals produced with minimal human intent. The article examines how relying on default generative outputs harms craft.",
+      "why": "Maintaining distinctive branding and solid UX principles prevents client projects from blending into the AI-generated noise.",
+      "forTeam": "Review current client design systems to ensure custom component styling overrides generic framework defaults.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-interfaces-that-feel-like-a-quiet-room",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing interfaces that feel like a quiet room",
+      "summary": "An exploration of interface minimalism argues that software should stop fighting for user attention with aggressive visual noise. Good interfaces guide users smoothly without unnecessary clutter.",
+      "why": "Dashboard, EdTech, and SaaS applications benefit greatly from reduced visual distraction and clearer layout hierarchy.",
+      "forTeam": "Audit a crowded SaaS dashboard screen today and remove secondary borders and competing accent colors.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-good-interfaces-feel-like-a-quiet-room-instead-of-a-crowded-mall-a488b5ff5016?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designops-practices-for-scaling-design-and-development-hando",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "DesignOps practices for scaling design and development handoff",
+      "summary": "DesignOps establishes repeatable disciplines to solve common scaling questions, such as preventing teams from designing duplicate components and bridging the gap between design and front-end code.",
+      "why": "Clear DesignOps workflows reduce friction when handing off Figma components to React and Webflow developers.",
+      "forTeam": "Document one shared token naming convention between your Figma library and your front-end repository.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/what-is-designops-and-why-does-it-matter-8c74fd1b9e85?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: AI Isn’t Replacing Designers. It’s Becoming the Guardian of the…",
+          "url": "https://medium.com/design-bootcamp/ai-isnt-replacing-designers-it-s-becoming-the-guardian-of-the-design-system-e3a7ca24752d?source=rss----48e972f5c24e---4"
+        },
+        {
+          "name": "Bootcamp: Design Debt Builds Up Quietly: DesignOps Lessons from a Fintech…",
+          "url": "https://medium.com/design-bootcamp/design-debt-builds-up-quietly-designops-lessons-from-a-fintech-product-a53df6b99d01?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "reviewing-eight-shifts-in-mobile-app-design-and-ai-for-2026",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Reviewing eight shifts in mobile app design and AI for 2026",
+      "summary": "A retrospective on mobile app design in 2026 highlights eight distinct shifts driven by generative tools, including the rise of distributional sameness where generated apps look identical.",
+      "why": "Recognizing pattern fatigue helps mobile designers push past default templates when building iOS and Android apps.",
+      "forTeam": "Inject distinct brand typography and custom layout structures into your next mobile prototyping sprint.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/2026-what-ai-did-to-apps-d828c277ce1e?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-for-designers-prototyping-without-the-generic-ai",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Claude Code for designers: prototyping without the generic AI look",
+      "summary": "A practical guide demonstrates how product designers can use Claude Code with a specific one-page context file and tight review loops to build working prototypes without ending up with default blue buttons and lavender avatars.",
+      "why": "Equipping designers with structured prompting techniques bridges the gap between static Figma layouts and working code.",
+      "forTeam": "Create a brief context markdown file specifying your agency's design tokens before prompting code assistants.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/claude-code-for-designers-a-practical-guide-to-prototyping-without-the-generic-ai-look-aef9b8fcf7a9?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "the-foundry-types-releases-foundry-terna-to-combat-neo-grote",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "The Foundry Types releases Foundry Æterna to combat neo-grotesk sameness",
+      "summary": "Foundry Æterna introduces subtle extended terminals and 290+ icons designed to counter the widespread sameness in modern corporate typography.",
+      "why": "Fresh typeface options give brand identity projects distinctive character across digital touchpoints.",
+      "forTeam": "Test Foundry Æterna or similar humanist grotesk fonts on an upcoming SaaS landing page branding concept.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-foundry-types-releases-foundry-aeterna/"
+        }
+      ]
+    },
+    {
+      "id": "form-brands-studio-builds-dentally-identity-from-practice-da",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "FORM Brands Studio builds Dentally identity from practice data and mirrors",
+      "summary": "FORM Brands Studio avoided generic tooth imagery for Dentally, crafting a visual identity from a dental mirror and practice data flowing into gradients.",
+      "why": "Translating abstract operational data into visual brand symbols elevates client identity work in health and B2B sectors.",
+      "forTeam": "Brainstorm non-literal metaphorical symbols for your next health tech or FinTech rebranding brief.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/dentally-brand-identity-turns-practice-data-flow/"
+        }
+      ]
+    },
+    {
+      "id": "studio-dumbar-evolves-north-sea-jazz-50-with-kinetic-brand-i",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio Dumbar evolves North Sea Jazz 50 with kinetic brand identity",
+      "summary": "Studio Dumbar/DEPT® created a kinetic brand identity for the 50th edition of North Sea Jazz featuring shifting multi-color words, 3D motion, and custom sound design.",
+      "why": "Dynamic visual systems demonstrate how fixed logos can evolve into responsive, multi-channel branding suites.",
+      "forTeam": "Explore variable typography and motion choreography for an upcoming event or festival identity project.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/north-sea-jazz-50-kinetic-brand-identity-studio-dumbar/"
+        }
+      ]
+    },
+    {
+      "id": "angular-continues-modern-web-platform-development-for-apps",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Angular continues modern web platform development for apps",
+      "summary": "The Angular project continues updating its modern web developer platform, focusing on robust TypeScript tooling and performance for desktop and mobile web applications.",
+      "why": "Keeping pace with framework updates ensures robust architecture for enterprise SaaS client deliverables.",
+      "forTeam": "Review your team's Angular project configurations for recent dependency optimizations.",
+      "published": "2026-12-22",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/angular/angular"
+        }
+      ]
+    },
+    {
+      "id": "vercel-introduces-httpstat-utility-for-debugging-request-lat",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel introduces httpstat utility for debugging request latency",
+      "summary": "Vercel has added httpstat support to help developers inspect and debug HTTP request latency directly within deployment workflows.",
+      "why": "Fast API response times are critical for user retention in SaaS platforms and mobile backend integrations.",
+      "forTeam": "Run httpstat on your staging endpoints to identify network bottlenecks before client reviews.",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "name": "Vercel",
+          "url": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat"
+        }
+      ]
+    },
+    {
+      "id": "phonelink-enables-self-hosted-android-calls-and-sms-over-web",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Phonelink enables self-hosted Android calls and SMS over WebRTC in browser",
+      "summary": "An open-source tool allows developers to handle calls and SMS from an idle Android phone directly inside a browser interface using WebRTC.",
+      "why": "WebRTC and self-hosted communication bridges offer creative patterns for telecom and automation client features.",
+      "forTeam": "Examine the Phonelink repository for WebRTC state management patterns applicable to real-time browser features.",
+      "published": "2026-12-21",
+      "buzz": "441 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/shellus/phonelink"
+        }
+      ]
+    },
+    {
+      "id": "openai-releases-jillclimb-experimental-safe-rust-javascript-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenAI releases Jillclimb experimental safe Rust JavaScript engine",
+      "summary": "OpenAI's open-source jillclimb is an experimental JavaScript engine written in 100% safe Rust without external dependencies, supporting versioned state snapshots.",
+      "why": "Lightweight embedded scripting engines provide interesting sandboxing options for custom web applications.",
+      "forTeam": "Review the jillclimb repository structure to understand state snapshot handling in safe Rust.",
+      "published": "2026-12-21",
+      "buzz": "433 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/openai/jillclimb"
+        }
+      ]
+    },
+    {
+      "id": "thedotmack-claude-mem-provides-persistent-context-across-age",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Thedotmack/claude-mem provides persistent Context Across Agent Sessions",
+      "summary": "Claude-mem captures agent actions during coding sessions, compresses the context with AI, and injects relevant history back into future sessions across various coding assistants.",
+      "why": "Persistent context prevents AI agents from repeatedly asking for foundational codebase details across different tasks.",
+      "forTeam": "Install claude-mem in your development environment to maintain session history across Cursor and Claude Code runs.",
+      "published": "2026-12-22",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/thedotmack/claude-mem"
+        }
+      ]
+    },
+    {
+      "id": "datasette-files-plugin-adds-file-management-and-blob-storage",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Datasette Files plugin adds file management and BLOB storage",
+      "summary": "Datasette Files is a new plugin that adds file storage, management, and preview capabilities to Datasette instances, storing content in BLOB tables or object storage.",
+      "why": "Lightweight data exploration tools speed up internal prototyping and dataset inspection for AI and SaaS projects.",
+      "forTeam": "Test datasette-files when spinning up quick data exploration interfaces for backend client prototypes.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+        }
+      ]
+    },
+    {
+      "id": "bndrwe-bob-brings-3d-modeling-and-path-tracing-for-ai-agents",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Bndrwe/bob brings 3D modeling and path tracing for AI agents",
+      "summary": "Bob offers 3D modeling, lighting, and path tracing tailored for AI agents, running significantly faster than traditional tools within a compact single-file Python setup.",
+      "why": "Agent-driven 3D generation pipelines streamline asset creation for web and XR product concepts.",
+      "forTeam": "Test Bob's Python script for programmatic 3D asset generation in experimental WebGL prototypes.",
+      "published": "2026-12-22",
+      "buzz": "2.8k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Bndrwe/bob"
+        }
+      ]
+    },
+    {
+      "id": "divemakeup-provides-open-source-voice-and-screen-annotation-",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Divemakeup provides open-source voice and screen annotation agent tools",
+      "summary": "Divemakeup is an open-source alternative for real-time voice, click-through screen annotation, and desktop agent interaction with Bring-Your-Own-Key support.",
+      "why": "Real-time voice and visual annotation agents improve remote usability testing and interactive design feedback loops.",
+      "forTeam": "Test Divemakeup during asynchronous design reviews to capture voice annotations directly on screen mockups.",
+      "published": "2026-12-22",
+      "buzz": "1.3k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/web-casa/divemakeup"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Also covered by GitHub",
+          "url": "https://github.com/MiG-NJU/MiniSkydive"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-divemakeup",
+      "name": "Divemakeup",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "An open-source desktop agent tool offering real-time voice and click-through screen annotations with BYOK support.",
+      "for": "Designers and developers running remote usability tests and interactive review sessions.",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "id": "tool-bndrwe-bob",
+      "name": "Bndrwe/bob",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "A lightweight Python utility for 3D modeling, lighting, and path tracing optimized for AI agents.",
+      "for": "Developers building automated 3D asset generation pipelines for web and app projects.",
+      "url": "https://github.com/Bndrwe/bob"
+    },
+    {
+      "id": "tool-claude-mem",
+      "name": "claude-mem",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Captures and compresses coding session context to inject relevant history into future agent runs.",
+      "for": "Engineers using Claude Code and Cursor across multi-day feature development.",
+      "url": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "id": "tool-datasette-files",
+      "name": "Datasette Files",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Adds file storage, BLOB management, and browser previews to Datasette data exploration instances.",
+      "for": "Backend developers prototyping internal data dashboards and lightweight content stores.",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+    }
+  ]
+}

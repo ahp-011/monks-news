@@ -1,0 +1,706 @@
+{
+  "number": 30,
+  "date": "2026-12-25",
+  "headline": "Morning brief: Figma CEO warns on frontier AI, Vite trends, and 5 design systems updates",
+  "dontMiss": [
+    "Run an accessibility and UX audit on your coding agent's latest web builds using the seven-tell checklist.",
+    "Test the new random() CSS layout features to build responsive mosaic image grids without heavy JavaScript.",
+    "Install the Claude Code paywall and pricing skill to review subscription models before shipping your next SaaS client portal."
+  ],
+  "brief": [
+    {
+      "story": "figma-ceo-warns-designers-to-treat-frontier-ai-as-a-superwea",
+      "title": "Figma CEO warns designers to treat frontier AI as a high-risk technology.",
+      "text": "Dylan Field issued a holiday memo urging the industry to prepare for societal-scale shifts in design workflows."
+    },
+    {
+      "story": "building-random-mosaic-grids-with-native-css",
+      "title": "CSS random() is now supported across all major browsers for grid layouts.",
+      "text": "Developers can now build irregular mosaic image grids using native CSS properties and clip-path without custom scripts."
+    },
+    {
+      "story": "paywall-expert-skill-automates-pricing-decisions-in-claude-c",
+      "title": "New Claude Code skill automates paywall and pricing decisions.",
+      "text": "The open-source package helps developers ship, hold, or roll back subscription logic with built-in financial modeling."
+    },
+    {
+      "story": "google-stitch-offers-free-mcp-server-and-agent-skills",
+      "title": "Google Stitch releases free MCP server and official agent skills.",
+      "text": "A new developer guide details how to integrate its SDK and avoid common documentation traps when building interfaces."
+    },
+    {
+      "story": "how-to-review-fifty-ai-generated-ui-screens-in-an-hour",
+      "title": "How to review fifty AI-generated UI screens in an hour.",
+      "text": "As generative UI tools produce massive batches of wireframes instantly, designers face a new bottleneck: rapidly auditing and filtering high-volume layout…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "figma-ceo-warns-designers-to-treat-frontier-ai-as-a-superwea",
+      "section": "industry",
+      "team": "design",
+      "featured": true,
+      "title": "Figma CEO warns designers to treat frontier AI as a superweapon",
+      "summary": "In a recent memo, Figma CEO Dylan Field cautioned designers and builders to approach frontier AI models with extreme caution, pointing to rapid capability growth and potential societal-scale challenges heading into 2027.",
+      "why": "As agency designers adopt AI-driven UI generation tools daily, leadership signals on model boundaries directly impact long-term product strategy and tool adoption.",
+      "forTeam": "Review your team's reliance on unverified generative AI pipelines and establish strict review checkpoints for client-facing assets.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVzliYUlZR2pRUUZEM0MxSmdtTkJQUkZDS3pTblBxcjhsRVoxMkhidEdhMUhhekI4aUNWV3lLWWtFTFQ3YjgtMnZDYXdUaGdDWnRjWk5GRE1SSEhNdno0MkZhTmZveWZCU0hzWnYxUERsUQ?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Quartz: Figma's CEO says the risk of an AI-fueled societal catastrophe in…",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BQS1DcGJUVHdOZGFidEROTHhLRGEwWHVXclJ4eTltYy1WMEhEY3Vtck5SbV9vZTlwcDhhd2pPNmI4R2pMSWVWR2RlRlFGaEFNN252UF84a2xtODE3Z1BvVzVVNlBnLVMwX0ZkRjh1RUxmdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "how-to-review-fifty-ai-generated-ui-screens-in-an-hour",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "How to review fifty AI-generated UI screens in an hour",
+      "summary": "As generative UI tools produce massive batches of wireframes instantly, designers face a new bottleneck: rapidly auditing and filtering high-volume layout variations for usability and brand compliance.",
+      "why": "Our design team frequently evaluates generative output for rapid prototyping sprints in FinTech and SaaS projects.",
+      "forTeam": "Establish a rapid screening rubric (checking grid consistency, type scale, and state coverage) before presenting AI-generated concepts.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@emadaldean.hs/ai-can-generate-50-screens-in-a-minute-heres-how-to-review-them-in-an-hour-f19d660b38f2?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on medium.com",
+          "url": "https://medium.com/@emadaldean.hs/ai-can-generate-50-screens-in-a-minute-heres-how-to-review-them-in-an-hour-f19d660b38f2?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "building-random-mosaic-grids-with-native-css",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Building random mosaic grids with native CSS",
+      "summary": "With random() calculations now fully supported across modern browsers, developers can construct organic mosaic-style image layouts using clip-path and shared random values without heavy scripts.",
+      "why": "Eliminates third-party JavaScript masonry libraries for marketing sites and portfolio galleries built on Webflow and custom stacks.",
+      "forTeam": "Test native CSS random values in your next Framer or React image gallery component.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/random-mosaic-grid/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on blog.master.dev",
+          "url": "https://blog.master.dev/random-mosaic-grid/"
+        }
+      ]
+    },
+    {
+      "id": "instrument-builds-scalable-digital-design-system-for-nike",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Instrument builds scalable digital design system for Nike",
+      "summary": "Instrument's digital design system unifies Nike.com, SNKRS, NRC, and NTC through a flexible, multi-platform component library built to scale across touchpoints.",
+      "why": "Provides a benchmark for multi-brand ecosystem design and component architecture for our enterprise clients in fitness and e-commerce.",
+      "forTeam": "Study how Instrument structures multi-app navigation patterns to inform our upcoming client dashboard refactors.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/nike-digital-design-system-scalable-uiux-craft-instrument/"
+        }
+      ]
+    },
+    {
+      "id": "bold-scandinavia-creates-vivid-brand-identity-for-nordiska-m",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Bold Scandinavia creates vivid brand identity for Nordiska Museet",
+      "summary": "Bold Scandinavia built a dynamic brand identity for Sweden's largest cultural museum using its 1873 seal, engraved museum lettering, and quatrefoil framing motifs.",
+      "why": "Demonstrates how historical heritage marks can be modernized into flexible digital identity systems without losing brand equity.",
+      "forTeam": "Examine the typography pairing rules used in the Nordiska Museet identity when designing editorial layouts.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/nordiska-museet-brand-identity-bold-scandinavia/"
+        }
+      ]
+    },
+    {
+      "id": "studio-pistache-crafts-illustrated-packaging-for-jurabein",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio Pistache crafts illustrated packaging for Jurabein",
+      "summary": "Studio Pistache created Jurabein's packaging design using traditional Himachali knitted stitch patterns and monochromatic character graphics on cylindrical boxes.",
+      "why": "Offers creative inspiration for physical-to-digital branding translation and niche product positioning.",
+      "forTeam": "Incorporate tactile pattern research into early branding discovery phases for consumer goods clients.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/jurabein-illustrated-packaging-design-studio-pistache/"
+        }
+      ]
+    },
+    {
+      "id": "google-implements-subtle-logo-refinements",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Google implements subtle logo refinements",
+      "summary": "Google's latest logo update introduces microscopic geometric adjustments to better align the primary wordmark with its broader corporate branding system.",
+      "why": "Highlights the precision required when executing minor optical adjustments on globally recognized brand marks.",
+      "forTeam": "Audit current client brand guidelines for sub-pixel consistency across mobile viewports.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign"
+        }
+      ]
+    },
+    {
+      "id": "smartphone-icons-and-the-japanese-philosophy-of-mitate",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Smartphone icons and the Japanese philosophy of mitate",
+      "summary": "Modern digital UI design concepts like meaning compression mirror the centuries-old Japanese cultural practice of mitate, where familiar objects represent broader ideas.",
+      "why": "Deepens our understanding of icon comprehension and minimalism in mobile app design.",
+      "forTeam": "Refine icon sets in mobile apps to ensure visual metaphors rely on universal recognition rather than decorative clutter.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@Japonica_Code/your-smartphone-icons-are-actually-a-centuries-old-japanese-philosophy-3df77b6d0d63?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "seven-structural-tells-of-ai-slop-interfaces-and-how-to-fix-",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Seven structural tells of AI-slop interfaces and how to fix them",
+      "summary": "An audit breakdown identifies recurring layout patterns produced by unguided coding agents and outlines specific CSS and layout fixes to restore human-crafted UI quality.",
+      "why": "Essential reading for developers and designers collaborating on AI-accelerated web builds.",
+      "forTeam": "Run the seven-tell audit on the front-end code of your latest agent-generated prototype today.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@asuma.codes/seven-tells-of-an-ai-slop-interface-and-how-to-fix-each-one-417dbccb8afc?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "evaluating-design-quality-against-user-expectations-not-inte",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Evaluating design quality against user expectations, not internal constraints",
+      "summary": "Designers often measure output against their own project limits, whereas end users evaluate interfaces strictly against their previous workflows.",
+      "why": "Reminds us to test prototypes against legacy user habits rather than arbitrary internal speed targets.",
+      "forTeam": "Include a legacy workflow comparison in user interview scripts for upcoming SaaS redesigns.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/good-enough-for-whom-bdfeab70dd3a?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "the-invisible-weight-of-design-friction-absorption",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "The invisible weight of design friction absorption",
+      "summary": "Good product design absorbs operational friction so users never feel it, making quality design harder to quantify compared to shipping raw code.",
+      "why": "Helps articulate the value of UX research and interaction polish to stakeholders who prioritize raw feature velocity.",
+      "forTeam": "Document hidden interaction friction points resolved during prototyping to showcase UX value in client reports.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "sidebar.io",
+          "url": "https://sidebar.io/out/50278?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "designing-ai-recommendations-users-can-own",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing AI recommendations users can own",
+      "summary": "A five-question diagnostic framework helps UX practitioners design AI decision support interfaces centered on evidence, assumptions, impacts, controls, and transparent rationales.",
+      "why": "Crucial for designing trust-building recommendation systems in EdTech, health, and FinTech client applications.",
+      "forTeam": "Apply the five-question diagnostic to any dashboard component offering automated user suggestions.",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+        }
+      ]
+    },
+    {
+      "id": "open-ui-releases-curated-collection-of-real-world-interactio",
+      "section": "development",
+      "team": "both",
+      "featured": false,
+      "title": "Open-UI releases curated collection of real-world interactions",
+      "summary": "A newly trending open-source repository provides a comprehensive collection of production-grade UI interactions, motion patterns, and front-end design guides.",
+      "why": "Provides battle-tested motion specs for our web and mobile app development teams.",
+      "forTeam": "Bookmark the motion pattern library when building micro-interactions for SaaS portals.",
+      "published": "2026-12-24",
+      "buzz": "4.2k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/21ar/open-ui"
+        }
+      ]
+    },
+    {
+      "id": "vite-maintains-status-as-next-generation-front-end-build-too",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Vite maintains status as next-generation front-end build tool",
+      "summary": "Vite continues to power modern web development with instant server startup, lightning-fast HMR, and fully typed universal plugin interfaces.",
+      "why": "Serves as the foundational build pipeline for our React and Next.js client web applications.",
+      "forTeam": "Ensure project plugins utilize Vite's typed APIs to catch build configuration errors early.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vitejs/vite"
+        }
+      ]
+    },
+    {
+      "id": "svelte-compiler-architecture-update-improves-dom-updates",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Svelte compiler architecture update improves DOM updates",
+      "summary": "Svelte continues to offer a compiler-based approach that converts declarative components into surgical JavaScript DOM updates without runtime overhead.",
+      "why": "Offers an efficient lightweight alternative for high-performance client-side dashboards.",
+      "forTeam": "Evaluate Svelte for lightweight client portal widgets requiring minimal runtime footprint.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sveltejs/svelte"
+        }
+      ]
+    },
+    {
+      "id": "three-js-updates-webgl-and-webgpu-rendering-pipelines",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Three.js updates WebGL and WebGPU rendering pipelines",
+      "summary": "The cross-platform JavaScript 3D library has updated its documentation and rendering addons to support modern WebGL and WebGPU environments seamlessly.",
+      "why": "Enables rich 3D data visualizations and interactive product showcases for travel and SaaS clients.",
+      "forTeam": "Explore WebGPU renderer examples when implementing hardware-accelerated UI backgrounds.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mrdoob/three.js"
+        }
+      ]
+    },
+    {
+      "id": "paywall-expert-skill-automates-pricing-decisions-in-claude-c",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Paywall expert skill automates pricing decisions in Claude Code",
+      "summary": "An open-source Claude Code skill helps development teams evaluate subscription logic, pricing tiers, and paywall deployment strategies using built-in financial rules.",
+      "why": "Directly applicable when building SaaS monetization funnels for startup clients.",
+      "forTeam": "Run the paywall evaluation skill on your client's SaaS subscription architecture.",
+      "published": "2026-12-25",
+      "buzz": "1.1k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/adaptyteam/paywall-expert"
+        }
+      ]
+    },
+    {
+      "id": "google-stitch-offers-free-mcp-server-and-agent-skills",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Google Stitch offers free MCP server and agent skills",
+      "summary": "A technical breakdown of Google Stitch confirms its free MCP server integration and sixteen official agent skills designed for automated interface prototyping.",
+      "why": "Expands our toolkit for connecting AI coding assistants directly to design and prototyping workflows.",
+      "forTeam": "Test the Google Stitch MCP server integration in your local development environment.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mahamadaliyevbotirjon184/google-stitch-is-free-has-an-mcp-server-and-16-official-agent-skills-here-is-what-i-could-verify-5d1d20ec0e8b?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "claude-code-creator-shares-daily-workflow-tips",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Claude Code creator shares daily workflow tips",
+      "summary": "Boris Cherny published a practical collection of workflow patterns and command strategies for maximizing productivity with Claude Code.",
+      "why": "Improves daily coding agent efficiency for our developers building SaaS MVPs.",
+      "forTeam": "Adopt recommended prompt shorthand patterns from the guide in your terminal sessions.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "uxplanet.org",
+          "url": "https://uxplanet.org/claude-codes-creator-just-shared-how-he-actually-uses-it-3893cb4d74c0?source=rss----819cc2aaeee0---4"
+        }
+      ]
+    },
+    {
+      "id": "vercel-releases-skills-cli-for-the-open-agent-ecosystem",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel releases skills CLI for the open agent ecosystem",
+      "summary": "The new skills CLI allows developers to discover and install reusable agent instructions across Claude Code, Cursor, Codex, and other coding environments via npx.",
+      "why": "Streamlines standardizing coding agent guidelines across our development team.",
+      "forTeam": "Run `npx skills add` to install shared coding guidelines for your current repository.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ]
+    },
+    {
+      "id": "agentic-awesome-skills-library-launches-with-3-900-items",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Agentic Awesome Skills library launches with 3,900+ items",
+      "summary": "A massive open-source collection of SKILL.md files provides repeatable workflows for coding agents across Claude Code and Cursor.",
+      "why": "Offers pre-built automation recipes for repetitive front-end engineering tasks.",
+      "forTeam": "Browse the skill repository to find specialized refactoring scripts for React components.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        }
+      ]
+    },
+    {
+      "id": "designcode-open-sources-agent-skills-for-builders-and-design",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "DesignCode open-sources agent skills for builders and designers",
+      "summary": "MengTo released open-source SKILL.md files specifically tailored for designers and builders using Claude Code and Cursor to construct landing pages and interactive prototypes.",
+      "why": "Bridges the gap between high-level UI design files and functional front-end code generation.",
+      "forTeam": "Feed a DesignCode skill file to your coding agent to scaffold a landing page from a UI wireframe.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/MengTo/Skills"
+        }
+      ]
+    },
+    {
+      "id": "plainreq-provides-local-git-native-http-client-for-vs-code-a",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "PlainReq provides local Git-native HTTP client for VS Code and Cursor",
+      "summary": "PlainReq is a local, Git-native .http API client built specifically for developers working inside VS Code and Cursor environments.",
+      "why": "Simplifies API testing and mock payload management directly within our primary code editors without external desktop apps.",
+      "forTeam": "Install PlainReq to manage API request collections inside your current Cursor workspace.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "producthunt.com",
+          "url": "https://www.producthunt.com/products/plainreq"
+        }
+      ]
+    },
+    {
+      "id": "exploring-how-ai-tools-change-creative-cognition",
+      "section": "trends",
+      "team": "design",
+      "featured": false,
+      "title": "Exploring how AI tools change creative cognition",
+      "summary": "An analytical piece in UX Collective explores the shifting cognitive conditions under which creative ideas emerge when tools begin thinking alongside the creator.",
+      "why": "Encourages critical reflection on how our design team balances human intuition with generative output.",
+      "forTeam": "Schedule a brief team chat on how AI brainstorming tools alter early-stage wireframing.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/what-happens-when-our-tools-start-thinking-with-us-f18eefa17e6c?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-forking-compilers-to-build-domain-specific-languag",
+      "section": "trends",
+      "team": "dev",
+      "featured": false,
+      "title": "AI agents forking compilers to build domain-specific languages",
+      "summary": "Industry observations note that autonomous agents are beginning to fork compiler codebases like Rust to construct optimized languages for inter-agent communication.",
+      "why": "Signals long-term shifts in how machine-readable protocol layers will interact with human-designed web architectures.",
+      "forTeam": "Keep an eye on emergent machine-to-machine protocol standards when designing API gateways.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "sidebar.io",
+          "url": "https://sidebar.io/out/50275?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "steve-jobs-archive-releases-curated-speeches-and-corresponde",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Steve Jobs archive releases curated speeches and correspondence",
+      "summary": "The Make Something Wonderful collection compiles speeches, emails, and photographs detailing Steve Jobs' approach to product design and creative leadership at Apple and Pixar.",
+      "why": "Provides timeless perspective on product craftsmanship and user-centric simplicity.",
+      "forTeam": "Read a selection from the archive during your morning coffee to inspire product framing.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "sidebar.io",
+          "url": "https://sidebar.io/out/50277?ref=rss"
+        }
+      ]
+    },
+    {
+      "id": "dribbble-design-guide-focuses-on-ai-agent-interactions-in-he",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Dribbble design guide focuses on AI agent interactions in HealthTech",
+      "summary": "A recent design study highlights UX patterns for conversational and autonomous AI agent interfaces within healthcare applications.",
+      "why": "Directly applicable to our UI/UX work for health and fitness client platforms.",
+      "forTeam": "Review healthtech agent interaction patterns when designing patient notification flows.",
+      "published": "2026-12-24",
+      "sources": [
+        {
+          "name": "dribbble.com",
+          "url": "https://dribbble.com/stories/2026/12/24/how-to-design-for-ai-agent-interactions-in-healthtech"
+        }
+      ]
+    },
+    {
+      "id": "mitnc-1-0-license-introduces-permissive-terms-with-specific-",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "MITNC-1.0 license introduces permissive terms with specific restrictions",
+      "summary": "A newly published open-source license provides MIT-style permissive terms for all developers and organizations except specific AI labs.",
+      "why": "Highlights emerging legal and licensing trends within the open-source community regarding AI training data ingestion.",
+      "forTeam": "Check your project dependency licenses for compliance with updated repository terms.",
+      "published": "2026-12-24",
+      "buzz": "24k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/the-shop/mitnc"
+        }
+      ]
+    },
+    {
+      "id": "edgeever-offers-ai-native-note-taking-alternative-with-mcp-s",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "EdgeEver offers AI-native note-taking alternative with MCP support",
+      "summary": "EdgeEver is an open-source, AI-native note-taking application featuring instant sync, whiteboards, diagrams, and built-in MCP connectors deployable on Cloudflare.",
+      "why": "Demonstrates full-stack TypeScript architecture and MCP integration patterns for modular web apps.",
+      "forTeam": "Inspect the EdgeEver repository for examples of clean client-side MCP state handling.",
+      "published": "2026-12-25",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/tianma-if/edgeever"
+        }
+      ]
+    },
+    {
+      "id": "madify-releases-lightweight-rust-based-web-browser-for-windo",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Madify releases lightweight Rust-based web browser for Windows",
+      "summary": "Madify is a 1MB web browser written in Rust featuring built-in ad blocking, encrypted DNS, custom themes, and self-closing private tabs.",
+      "why": "Showcases high-performance native desktop UI engineering in Rust.",
+      "forTeam": "Review the browser's theme switching implementation for ideas on zero-dependency UI styling.",
+      "published": "2026-12-23",
+      "buzz": "561 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/madriztra/Madify"
+        }
+      ]
+    },
+    {
+      "id": "community-discusses-coding-assistant-capability-boundaries",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "Community discusses coding assistant capability boundaries",
+      "summary": "Recent developer discussions highlight model updates and usage boundaries when employing coding assistants for complex compositional tasks.",
+      "why": "Reminds the team to maintain rigorous code review standards regardless of assistant capabilities.",
+      "forTeam": "Run automated test suites on all agent-generated pull requests.",
+      "published": "2026-12-25",
+      "buzz": "430 points on Hacker News",
+      "sources": [
+        {
+          "name": "github.com",
+          "url": "https://github.com/openai/codex/issues/70477"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (183 comments)",
+          "url": "https://news.ycombinator.com/item?id=51042083"
+        },
+        {
+          "name": "Also covered by Hacker News",
+          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+        }
+      ]
+    },
+    {
+      "id": "developer-community-discusses-unexpected-account-locks-and-a",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "Developer community discusses unexpected account locks and API billing",
+      "summary": "A widely discussed developer report highlights friction regarding automated billing charges and platform account suspensions on major AI labs.",
+      "why": "Reinforces the importance of monitoring API usage limits and maintaining redundant provider fallbacks for client projects.",
+      "forTeam": "Set up billing alerts on all active LLM API accounts used in production pipelines.",
+      "published": "2026-12-25",
+      "buzz": "92 points on Hacker News",
+      "sources": [
+        {
+          "name": "rockdesk.io",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Discussion on Hacker News (31 comments)",
+          "url": "https://news.ycombinator.com/item?id=51043481"
+        }
+      ]
+    },
+    {
+      "id": "why-ai-tool-training-fails-to-drive-long-term-team-adoption",
+      "section": "learning",
+      "team": "design",
+      "featured": false,
+      "title": "Why AI tool training fails to drive long-term team adoption",
+      "summary": "An analysis of workplace AI training workshops reveals that initial high enthusiasm often drops off within weeks unless ongoing workflow integration is actively managed.",
+      "why": "Informs how we introduce new design tools and prototyping software to our internal teams and client stakeholders.",
+      "forTeam": "Pair tool workshops with mandatory weekly project applications to ensure lasting adoption.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/everyone-came-to-the-ai-training-nobody-came-back-1954824ace88?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "automate-routine-development-tasks-with-jetbrains-copilot-cr",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Automate routine development tasks with JetBrains Copilot cron triggers",
+      "summary": "The latest GitHub Copilot update for JetBrains introduces cron scheduling options for automations, inline chat handoffs, and MCP elicitation support.",
+      "why": "Automating recurring code quality checks saves manual overhead during sprint cycles.",
+      "forTeam": "Configure a scheduled background task in your JetBrains IDE to run automated dependency audits by 10:00 AM.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "GitHub changelog",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-skills-cli",
+      "name": "Skills CLI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "CLI tool to discover and install reusable agent instructions across Claude Code, Cursor, and Codex repositories.",
+      "for": "Developers wanting standardized coding agent guidelines.",
+      "url": "https://github.com/vercel-labs/skills"
+    },
+    {
+      "id": "tool-designcode-agent-skills",
+      "name": "DesignCode Agent Skills",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "Open-source SKILL.md files for building landing pages and UI components with coding agents.",
+      "for": "Designers and developers bridging wireframes to functional code.",
+      "url": "https://github.com/MengTo/Skills"
+    },
+    {
+      "id": "tool-plainreq",
+      "name": "PlainReq",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Local Git-native .http API client built directly for VS Code and Cursor workspaces.",
+      "for": "Developers testing API endpoints without leaving the editor.",
+      "url": "https://www.producthunt.com/products/plainreq"
+    },
+    {
+      "id": "tool-edgeever",
+      "name": "EdgeEver",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "AI-native note-taking and workspace app with whiteboards, diagrams, and MCP support.",
+      "for": "Builders looking for modular TypeScript and Cloudflare architectures.",
+      "url": "https://github.com/tianma-if/edgeever"
+    }
+  ]
+}

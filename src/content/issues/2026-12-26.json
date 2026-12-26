@@ -1,0 +1,504 @@
+{
+  "number": 31,
+  "date": "2026-12-26",
+  "headline": "Onlook visual code editor and Gemini DemoLab skills lead today",
+  "dontMiss": [
+    "Test Onlook locally to visually style React and front-end markup directly inside code.",
+    "Audit mobile product page sizing and scale imagery against Baymard's benchmark data.",
+    "Install Gemini DemoLab skills to inject frontend and craft instructions into agent prompts."
+  ],
+  "brief": [
+    {
+      "story": "onlook-pairs-visual-styling-with-direct-source-code-manipula",
+      "title": "Onlook brings visual AI editing directly to real production code.",
+      "text": "The open-source, local-first editor allows designers and engineers to visually build, style, and edit frontend code."
+    },
+    {
+      "story": "google-demolab-compiles-creative-and-frontend-skills-for-age",
+      "title": "Google releases Gemini DemoLab agent skills for frontend work.",
+      "text": "The repository supplies lightweight agent skills for design direction and experimental frontend workflows without prompt bloat."
+    },
+    {
+      "story": "baymard-benchmark-highlights-persistent-flaws-in-product-pag",
+      "title": "Baymard finds over half of mobile product pages rate mediocre or worse.",
+      "text": "The 2026 UX benchmark identifies recurring flaws in sizing options, scale photos, and detail presentation on ecommerce pages."
+    },
+    {
+      "story": "t3-code-enables-mobile-management-for-desktop-agent-runs",
+      "title": "T3 Code launches cross-device control plane for coding agents.",
+      "text": "The tool runs agent sessions on desktop while allowing approvals and status tracking over iOS, Android, and web interfaces."
+    },
+    {
+      "story": "reverse-api-engineer-generates-typed-api-clients-from-live-b",
+      "title": "Reverse API Engineer extracts typed clients from active sites.",
+      "text": "The utility observes browser network traffic or uses autonomous agents to produce typed API clients for internal endpoints."
+    }
+  ],
+  "stories": [
+    {
+      "id": "onlook-pairs-visual-styling-with-direct-source-code-manipula",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Onlook pairs visual styling with direct source code manipulation",
+      "summary": "Onlook is an open-source, local-first editor built for visual engineers and product teams. It allows users to visually inspect, design, and edit application interfaces while directly generating and modifying real code using AI assistance.",
+      "why": "Bridging the gap between Figma mockups and React code reduces iteration cycles on high-touch UI polish.",
+      "forTeam": "Designers and frontend developers can run the desktop app on current client UI prototypes to adjust layouts directly in code.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/onlook-dev/onlook"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/onlook-dev/onlook"
+        }
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max-skill-introduces-design-intelligence-for-agent",
+      "section": "development",
+      "team": "both",
+      "featured": true,
+      "title": "UI UX Pro Max Skill introduces design intelligence for agents",
+      "summary": "The repository packages an AI skill designed to provide structured UI/UX intelligence across multiple web and mobile platforms. It standardizes design directives and interface principles for autonomous coding agents.",
+      "why": "Autonomous agents often fail at visual hierarchy and consistent spacing unless fed explicit interface guardrails.",
+      "forTeam": "Developers configuring coding agent runtimes can import this skill to tighten automatic component generation.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab"
+        }
+      ]
+    },
+    {
+      "id": "baymard-benchmark-highlights-persistent-flaws-in-product-pag",
+      "section": "inspiration",
+      "team": "design",
+      "featured": true,
+      "title": "Baymard benchmark highlights persistent flaws in product pages",
+      "summary": "Baymard's 2026 benchmark rates 52 percent of desktop and 62 percent of mobile product detail pages as mediocre or poor. Key trouble areas identified include unclear sizing references, lacking scale photography, and poor visual breakdowns.",
+      "why": "Client ecommerce and consumer applications lose checkout conversion when product detail hierarchy is poorly structured.",
+      "forTeam": "Designers auditing client storefronts should verify that mobile layouts include clear scale comparison imagery and prominent size selectors.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/product-page-ux-9-fixes-from-baymards-2026-benchmark-0b488481c025?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on medium.muz.li",
+          "url": "https://medium.muz.li/product-page-ux-9-fixes-from-baymards-2026-benchmark-0b488481c025?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "google-demolab-compiles-creative-and-frontend-skills-for-age",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Google DemoLab compiles creative and frontend skills for agents",
+      "summary": "The Gemini team released DemoLab, an open repository of experimental and frontend agent skills. These modular skills supply coding agents with design direction, workflow guidance, and craft standards on demand without permanently bloating system prompts.",
+      "why": "Injecting design rules conditionally keeps context windows lean while maintaining component fidelity.",
+      "forTeam": "Developers using AI coding harnesses can review and integrate these craft skills into their project-level agent instructions.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/google-gemini/demolab"
+        }
+      ]
+    },
+    {
+      "id": "addy-osmani-packages-production-engineering-workflows-for-co",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Addy Osmani packages production engineering workflows for coding agents",
+      "summary": "The repository packages standardized engineering best practices into skills that guide coding agents systematically through define, plan, build, verify, review, and ship stages. The rules ensure models execute test checks and quality gates consistently.",
+      "why": "Structured lifecycle stages stop agents from hallucinating passing builds or skipping validation steps during refactors.",
+      "forTeam": "Developers should embed these stage definitions into their local agent setups to enforce verification before shipping commits.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: open-gsd/gsd-core",
+          "url": "https://github.com/open-gsd/gsd-core"
+        },
+        {
+          "name": "GitHub trending: awslabs/aidlc-workflows",
+          "url": "https://github.com/awslabs/aidlc-workflows"
+        }
+      ]
+    },
+    {
+      "id": "t3-code-enables-mobile-management-for-desktop-agent-runs",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "T3 Code enables mobile management for desktop agent runs",
+      "summary": "T3 Code is an open-source control plane that runs coding agents on a local machine while exposing a unified interface across desktop, iOS, Android, and web. It enables developers to start an agent thread on a desktop workstation and approve execution steps remotely from a phone.",
+      "why": "Engineers working across long builds can supervise agent actions and confirm tool execution without sitting at a workstation.",
+      "forTeam": "Developers running long autonomous tasks can install the mobile client to review terminal steps and approvals on the go.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/pingdotgg/t3code"
+        }
+      ]
+    },
+    {
+      "id": "reverse-api-engineer-generates-typed-api-clients-from-live-b",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Reverse API Engineer generates typed API clients from live browsing",
+      "summary": "Reverse API Engineer monitors browser activity—driven either manually or via autonomous agents—to map the actual HTTP endpoints a site uses. It converts those recorded payloads into clean, typed clients compatible with Cursor, Claude Code, and Codex.",
+      "why": "Building integrations for legacy platforms or undocumented client web portals often stalls without structured schemas.",
+      "forTeam": "Developers can capture live network sessions on target web dashboards to rapidly generate TypeScript API definitions.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        }
+      ]
+    },
+    {
+      "id": "talktofit-releases-680-open-3d-exercise-models-for-web-and-m",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "TalkToFit releases 680 open 3D exercise models for web and mobile",
+      "summary": "The open-source repository provides 680 three-dimensional exercise animations mapped onto male and female figures. The asset package includes lightweight players designed for the web, iPhone, and Android platforms.",
+      "why": "Fitness and health client projects require lightweight, performant 3D assets that run smoothly in native mobile views and mobile browsers.",
+      "forTeam": "Mobile and frontend engineers working on wellness or fitness apps can test the provided web and mobile canvas players.",
+      "published": "2026-12-24",
+      "buzz": "675 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cihataykas/talktofit-3d-exercises"
+        }
+      ]
+    },
+    {
+      "id": "wasmshake-introduces-tree-shaking-for-webassembly-bundles",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Wasmshake introduces tree-shaking for WebAssembly bundles",
+      "summary": "Wasmshake is a zero-dependency WebAssembly tree-shaker written in Odin with accompanying post-AST TypeScript plugins for bundlers including Vite, Rollup, Rolldown, and esbuild. It strips unused binary routines to reduce client delivery weight.",
+      "why": "Heavy WebAssembly binaries penalize initial page load and mobile core web vitals on client web applications.",
+      "forTeam": "Frontend engineers bundling Wasm modules in Vite or esbuild can benchmark bundle reductions using the plugin.",
+      "published": "2026-12-24",
+      "buzz": "424 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/sudo-kw/wasmshake"
+        }
+      ]
+    },
+    {
+      "id": "webxtract-packs-html-field-extraction-into-a-99kb-model",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Webxtract packs HTML field extraction into a 99KB model",
+      "summary": "Webxtract is a lightweight 99KB machine learning parser designed to identify and extract structured data fields from raw HTML markup. Written in JavaScript, it runs client-side or in lightweight node environments without bulky scraper dependencies.",
+      "why": "Client automation and content migration tools benefit from tiny parsing scripts that execute fast in browser contexts.",
+      "forTeam": "Developers building web scraping or onboarding ingestion scripts can evaluate this 99KB module against heavy headless setups.",
+      "published": "2026-12-25",
+      "buzz": "921 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/taehnkim/webxtract"
+        }
+      ]
+    },
+    {
+      "id": "managing-ai-memory-through-visible-user-deletion-controls",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Managing AI memory through visible user deletion controls",
+      "summary": "An analysis of AI personalization argues that persistent memory features create severe UX friction when outdated facts, guessed preferences, or unintended entries guide system responses. The recommendation focuses on providing explicit, user-facing delete controls for memory tokens.",
+      "why": "Personalized conversational interfaces in SaaS products degrade trust quickly if users cannot view and remove stored assumptions.",
+      "forTeam": "Designers framing AI settings dashboards should add direct visibility into stored user traits with one-click deletion triggers.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/your-ai-remembers-the-wrong-things-give-memory-a-delete-button-f873a320f0b6?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "physical-switch-labeling-reveals-interface-clarity-issues",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Physical switch labeling reveals interface clarity issues",
+      "summary": "A review of appliance switches explores why binary labels such as I and O remain ambiguous for general audiences. The article notes that users frequently require supplemental instructions when abstract symbols replace explicit visual feedback or descriptive words.",
+      "why": "Digital toggle controls and settings switches suffer similar confusion when icon states fail to communicate active versus inactive modes clearly.",
+      "forTeam": "Designers should verify that system switch components provide clear state text rather than relying on ambiguous icons alone.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-or-o-why-is-a-simple-switch-still-confusing-19b68aae249d?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "techniques-for-rapid-wcag-color-contrast-palette-verificatio",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Techniques for rapid WCAG color contrast palette verification",
+      "summary": "A guide on accessibility workflows details how to check WCAG compliance and build readable color ramps in seconds using browser-based testing tools. It stresses that designing for display aesthetics must be backed by systematic contrast validation.",
+      "why": "Accessibility compliance is a baseline requirement for enterprise FinTech, public sector, and EdTech client projects.",
+      "forTeam": "Designers should test their base and neutral UI palette ramps across all light and dark mode tokens for WCAG AA conformance.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@amnamughal9800/how-to-check-wcag-color-contrast-and-build-accessible-ui-palettes-in-seconds-free-browser-754ae9a2266b?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "designing-app-store-screenshots-that-withstand-thumbnail-cro",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing App Store screenshots that withstand thumbnail cropping",
+      "summary": "A breakdown of twelve App Store screenshot concepts demonstrates how to format key messaging within 1320 × 2868 px panels while preserving readability during thumbnail reductions. Each format is mapped against the pixel budget required for legible type.",
+      "why": "Client mobile application installs depend heavily on whether value propositions and feature highlights remain legible in app search results.",
+      "forTeam": "Designers preparing iOS submission collateral should test headline placement against cropped thumbnail preview scales.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@keymakertechnologies/12-app-store-screenshot-ideas-that-survive-a-thumbnail-crop-0da981655bf9?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "apple-s-human-interface-guidelines-shift-toward-modern-displ",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Apple's Human Interface Guidelines shift toward modern display materials",
+      "summary": "A retrospective examining Apple's interface guidelines traces the path from early skeuomorphic glossy buttons to Liquid Glass and modern hardware adaptations. It reviews how the documentation provides foundational guidance for mobile designers navigating modern iOS components.",
+      "why": "Tracking system-level interface updates ensures client native iOS applications feel native and polished rather than dated.",
+      "forTeam": "Product designers should review modern Apple HIG specifications when designing navigation bars and translucent layer depths.",
+      "published": "2026-12-25",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/from-glossy-buttons-to-liquid-glass-2ea4569e587d?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "studio-fnt-crafts-daechung-park-identity-with-geometric-moti",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Studio FNT crafts Daechung Park identity with geometric motifs",
+      "summary": "Seoul-based studio fnt developed the brand identity for Daechung Park, playing on a tiger homonym combined with stepped geometric patterns and digitized calligraphy. The visual system blends cultural wordplay with rigid structural layouts.",
+      "why": "Creative brand systems that balance rigid geometry with expressive type provide strong reference points for identity projects.",
+      "forTeam": "Designers working on consumer brand identities can study the system's balance of stepped modular forms with custom calligraphy.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/daechung-park-brand-identity-studio-fnt-seoul/"
+        }
+      ]
+    },
+    {
+      "id": "auge-design-delivers-bold-foil-identity-for-burgez-chain",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Auge Design delivers bold foil identity for Burgez chain",
+      "summary": "Design studio Auge Design updated the brand system for Milan smash burger chain Burgez, centering the visual identity around gold foil wrappers, a heavy custom wordmark, and crisp typographic hierarchy across retail packaging.",
+      "why": "High-contrast packaging materials and heavy typographic hierarchies demonstrate how simple physical textures elevate retail brands.",
+      "forTeam": "Designers delivering FMCG packaging should evaluate high-impact wordmark treatments paired with metallic tactile finishes.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/burgez-gold-foil-brand-identity-auge-design/"
+        }
+      ]
+    },
+    {
+      "id": "order-designs-work-co-retrospective-book-using-bold-typograp",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Order designs Work & Co retrospective book using bold typography",
+      "summary": "Design agency Order published an 800-page anniversary monograph documenting twelve years of Work & Co's digital product history. The physical layout pairs large-scale Helvetica Neue display type with IBM Plex Mono for credits against a red cover.",
+      "why": "Study of high-density typography and archival editorial layouts aids in refining complex client design systems and case studies.",
+      "forTeam": "Designers documenting extensive portfolio systems can inspect the pairing of neutral sans display headers with dense monospace data blocks.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/work-co-book-design-order-marks-twelve-years/"
+        }
+      ]
+    },
+    {
+      "id": "ai-safety-pace-quitting-grows-among-research-labs",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "AI safety pace-quitting grows among research labs",
+      "summary": "Researchers across major AI labs are increasingly choosing to pace-quit over concerns that model capability advancements are outpacing safety protocols. The trend is driving heightened debate around external regulatory frameworks.",
+      "why": "Shifts in AI lab staff and governance affect model release schedules, safety guardrails, and enterprise feature roadmaps.",
+      "forTeam": "The team should maintain vendor diversification across model providers to insulate client projects from abrupt policy or staff changes.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ]
+    },
+    {
+      "id": "avoid-ai-writing-skill-cleans-repetitive-machine-phrasing",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Avoid AI Writing skill cleans repetitive machine phrasing",
+      "summary": "Avoid AI Writing is an agent skill that scans and edits written content to eliminate predictable AI phrasing and structural cliches. The tool runs in both detect-only and edit-in-place modes and supports custom voice profiles across Claude Code, Codex, and Hermes.",
+      "why": "Automated copy generation in client UX onboarding and documentation often sounds robotic without dedicated stylistic linting.",
+      "forTeam": "Both designers and developers writing automated documentation or copy can run this skill to audit interface microcopy.",
+      "published": "2026-12-26",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/conorbronsdon/avoid-ai-writing"
+        }
+      ]
+    },
+    {
+      "id": "slopsans-highlights-generative-text-cliches-in-real-time",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "SlopSans highlights generative text cliches in real time",
+      "summary": "SlopSans is an experimental OpenType font that automatically underlines common AI jargon and phrasing cliches as users type. It functions locally within the browser via standard font glyph substitution features.",
+      "why": "Catching generic AI patterns at the typographic level offers an instant visual check for marketing and interface copy.",
+      "forTeam": "Run the browser-based demo today and type out a piece of onboarding microcopy to see which automated buzzwords get flagged.",
+      "published": "2026-12-24",
+      "buzz": "645 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/context-dot-dev/slopsans"
+        }
+      ]
+    },
+    {
+      "id": "webflow-alternatives-assessed-by-pricing-and-export-constrai",
+      "section": "trends",
+      "team": "design",
+      "featured": false,
+      "title": "Webflow alternatives assessed by pricing and export constraints",
+      "summary": "A 2027 comparative review outlines six website builders acting as alternatives to Webflow, analyzing current pricing tiers and source code export limitations across platforms.",
+      "why": "Agency clients frequently request platform recommendations that allow clean code export without ongoing platform lock-in.",
+      "forTeam": "Designers delivering marketing sites should check export rules to advise clients requiring fully self-hosted static code.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RZWc2dHZ3M1ZILXo4OUpKTjlTTUNBX2NJOWVJd1ExNm42OElBXzkzdzVRTTU2TXlwaVZ2d2diUXhBQldrV3VuMlBVOTlkQVlBSjlMUFpYWQ?oc=5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-onlook",
+      "name": "Onlook",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "An open-source, local-first editor allowing visual design and styling directly on real application code using AI.",
+      "for": "Designers and developers who want to polish React components visually without leaving the codebase.",
+      "url": "https://github.com/onlook-dev/onlook"
+    },
+    {
+      "id": "tool-reverse-api-engineer",
+      "name": "Reverse API Engineer",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Inspects live browser network sessions and translates observed site endpoints into clean, typed API clients.",
+      "for": "Frontend and full-stack developers integrating third-party dashboards or missing client endpoints.",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "id": "tool-t3-code",
+      "name": "T3 Code",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "An open-source control plane for coding agents providing unified desktop, mobile, and web interfaces for approvals.",
+      "for": "Developers orchestrating long-running terminal coding agents across desktop and mobile devices.",
+      "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "id": "tool-avoid-ai-writing",
+      "name": "Avoid AI Writing",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A portable agent skill that detects and rewrites formulaic machine writing patterns using custom voice profiles.",
+      "for": "Anyone generating client documentation, interface microcopy, or release notes with AI agents.",
+      "url": "https://github.com/conorbronsdon/avoid-ai-writing"
+    },
+    {
+      "id": "tool-slopsans",
+      "name": "SlopSans",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 7,
+      "text": "An OpenType font that flags and underlines known generative text cliches as text is typed into the browser.",
+      "for": "Designers and copywriters wanting a quick visual check against robotic text patterns in interface copy.",
+      "url": "https://github.com/context-dot-dev/slopsans"
+    }
+  ]
+}

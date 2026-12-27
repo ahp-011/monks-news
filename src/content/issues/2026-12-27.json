@@ -1,0 +1,525 @@
+{
+  "number": 32,
+  "date": "2026-12-27",
+  "headline": "Open-source generative UI and new AI coding workflows shift front-end builds",
+  "dontMiss": [
+    "Test your app designs with 5 people using a single Figma prototype and a basic note sheet today.",
+    "Inspect modifier order in your Compose layouts to debug subtle visual discrepancies.",
+    "Evaluate whether your AI search patterns in current SaaS projects need a direct search fallback."
+  ],
+  "brief": [
+    {
+      "story": "openui-establishes-an-open-standard-for-generative-ui-across",
+      "title": "OpenUI provides a full-stack, framework-agnostic Generative UI standard.",
+      "text": "It features a streaming-first language with native runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose."
+    },
+    {
+      "story": "a2ui-open-source-framework-lets-agents-stream-layout-data-to",
+      "title": "A2UI framework streams dynamic user interfaces directly from agents.",
+      "text": "Apps can render the layout data using native components across multiple frontend frameworks."
+    },
+    {
+      "story": "running-fast-usability-tests-with-five-users-uncovers-critic",
+      "title": "Simple usability testing requires minimal overhead.",
+      "text": "A Figma prototype, three core tasks, and a simple note sheet are enough to catch major user confusions."
+    },
+    {
+      "story": "managing-rule-over-compliance-and-guardrail-friction-in-adva",
+      "title": "Claude Opus 5.6 offers high intelligence but strict guardrails.",
+      "text": "Teams must regularly clean out self-made rules to prevent over-compliance from slowing down productivity."
+    },
+    {
+      "story": "ai-user-testing-tools-simulate-target-users-operating-real-w",
+      "title": "AI user testing tools have expanded significantly by late 2026.",
+      "text": "Synthesized users can now operate real products directly inside actual browsers for early UX feedback."
+    }
+  ],
+  "stories": [
+    {
+      "id": "openui-establishes-an-open-standard-for-generative-ui-across",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "OpenUI establishes an open standard for generative UI across web and mobile frameworks",
+      "summary": "OpenUI is a framework-agnostic Generative UI framework built around a compact, streaming-first language. It powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, enabling dynamic interface rendering.",
+      "why": "It gives developers a structured way to handle streaming generative UI components across multiple client platforms without getting locked into a single ecosystem.",
+      "forTeam": "Integrate the OpenUI runtimes into your upcoming React or mobile prototypes to test streaming component rendering.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: a2ui-project/a2ui",
+          "url": "https://github.com/a2ui-project/a2ui"
+        }
+      ]
+    },
+    {
+      "id": "a2ui-open-source-framework-lets-agents-stream-layout-data-to",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "A2UI open-source framework lets agents stream layout data to native components",
+      "summary": "A2UI is an open-source generative UI framework complete with a protocol optimized for streaming dynamic user interfaces at low latency. It renders native components in React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose.",
+      "why": "Streaming layout definitions directly from backend agents to native UI components reduces round-trip times and simplifies dynamic feature delivery.",
+      "forTeam": "Review the A2UI protocol spec to see how your team can stream layout objects into cross-platform mobile apps.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/a2ui-project/a2ui"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: thesysdev/openui",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ]
+    },
+    {
+      "id": "running-fast-usability-tests-with-five-users-uncovers-critic",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Running fast usability tests with five users uncovers critical interface friction",
+      "summary": "A basic usability test involving a Figma prototype, three defined tasks, and a simple note sheet is sufficient to pinpoint elements that confuse users during product interaction.",
+      "why": "Quick, iterative testing prevents design teams from spending weeks polishing flows that contain fundamental structural misunderstandings.",
+      "forTeam": "Schedule a 3-person hallway test this week using your current Figma prototype to validate main user tasks.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@sumagodm/test-your-app-design-with-5-people-in-one-afternoon-a-usability-test-for-beginners-04a2a871eabe?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on medium.com",
+          "url": "https://medium.com/@sumagodm/test-your-app-design-with-5-people-in-one-afternoon-a-usability-test-for-beginners-04a2a871eabe?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "tanstack-table-provides-headless-data-grid-architecture-for-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "TanStack Table provides headless data grid architecture for TypeScript and JavaScript",
+      "summary": "TanStack Table serves as a headless UI library for building powerful tables and datagrids across React, Vue, Solid, Svelte, and other frontend frameworks.",
+      "why": "Headless UI libraries separate data logic and accessibility from styling, allowing developers to build custom data tables matching exact design requirements.",
+      "forTeam": "Use TanStack Table for complex SaaS data grids where custom styling and high-performance rendering are required.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/TanStack/table"
+        }
+      ]
+    },
+    {
+      "id": "modifier-order-in-jetpack-compose-alters-visual-layout-rende",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Modifier order in Jetpack Compose alters visual layout rendering",
+      "summary": "Applying the same modifiers in different sequences within Jetpack Compose can produce entirely different visual outcomes due to how constraints and sizing are chained.",
+      "why": "Subtle bugs in mobile interfaces often stem from misplaced padding, background, or offset modifiers in Compose layouts.",
+      "forTeam": "Audit your team's current Compose codebase to ensure layout modifiers follow consistent ordering standards.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@ramadan123sayed/modifier-order-in-compose-why-the-same-modifiers-look-different-07bf50f74642?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "chart-js-delivers-flexible-html5-charting-for-designers-and-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Chart.js delivers flexible HTML5 charting for designers and developers",
+      "summary": "Chart.js provides simple yet flexible JavaScript charting using native HTML5 canvas elements, supporting responsive designs and extensive customization options.",
+      "why": "Analytics dashboards for FinTech and SaaS clients require fast, lightweight charts that integrate seamlessly into existing front-end stacks.",
+      "forTeam": "Implement Chart.js version 4 components for fast, responsive data visualizations in client web applications.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/chartjs/Chart.js"
+        }
+      ]
+    },
+    {
+      "id": "arman-vpn-client-provides-unofficial-cross-platform-firefox-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Arman VPN client provides unofficial cross-platform Firefox integration",
+      "summary": "Arman VPN client offers an independent project supporting Android, Windows, macOS, and Linux, connecting with Mozilla accounts for secure browsing workflows.",
+      "why": "Developers testing region-specific web applications need reliable cross-platform proxy tools integrated directly into their local browser setups.",
+      "forTeam": "Test local web builds against various geo-restrictions using independent client configurations.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/armanlife/arman-vpn-client"
+        }
+      ]
+    },
+    {
+      "id": "ai-user-testing-tools-simulate-target-users-operating-real-w",
+      "section": "development",
+      "team": "design",
+      "featured": false,
+      "title": "AI user testing tools simulate target users operating real web products",
+      "summary": "By late 2026, AI user testing applications have evolved beyond early demos to synthesize user behavior, allowing automated agents to interact with real interfaces inside a live browser.",
+      "why": "Automated usability checks can surface glaring layout and flow issues before human participants enter formal testing cycles.",
+      "forTeam": "Explore AI browser agents to run automated regression checks on user interaction flows.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/2026-ai-user-testing-tools-review-f1405a107ceb?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "choosing-between-toggles-checkboxes-and-radio-buttons-depend",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Choosing between toggles, checkboxes, and radio buttons depends on instant application",
+      "summary": "Design patterns for binary choices depend on whether settings apply instantly, when radio groups outperform multi-select controls, and how to label states clearly.",
+      "why": "Correct control selection prevents user hesitation and reduces form submission errors across SaaS dashboards and settings panels.",
+      "forTeam": "Review settings forms in current web app designs to verify that instant toggles are not mistaken for form checkboxes.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/codex/toggle-checkbox-or-radio-button-how-to-pick-the-right-control-d8f945cbded9?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "comparing-minimalism-and-bento-grid-layouts-for-conversion-r",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Comparing minimalism and Bento grid layouts for conversion rates",
+      "summary": "Layout strategy impacts user engagement; minimalism emphasizes negative space and focus, whereas Bento grids organize diverse content chunks into structured modular cards.",
+      "why": "Landing pages and dashboard homescreens require layout paradigms that communicate value propositions quickly without visual clutter.",
+      "forTeam": "Evaluate client landing page wireframes to test whether Bento grid structures improve information hierarchy over pure minimalism.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "robertoprado1.medium.com",
+          "url": "https://robertoprado1.medium.com/minimalism-vs-bento-grid-which-layout-actually-converts-better-ae0f0232e56d?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "animating-micro-interactions-in-rive-for-engaging-loading-st",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Animating micro-interactions in Rive for engaging loading states",
+      "summary": "Combining AI-assisted asset generation with precise vector rigging in Rive enables designers to build lightweight, expressive animations for loading screens.",
+      "why": "Delightful micro-interactions improve perceived performance and keep users engaged during data fetching delays in web and mobile apps.",
+      "forTeam": "Prototype a lightweight loading animation in Rive to replace static spinners in client applications.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/how-i-animated-a-sleepy-little-bird-from-japan-in-rive-4dfa6eda8d4a?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "edge-cases-in-authentication-state-handling-during-user-jour",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Edge cases in authentication state handling during user journey flows",
+      "summary": "Research into transactional email links reveals friction points where users clicking unsubscribe or verification links encounter unexpected login walls or missing session states.",
+      "why": "Broken authentication redirects frustrate users and degrade trust in transactional communication channels.",
+      "forTeam": "Audit all email notification links in your products to ensure they route authenticated users correctly.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-logged-out-of-netflix-the-link-in-my-email-didnt-notice-c5cf0826a02f?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "silent-speech-interface-hardware-explores-zero-sound-text-an",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Silent speech interface hardware explores zero-sound text and command input",
+      "summary": "Emerging hardware concepts translate silent lip movements into text, AI prompts, and computer commands without requiring audible speech.",
+      "why": "New input modalities will eventually influence how interaction designers approach hands-free and voice-alternative accessibility features.",
+      "forTeam": "Consider silent command paradigms when mapping out future multimodal interface requirements.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/these-headphones-can-hear-words-you-never-actually-say-456f35eb6c85?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-flexible-user-flows-for-when-customers-deviate-fro",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing flexible user flows for when customers deviate from plans",
+      "summary": "Examining user behavior in goal-oriented applications like meal planners shows that strict rigid designs cause churn when users fall off plan; systems must accommodate recovery gracefully.",
+      "why": "SaaS and health apps designed exclusively for ideal usage paths fail when real-world human habits intervene.",
+      "forTeam": "Design graceful recovery states in your onboarding and tracking flows for users who miss scheduled actions.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/designing-for-the-day-you-go-off-plan-a2bdcf3e00a5?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "ecal-and-artcenter-typographic-atlas-showcases-student-font-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "ECAL and ArtCenter typographic atlas showcases student font specimens",
+      "summary": "An exhibition featuring over 360 student typefaces turns editorial design into a physical specimen map, exploring experimental typography and grid structures.",
+      "why": "Fresh typographic explorations offer inspiration for brand identity projects that need to break away from generic geometric sans-serif defaults.",
+      "forTeam": "Browse experimental specimen layouts when developing custom brand typography systems.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/editorial-design-ecal-and-artcenters-typographic-atlas/"
+        }
+      ]
+    },
+    {
+      "id": "racing-inspired-brand-identity-for-tunel-studio-uses-dark-mo",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Racing-inspired brand identity for Tunel Studio uses dark mode and vivid accents",
+      "summary": "Studio.raw developed a visual identity for Tunel Studio incorporating racing cues, road-sign iconography, and dark-mode layouts contrasted with vivid green.",
+      "why": "Strong thematic branding helps emerging digital studios establish market trust and distinct visual recognition quickly.",
+      "forTeam": "Explore high-contrast dark mode palettes and industrial iconography for tech client rebrands.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/raws-racing-inspired-brand-identity-tunel-studio/"
+        }
+      ]
+    },
+    {
+      "id": "motion-design-campaign-blends-raw-track-performance-with-3d-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Motion design campaign blends raw track performance with 3D visual assets",
+      "summary": "Motion campaigns utilizing high-end 3D rendering combine speed cues, kinetic typography, and dynamic camera movements to market high-performance products.",
+      "why": "Advanced motion design elevates digital product launches and promotional video content for high-end clients.",
+      "forTeam": "Incorporate 3D motion elements into brand reveal presentations for product landing pages.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/ford-mustang-gtd-motion-design-manvsmachine/"
+        }
+      ]
+    },
+    {
+      "id": "cowboy-space-corp-visual-identity-features-custom-spur-emble",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Cowboy Space Corp visual identity features custom spur emblems and desert palettes",
+      "summary": "Brand identity work for commercial space ventures can move beyond generic corporate space tropes by utilizing custom heritage emblems and bold typography.",
+      "why": "Breaking category conventions helps modern startups stand out in crowded tech and space sectors.",
+      "forTeam": "Challenge standard tech-industry visual tropes when pitching brand concepts to early-stage clients.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/cowboy-space-corp-visual-identity-smith-diction/"
+        }
+      ]
+    },
+    {
+      "id": "practical-guide-to-defining-ai-evaluation-metrics-for-produc",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Practical guide to defining AI evaluation metrics for product features",
+      "summary": "Evaluating AI outputs requires structured test cases to ensure crucial clauses and details are not omitted from automated summaries and generated content.",
+      "why": "Without rigorous AI evals, production applications risk shipping silent failures in text summarization and automated data extraction.",
+      "forTeam": "Define at least three deterministic test prompts for any LLM feature before shipping it to production.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/dont-grade-ai-on-how-good-it-sounds-6606cfb965a1?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "balancing-conversational-ai-interfaces-with-direct-search-fa",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Balancing conversational AI interfaces with direct search fallbacks in SaaS",
+      "summary": "Early AI-first interfaces that replaced traditional search with conversational chat often increased task completion times, leading power users to request direct search access back.",
+      "why": "Forcing users into open-ended conversations for simple retrieval tasks degrades user experience in productivity software.",
+      "forTeam": "Ensure your AI-driven SaaS features include direct search and navigation shortcuts alongside chat interfaces.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/we-almost-made-search-worse-by-making-it-smarter-e28d9c6c85a5?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "managing-rule-over-compliance-and-guardrail-friction-in-adva",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Managing rule over-compliance and guardrail friction in advanced coding models",
+      "summary": "Frontier models like Claude Opus 5.6 can become overly paranoid about rules and guardrails, requiring developers to periodically clean out self-made guidelines to maintain velocity.",
+      "why": "Excessive model safety constraints slow down development workflows and reduce the output quality of AI coding agents.",
+      "forTeam": "Review and prune local prompt rules and configuration files in your coding agent workspace to clear unnecessary friction.",
+      "published": "2026-12-26",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ]
+    },
+    {
+      "id": "omniroute-provides-free-ai-gateway-with-smart-routing-and-fa",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "OmniRoute provides free AI gateway with smart routing and fallback support",
+      "summary": "OmniRoute acts as an open-source AI gateway offering access to hundreds of models with quota-aware fallbacks, token compression, and OpenAI-compatible endpoints.",
+      "why": "Centralized AI gateways simplify API management and reduce token costs during heavy development and testing cycles.",
+      "forTeam": "Test OmniRoute as a fallback proxy for your internal coding agent harnesses and LLM scripts.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cheaper-inference/OmniRoute"
+        }
+      ]
+    },
+    {
+      "id": "litellm-gateway-provides-unified-access-and-cost-tracking-fo",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "LiteLLM gateway provides unified access and cost tracking for 100+ LLM APIs",
+      "summary": "LiteLLM offers an open-source AI gateway with a Rust core and Python SDK, supporting load balancing, guardrails, and cost tracking across multiple model providers.",
+      "why": "Production SaaS applications integrating multiple LLMs require robust rate-limiting, logging, and failover mechanisms.",
+      "forTeam": "Deploy LiteLLM proxy in your multi-tenant backends to handle provider fallbacks securely.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/BerriAI/litellm"
+        }
+      ]
+    },
+    {
+      "id": "lemo-opuscar-provides-code-based-film-style-toolboxes-for-cl",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Lemo-Opuscar provides code-based film style toolboxes for Claude Code",
+      "summary": "A toolkit featuring pre-defined film styles implemented entirely in code allows coding agents to generate motion and visual sequences programmatically.",
+      "why": "Programmatic generation workflows demonstrate how coding agents can produce complex visual outputs without traditional video editing software.",
+      "forTeam": "Experiment with code-based style prompts in your creative coding sandbox projects.",
+      "published": "2026-12-27",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-openui",
+      "name": "OpenUI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Open standard for generative UI with streaming runtimes across web and mobile frameworks.",
+      "for": "Front-end developers building streaming AI chat and dynamic UI components.",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "id": "tool-a2ui",
+      "name": "A2UI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Generative UI framework optimized for streaming dynamic layouts into native components.",
+      "for": "Mobile and web developers shipping agent-driven interface experiences.",
+      "url": "https://github.com/a2ui-project/a2ui"
+    },
+    {
+      "id": "tool-tanstack-table",
+      "name": "TanStack Table",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 10,
+      "text": "Headless UI library for building powerful data grids and tables in TypeScript frameworks.",
+      "for": "Front-end developers building complex enterprise SaaS data tables.",
+      "url": "https://github.com/TanStack/table"
+    },
+    {
+      "id": "tool-litellm",
+      "name": "LiteLLM",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Open-source AI gateway with cost tracking, load balancing, and guardrails for 100+ LLMs.",
+      "for": "Backend developers integrating multiple LLM providers into SaaS platforms.",
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    {
+      "id": "tool-omniroute",
+      "name": "OmniRoute",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Open-source AI gateway featuring smart routing, quota-aware fallback, and encrypted keys.",
+      "for": "Developers looking to optimize token usage and proxy AI coding tools.",
+      "url": "https://github.com/cheaper-inference/OmniRoute"
+    }
+  ]
+}

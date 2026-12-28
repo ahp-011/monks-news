@@ -1,0 +1,560 @@
+{
+  "number": 33,
+  "date": "2026-12-28",
+  "headline": "Meta opens Astryx design system and HeyGen releases HyperFrames video editor",
+  "dontMiss": [
+    "Test Meta's new open-source React 19 design system, Astryx, with your current client project components.",
+    "Evaluate your desktop app sizes to see if bundling Chromium runtimes is inflating your app bundles past 500 MB.",
+    "Check your front-end repository dependencies and update async state management libraries like TanStack Query."
+  ],
+  "brief": [
+    {
+      "story": "meta-releases-astryx-an-open-source-design-system-built-for-",
+      "title": "Meta open sources the Astryx design system built for React 19 and agent workflows.",
+      "text": "Meta released Astryx, a customizable React 19 design system built for developers and coding agents."
+    },
+    {
+      "story": "heygen-launches-hyperframes-an-open-source-ai-video-editor-b",
+      "title": "HeyGen introduces HyperFrames, an open-source AI video editor for developers.",
+      "text": "HyperFrames lets agents and developers write HTML and render MP4 files directly."
+    },
+    {
+      "story": "lody-provides-a-unified-local-first-workspace-for-multi-agen",
+      "title": "Lody brings parallel Git worktrees and multi-agent workspaces to desktop and mobile.",
+      "text": "Lody provides a local-first sync workspace for running Claude Code and Codex agents across devices."
+    },
+    {
+      "story": "tanstack-query-simplifies-protocol-agnostic-async-state-mana",
+      "title": "TanStack Query remains the standard for server-state management in web apps.",
+      "text": "The protocol-agnostic library simplifies caching, fetching, and synchronizing server state in React and Vue."
+    },
+    {
+      "story": "the-hidden-risks-of-delegating-ux-research-synthesis-entirel",
+      "title": "UX researchers warn against delegating user research synthesis entirely to AI tools.",
+      "text": "AI-generated summaries can conceal the underlying complexity and evidence of user research data."
+    }
+  ],
+  "stories": [
+    {
+      "id": "meta-releases-astryx-an-open-source-design-system-built-for-",
+      "section": "development",
+      "team": "both",
+      "featured": true,
+      "title": "Meta releases Astryx, an open-source design system built for React 19 and agents",
+      "summary": "Meta open sourced Astryx, a customizable design system built on React 19 and StyleX. It is explicitly designed for human developers and coding agents working side by side.",
+      "why": "It gives our front-end developers and UI designers a production-ready system optimized for modern AI coding tools.",
+      "forTeam": "Clone the Astryx repository and test its component sandbox against an active client dashboard build.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/meta/astryx"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: The Design System Documentation AI Actually Needs (and Humans…",
+          "url": "https://medium.com/@emadaldean.hs/the-design-system-documentation-ai-actually-needs-and-humans-secretly-wanted-too-9c0b9c509371?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "heygen-launches-hyperframes-an-open-source-ai-video-editor-b",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "HeyGen launches HyperFrames, an open-source AI video editor built for agents",
+      "summary": "HeyGen released HyperFrames, an open-source AI video editor that lets developers and agents write HTML and render MP4 video output.",
+      "why": "It enables programmatic video generation and editing pipelines for client applications using simple web code.",
+      "forTeam": "Review the HyperFrames quickstart guide and test rendering a short promotional video via its HTML API.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: 0x0funky/agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        }
+      ]
+    },
+    {
+      "id": "lody-provides-a-unified-local-first-workspace-for-multi-agen",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Lody provides a unified local-first workspace for multi-agent coding sessions",
+      "summary": "Lody is an open-source workspace for running coding agents like Claude Code and Codex across desktop and mobile devices with parallel Git worktrees.",
+      "why": "It streamlines running multiple AI coding agents concurrently without git conflicts or session loss.",
+      "forTeam": "Install Lody and set up a shared worktree for your next multi-file feature implementation.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/LodyAI/Lody"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: WorldFlowAI/everything-claude-code",
+          "url": "https://github.com/WorldFlowAI/everything-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "tanstack-query-simplifies-protocol-agnostic-async-state-mana",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "TanStack Query simplifies protocol-agnostic async state management",
+      "summary": "TanStack Query provides robust asynchronous state management and server-state utilities for React, Solid, Svelte, and Vue applications.",
+      "why": "Efficient caching and synchronization are critical for responsive SaaS dashboards and multi-tenant portals.",
+      "forTeam": "Audit your API data fetching hooks to ensure proper caching strategies are applied using TanStack Query.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/TanStack/query"
+        }
+      ]
+    },
+    {
+      "id": "playwright-provides-a-unified-automation-framework-for-web-t",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Playwright provides a unified automation framework for web testing and agents",
+      "summary": "Microsoft's Playwright allows cross-browser testing across Chromium, Firefox, and WebKit with a single API, doubling as an automation tool for AI agents.",
+      "why": "It is the industry standard for end-to-end testing and browser automation workflows in web applications.",
+      "forTeam": "Write a quick Playwright automation script to verify critical user flows in your current web app.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/microsoft/playwright"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: context-dot-dev/blood-browser: A headless browser written from…",
+          "url": "https://github.com/context-dot-dev/blood-browser"
+        }
+      ]
+    },
+    {
+      "id": "lusor-brings-real-cloud-hosted-mobile-app-deployments-to-cod",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Lusor brings real cloud-hosted mobile app deployments to coding agents",
+      "summary": "Lusor allows developers to deploy and drive real iOS and Android apps in the cloud from coding agents like Claude or Cursor.",
+      "why": "It lets mobile developers test real app behaviors directly through automated agent workflows.",
+      "forTeam": "Explore the Lusor SDK to connect your cross-platform mobile app testing pipeline.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/lusor-ai/lusor"
+        }
+      ]
+    },
+    {
+      "id": "lodash-receives-sovereign-tech-agency-support-for-stability-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Lodash receives Sovereign Tech Agency support for stability and security",
+      "summary": "Lodash has received backing from the Sovereign Tech Agency, transitioning to feature-complete maturity to ensure long-term stability and security.",
+      "why": "It guarantees that the utility library our codebases rely on remains maintained and secure.",
+      "forTeam": "Check your package dependencies to ensure your projects use up-to-date utility library releases.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/lodash/lodash"
+        }
+      ]
+    },
+    {
+      "id": "electerm-offers-cross-platform-terminal-ssh-and-sftp-client-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Electerm offers cross-platform terminal, SSH, and SFTP client capabilities",
+      "summary": "Electerm is a free and open-source terminal client supporting SSH, SFTP, RDP, and VNC across Linux, Mac, Windows, and mobile platforms.",
+      "why": "It provides a unified interface for developers managing remote servers and deployment environments.",
+      "forTeam": "Test Electerm as a lightweight client for managing remote staging servers.",
+      "published": "2026-12-28",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/electerm/electerm"
+        }
+      ]
+    },
+    {
+      "id": "ui-selection-matrix-helps-match-visual-design-styles-with-pr",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "UI Selection Matrix helps match visual design styles with product usability",
+      "summary": "A new design breakdown examines how to choose the right interface design style without compromising core product usability.",
+      "why": "It helps our product designers defend clean, functional UX decisions against purely decorative trends.",
+      "forTeam": "Review your current dashboard wireframes against the UI selection matrix criteria.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "robertoprado1.medium.com",
+          "url": "https://robertoprado1.medium.com/ui-selection-matrix-how-to-choose-the-right-design-style-without-compromising-usability-8b5d5bf3ad4e?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "eduspark-foundation-ux-case-study-highlights-modern-educatio",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "EduSpark Foundation UX case study highlights modern educational platform design",
+      "summary": "A detailed UX/UI case study outlines the design process and structural breakdown for the EduSpark Foundation platform.",
+      "why": "It offers practical layout and navigation patterns applicable to our EdTech client projects.",
+      "forTeam": "Examine the EduSpark case study for ideas on structuring complex course navigation flows.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@hinda.said23/ux-ui-case-study-eduspark-foundation-dbf94ed06c93?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "combining-codex-and-figma-speeds-up-social-fitness-app-proto",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Combining Codex and Figma speeds up social fitness app prototyping",
+      "summary": "A designer shares a workflow for using AI coding assistants alongside Figma to design 'Together', a social fitness prototype for mobile platforms.",
+      "why": "It demonstrates how pairing design tools with AI code generation accelerates the transition from concept to prototype.",
+      "forTeam": "Try using an AI code generator to turn a static Figma mobile screen into a responsive prototype component.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@j.jeyakarvaiz/from-the-spark-of-an-idea-to-a-complete-app-design-with-codex-7a95e51555b0?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "structuring-design-system-documentation-so-ai-tools-and-huma",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Structuring design system documentation so AI tools and humans can use it",
+      "summary": "Design documentation must evolve beyond visual previews to explain when and why specific components should be used, serving both new hires and AI agents.",
+      "why": "Clear component rules prevent inconsistent UI implementations across agency design and development teams.",
+      "forTeam": "Add explicit usage guidelines and edge-case criteria to your team's most frequently used Figma components.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@emadaldean.hs/the-design-system-documentation-ai-actually-needs-and-humans-secretly-wanted-too-9c0b9c509371?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: meta/astryx",
+          "url": "https://github.com/meta/astryx"
+        }
+      ]
+    },
+    {
+      "id": "a-practical-checklist-for-validating-ui-components-before-ha",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "A practical checklist for validating UI components before handoff",
+      "summary": "Polished component previews often hide critical usability states like empty states, loading indicators, and keyboard navigation behavior.",
+      "why": "Thorough component checklists prevent common bugs and rework during front-end implementation.",
+      "forTeam": "Add empty states and keyboard accessibility checks to your team's standard design handoff checklist.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@hellonumanajmal/a-practical-checklist-for-choosing-ui-components-that-are-ready-to-ship-d9b1b20d9826?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "the-hidden-risks-of-delegating-ux-research-synthesis-entirel",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "The hidden risks of delegating UX research synthesis entirely to AI",
+      "summary": "Relying strictly on AI-generated research summaries can smooth over conflicting user feedback and conceal vital evidence from product teams.",
+      "why": "Product decisions must be grounded in direct user evidence rather than polished but misleading AI abstractions.",
+      "forTeam": "Review raw user interview transcripts alongside AI summaries on your next research project.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "moving-from-feature-factory-roadmaps-to-outcome-driven-produ",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Moving from feature-factory roadmaps to outcome-driven product commitments",
+      "summary": "Shipping every item on a product roadmap often leaves core business metrics flat unless teams focus on measurable user outcomes.",
+      "why": "It reminds us to tie client design features directly to quantifiable business and user goals.",
+      "forTeam": "Audit your current client roadmap to ensure every planned feature has a defined success metric.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-shipping-every-feature-on-your-roadmap-still-leaves-metrics-flat-f086d2f39adb?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "investigating-why-lightweight-desktop-utility-apps-consume-h",
+      "section": "design-ux",
+      "team": "dev",
+      "featured": false,
+      "title": "Investigating why lightweight desktop utility apps consume hundreds of megabytes",
+      "summary": "An analysis of desktop app bloat reveals that many modern utilities bundle entire independent copies of web browser runtimes.",
+      "why": "It highlights the importance of keeping desktop and web app bundles lean for performance.",
+      "forTeam": "Check the bundle size and resource footprint of your recent desktop and Electron builds.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/why-mac-apps-are-so-big-15685ee27c57?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "testing-a-single-screen-across-24-design-systems-reveals-wha",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Testing a single screen across 24 design systems reveals what AI cannot decide",
+      "summary": "Rendering the same interface across multiple design systems shows how design choices shape brand feel in ways automated tools cannot replicate.",
+      "why": "It reinforces the irreplaceable value of human aesthetic judgment in product design.",
+      "forTeam": "Experiment with altering token values on a core screen to see how layout tone shifts.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@asuma.codes/one-screen-24-looks-what-actually-makes-an-interface-feel-designed-b18736187d95?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "empathy-alone-is-insufficient-design-advice-without-active-l",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Empathy alone is insufficient design advice without active listening",
+      "summary": "Telling designers to 'put themselves in the user's shoes' can become an empty cliché that bypasses rigorous user research and listening.",
+      "why": "True product usability comes from direct observation and listening rather than assumptions.",
+      "forTeam": "Schedule a direct user interview session this week to validate your latest UX assumptions.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/put-yourself-in-the-users-shoes-is-incomplete-advice-9c2a923c9b2c?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "daniel-lindh-reshapes-glass-perfume-bottles-for-dsection-edi",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Daniel Lindh reshapes glass perfume bottles for Dsection editorial design",
+      "summary": "Daniel Lindh’s editorial design series for Dsection Magazine reimagines real glass perfume bottles in collaboration with a glassblower.",
+      "why": "It provides striking visual inspiration for high-end editorial layouts and brand campaigns.",
+      "forTeam": "Explore the Dsection editorial layout for ideas on unconventional typography pairing.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/editorial-design-daniel-lindhs-dali-fragrance-dsection/"
+        }
+      ]
+    },
+    {
+      "id": "hey-studio-shapes-artfad-awards-identity-around-tactile-pape",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Hey Studio shapes ArtFad Awards identity around tactile paper and stamps",
+      "summary": "Hey Studio created the ArtFad Awards campaign identity in Barcelona using a yearly letter A constructed from physical stamps, ribbons, and cut paper.",
+      "why": "It demonstrates how tactile physical elements can anchor a dynamic digital brand identity.",
+      "forTeam": "Incorporate tactile mixed-media elements into your next branding concept presentation.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/artfad-awards-campaign-identity-hey-studio/"
+        }
+      ]
+    },
+    {
+      "id": "regular-practice-builds-spin-brand-identity-around-flexible-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Regular Practice builds Spin brand identity around flexible typographic widgets",
+      "summary": "Regular Practice designed London's Spin brand identity using Bubble Up typographic widgets, a flexible digital tool, and a sharp social voice.",
+      "why": "It showcases how dynamic typographic tools can form the backbone of a modern agency brand.",
+      "forTeam": "Test creating variable typography layouts for your next client brand identity project.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/spin-brand-identity-regular-practice-london/"
+        }
+      ]
+    },
+    {
+      "id": "google-tool-splits-flat-images-into-editable-layers-and-vect",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Google tool splits flat images into editable layers and vectors in seconds",
+      "summary": "A new Google tool allows creators to split flat pictures into editable vector layers and remove backgrounds instantly.",
+      "why": "It speeds up asset preparation for web and UI design workflows by eliminating tedious manual cutout work.",
+      "forTeam": "Test the background removal and layer-splitting tool on raster assets for your next web build.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/i-stopped-opening-photoshop-just-to-fix-one-image-googles-new-tool-does-it-in-seconds-7b01df0a29a3?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "exploring-vibe-coding-and-the-urgency-of-building-ideas-in-a",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Exploring vibe coding and the urgency of building ideas in a single evening",
+      "summary": "An essay reflects on how AI-assisted coding lets developers prototype complete applications across iPhone and browser environments in one evening.",
+      "why": "It highlights how rapidly we can validate client concepts using AI generation tools.",
+      "forTeam": "Set aside one evening this week to prototype a speculative client feature using an AI coding agent.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@post.jumble/overnight-vibe-coding-and-the-urgency-to-create-c41cbdb45914?source=rss------vibe_coding-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: vibe coding: Dalla sera alla mattina: il vibe coding e l’urgenza di creare",
+          "url": "https://medium.com/@post.jumble/dalla-sera-alla-mattina-il-vibe-coding-e-lurgenza-di-creare-e1dee54343db?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "armin-ronacher-reviews-the-current-state-and-future-needs-of",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Armin Ronacher reviews the current state and future needs of agentic engineering",
+      "summary": "An end-of-year review examines agentic engineering progress and highlights the importance of experienced developers guiding automated workflows.",
+      "why": "It offers perspective on integrating AI coding agents safely into software development pipelines.",
+      "forTeam": "Read the review to benchmark how your team manages AI-assisted code generation.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        }
+      ]
+    },
+    {
+      "id": "coding-agents-change-developer-tolerance-for-technical-debt",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Coding agents change developer tolerance for technical debt",
+      "summary": "Developers note that relying on coding agents significantly lowers their tolerance for accumulating technical debt, altering traditional development trade-offs.",
+      "why": "Clean, modular codebases make AI coding agents vastly more effective at implementing changes.",
+      "forTeam": "Refactor a messy module in your current project before letting an AI agent touch it.",
+      "published": "2026-12-27",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-astryx",
+      "name": "Astryx",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Open-source React 19 design system built for developers and coding agents.",
+      "for": "Front-end developers building scalable SaaS interfaces.",
+      "url": "https://github.com/meta/astryx"
+    },
+    {
+      "id": "tool-hyperframes",
+      "name": "HyperFrames",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Open-source AI video editor that renders MP4s from HTML via agents.",
+      "for": "Developers building automated video generation workflows.",
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "tool-lody",
+      "name": "Lody",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Local-first multi-agent workspace with parallel Git worktrees.",
+      "for": "Developers orchestrating multiple AI coding agents.",
+      "url": "https://github.com/LodyAI/Lody"
+    },
+    {
+      "id": "tool-playwright",
+      "name": "Playwright",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 10,
+      "text": "Cross-browser web testing and automation framework for scripts and agents.",
+      "for": "Developers and QA engineers automating web workflows.",
+      "url": "https://github.com/microsoft/playwright"
+    },
+    {
+      "id": "tool-google-nano-banana-3",
+      "name": "Google Nano Banana 3",
+      "kind": "ai",
+      "team": "design",
+      "rating": 8,
+      "text": "Splits flat images into editable vector layers and cuts out backgrounds.",
+      "for": "UI designers prepping raster assets for web and app mockups.",
+      "url": "https://medium.muz.li/i-stopped-opening-photoshop-just-to-fix-one-image-googles-new-tool-does-it-in-seconds-7b01df0a29a3?source=rss----5969bf7021a3---4"
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "number": 34,
+  "date": "2026-12-29",
+  "headline": "OpenAI Adds Live iOS Previews to Codex Cloud for Fast Prototyping",
+  "dontMiss": [
+    "Test your responsive Figma layouts across desktop, tablet, and mobile views using fluid container rules.",
+    "Inspect the React Native and Expo interface architecture inside the open-source Beancount mobile app.",
+    "Audit your Claude Code automation hooks using the Everything Claude Code configuration repository."
+  ],
+  "brief": [
+    {
+      "story": "openai-launches-iphone-and-ipad-previews-in-codex-cloud",
+      "title": "OpenAI brings live mobile app previews to Codex Cloud.",
+      "text": "Developers and designers can now preview iPhone and iPad applications directly in ChatGPT without local Xcode setup."
+    },
+    {
+      "story": "testing-figma-mcp-and-code-connect-reliability-with-coding-a",
+      "title": "Figma MCP and Code Connect pipelines face production edge cases.",
+      "text": "Real-world design-to-code agent integrations frequently encounter component mapping breakdowns that require manual token alignment."
+    },
+    {
+      "story": "beancount-launches-cross-platform-mobile-client-built-with-r",
+      "title": "Beancount ships a cross-platform React Native client.",
+      "text": "The open-source finance tool released a mobile app built on Expo that reads plain-text ledgers directly."
+    },
+    {
+      "story": "structuring-admin-dashboards-for-high-data-legibility",
+      "title": "Admin dashboard design requires strict data hierarchy.",
+      "text": "New checklist guidance details practical card, table, and dark-mode layout choices that improve enterprise readability."
+    },
+    {
+      "story": "anthropic-hackathon-winner-publishes-production-claude-code-",
+      "title": "Production agent configs open-sourced for Claude Code.",
+      "text": "A comprehensive collection of community-tested skills, rules, and MCP setups has been released on GitHub."
+    }
+  ],
+  "stories": [
+    {
+      "id": "openai-launches-iphone-and-ipad-previews-in-codex-cloud",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "OpenAI launches iPhone and iPad previews in Codex Cloud",
+      "summary": "OpenAI has introduced live iPhone and iPad app previews within Codex Cloud, enabling users to prototype mobile software in ChatGPT without preliminary Xcode configuration. Installing builds onto physical hardware still requires a connected Mac running Xcode.",
+      "why": "This feature reduces the friction of presenting live interactive mobile flows to clients during early discovery phases.",
+      "forTeam": "Try prompting an initial mobile prototype in ChatGPT to validate layout proportions before scaffolding native repositories.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261228/p20#a261228p20"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on techmeme.com",
+          "url": "https://www.techmeme.com/261228/p20#a261228p20"
+        }
+      ]
+    },
+    {
+      "id": "testing-figma-mcp-and-code-connect-reliability-with-coding-a",
+      "section": "experiment",
+      "team": "both",
+      "featured": true,
+      "title": "Testing Figma MCP and Code Connect reliability with coding agents",
+      "summary": "Recent production teardowns show that AI agent pipelines connecting Figma MCP and Code Connect encounter unexpected breaks when parsing complex component states. Real-world workflows require structured handoff protocols to prevent missing overrides.",
+      "why": "Designers and developers share handoff pipelines that directly affect sprint velocity and design system integrity.",
+      "forTeam": "Run a 30-minute test bridging a single Figma design component to code using Code Connect to isolate schema mismatches.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@danialshirali16/figma-mcp-code-connect-and-ai-agents-what-actually-breaks-in-practice-446fe21a06fd?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: WorldFlowAI/everything-claude-code",
+          "url": "https://github.com/WorldFlowAI/everything-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "beancount-launches-cross-platform-mobile-client-built-with-r",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Beancount launches cross-platform mobile client built with React Native and Expo",
+      "summary": "Beancount.io has introduced a double-entry accounting application for iOS and Android built entirely on React Native and Expo. The client interfaces with plain-text bean files, command-line interfaces, and autonomous agent workflows.",
+      "why": "The project serves as a real-world architectural reference for building offline-first, file-backed mobile interfaces in React Native.",
+      "forTeam": "Examine the repository's Expo navigation patterns and plain-text file synchronization logic for client projects.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/bex-co/beancount-io"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/bex-co/beancount-io"
+        }
+      ]
+    },
+    {
+      "id": "key-ui-and-ux-shifts-to-prioritize-for-upcoming-interface-pr",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Key UI and UX shifts to prioritize for upcoming interface projects",
+      "summary": "An analysis of interface trends outlines seven meaningful design shifts worth adopting while filtering out short-term speculative hype. The review recommends a structured 90-day plan focusing on durable interface principles.",
+      "why": "Clear separation between durable interaction patterns and cosmetic trends keeps client deliverables resilient.",
+      "forTeam": "Review current dashboard wireframes against the seven prioritized usability criteria.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mohsinabro.writes/ux-ui-design-trends-for-2027-what-actually-changed-and-what-you-can-safely-ignore-cf94343b1a3d?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: A UX Designer’s 2027 Checklist: 9 Moves That Will Matter More Than…",
+          "url": "https://medium.com/@azizuruiux/a-ux-designers-2027-checklist-9-moves-that-will-matter-more-than-new-tools-0a37e62446f4?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "managing-multi-breakpoint-layouts-within-unified-figma-canva",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Managing multi-breakpoint layouts within unified Figma canvases",
+      "summary": "A practical guide outlines streamlined techniques for simultaneously handling desktop, tablet, and mobile views in Figma. The workflow reduces repetitive adjustments across diverging responsive frames.",
+      "why": "Handoff delays often stem from fragmented breakpoint artboards that developers struggle to reconcile.",
+      "forTeam": "Unify breakpoint variants in your current screen file into connected auto-layout components.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@blackpill77777/a-simple-way-to-design-for-desktop-tablet-mobile-in-one-place-474c1c42dbbb?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "rapid-saas-website-structuring-using-modular-ui-kits",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Rapid SaaS website structuring using modular UI kits",
+      "summary": "A published workflow demonstrates how agencies and solo designers can build custom SaaS web experiences quickly using component kits without resulting in generic aesthetics. It highlights customization points for typography and spacing.",
+      "why": "Client MVP timelines demand rapid delivery without compromising bespoke visual standards.",
+      "forTeam": "Audit the team's default SaaS starter kit to ensure brand tokens can be swapped in one pass.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mdrakibulhasan.26/how-to-design-a-saas-website-in-a-weekend-using-a-ui-kit-without-looking-generic-3149a5a5703a?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "structuring-admin-dashboards-for-high-data-legibility",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Structuring admin dashboards for high data legibility",
+      "summary": "A tactical checklist provides rules for arranging statistical summary cards, analytics charts, dense tables, and dark-mode themes in administrative portals. It clarifies which visual elements to omit to preserve analytical focus.",
+      "why": "Enterprise clients rely on dashboards where clutter directly impairs user decision-making.",
+      "forTeam": "Apply the checklist to current internal portal designs to strip unnecessary decor from metric cards.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mdrakibulhasan.26/how-to-design-an-admin-dashboard-that-people-actually-read-a-practical-checklist-43aa22bd0d9c?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "nine-execution-principles-for-product-designers-in-2027",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Nine execution principles for product designers in 2027",
+      "summary": "As interface generation becomes increasingly automated, product designers must pivot their value toward critical judgment, verifiable user evidence, and system trust. The checklist provides nine concrete practices.",
+      "why": "The agency must emphasize research validation over raw visual output to maintain strategic value.",
+      "forTeam": "Incorporate explicit user evidence rationales into design review summaries this week.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@azizuruiux/a-ux-designers-2027-checklist-9-moves-that-will-matter-more-than-new-tools-0a37e62446f4?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: UX/UI Design Trends for 2027: What Actually Changed, and What You…",
+          "url": "https://medium.com/@mohsinabro.writes/ux-ui-design-trends-for-2027-what-actually-changed-and-what-you-can-safely-ignore-cf94343b1a3d?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "deconstructing-minimal-micro-interactions-in-digital-feedbac",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Deconstructing minimal micro-interactions in digital feedback loops",
+      "summary": "A case analysis explores minimal interaction paradigms by redesigning article clapping and appreciation counters. The study applies Dieter Rams' principle of doing as little design as possible to micro-actions.",
+      "why": "Refining interaction details elevates standard web and mobile applications from functional to memorable.",
+      "forTeam": "Evaluate interactive feedback states in active client web apps for unnecessary visual noise.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/a-better-medium-claps-8dd6205d2535?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "four-pillars-for-maintaining-rigor-in-user-experience-resear",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Four pillars for maintaining rigor in user experience research",
+      "summary": "A cross-industry framework details methods to generate reliable user insights while balancing commercial product trade-offs. It establishes criteria to prevent biased testing outcomes in digital product planning.",
+      "why": "Unvalidated assumptions lead to costly interface revisions during front-end implementation.",
+      "forTeam": "Adopt the four-pillar rubric when documenting discovery interviews for upcoming client sprints.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-four-pillars-of-ux-research-rigor-58db2365087a?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "rosetta-type-introduces-adapter-mono-nova-caps-and-butik",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Rosetta Type introduces Adapter Mono, Nova Caps, and Butik",
+      "summary": "Type foundry Rosetta Type has released Adapter Mono, Nova Caps, and Butik, contrasting visible ink traps with high-contrast display cuts. The releases expand typographic utility across editorial and utilitarian digital applications.",
+      "why": "Distinctive monospaced and high-contrast display typefaces strengthen tech and fintech branding deliverables.",
+      "forTeam": "Test Adapter Mono in dashboard data tables to review legibility across dense numerical layouts.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-rosetta-types-adapter-mono-nova-caps-butik/"
+        }
+      ]
+    },
+    {
+      "id": "pentagram-designs-utilitarian-identity-for-h-e-r-e-journal",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Pentagram designs utilitarian identity for H.E.R.E. Journal",
+      "summary": "Pentagram developed an editorial design system for Hudson Valley publication H.E.R.E. Journal using signage typography, cloth tape binding motifs, and Isotype infographics. The visual language balances civic clarity with editorial character.",
+      "why": "Isotype-style iconography offers inspiration for clear, information-dense client dashboard systems.",
+      "forTeam": "Study the signage-based hierarchy system for potential application in data-heavy client portals.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/inside-here-journal-editorial-design-pentagram/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Racquet Magazine: Editorial Design by Lucas Dorado",
+          "url": "https://abduzeedo.com/racquet-magazine-editorial-design-lucas-dorado/"
+        }
+      ]
+    },
+    {
+      "id": "establishing-governance-and-adoption-in-enterprise-design-sy",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Establishing governance and adoption in enterprise design systems",
+      "summary": "A design study outlines how enterprise design systems succeed through explicit governance and contribution models beyond basic component libraries. Sustainable value depends on shared testing and ownership.",
+      "why": "Our design system deliverables must include governance models to prevent client divergence after handoff.",
+      "forTeam": "Draft contribution guidelines alongside standard UI component kits for enterprise clients.",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/enterprise-design-systems-governance-adoption-and-value-fe498b4ed52f?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "canada-one-showcases-accessible-multi-app-interface-architec",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Canada One showcases accessible multi-app interface architecture",
+      "summary": "The Canada One open-source repository provides nine localized JavaScript mini-applications covering transit, weather, and municipal information. The build integrates bilingual English and Russian guides with accessibility standards.",
+      "why": "The structure demonstrates modular front-end architecture suitable for multi-utility public portals.",
+      "forTeam": "Review the accessibility tags and routing patterns used across the nine modular mini-apps.",
+      "published": "2026-12-28",
+      "buzz": "2.0k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/canaone-ca/canada-one"
+        }
+      ]
+    },
+    {
+      "id": "pi-web-delivers-browser-based-session-control-for-coding-age",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Pi Web delivers browser-based session control for coding agents",
+      "summary": "Pi Web is a local browser user interface designed for the pi coding agent. It reads local configurations, manages persistent session workspaces, handles model switching, and supports project file inspection.",
+      "why": "Provides a clean reference implementation for building browser dashboards that monitor background agent runs.",
+      "forTeam": "Inspect the local session management code to adapt state synchronization patterns into our client web apps.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/agegr/pi-web"
+        }
+      ]
+    },
+    {
+      "id": "dsh-tui-brings-lightweight-mouse-driven-terminal-interfaces-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "DSH-TUI brings lightweight mouse-driven terminal interfaces to Node",
+      "summary": "The dsh-TUI open-source plugin provides high-performance, low-overhead terminal interfaces with full mouse interaction and custom graphical elements. It installs via npm and includes offline Windows and cross-platform bundles.",
+      "why": "Interactive terminal interfaces offer fast, reliable diagnostic tooling for developer environments.",
+      "forTeam": "Test dsh-TUI to build internal CLI utilities requiring intuitive mouse-driven terminal menus.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+        }
+      ]
+    },
+    {
+      "id": "rigby2d-provides-open-source-2d-skeletal-animation-and-runti",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Rigby2D provides open-source 2D skeletal animation and runtime exports",
+      "summary": "Rigby2D is an open-source animation editor featuring layered PSD rigging, mesh animation, inverse kinematics, and physics simulations. It exports to JSON and .skel runtimes supporting JavaScript, Rust, Godot, and Unity, with built-in MCP server support.",
+      "why": "Enables the team to embed complex 2D interactive animations into web and mobile front ends without heavy video assets.",
+      "forTeam": "Evaluate the JavaScript runtime export pipeline for animated landing page interactions.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jaisurya-dev-art/rigby2d"
+        }
+      ]
+    },
+    {
+      "id": "cat-cursor-shows-native-pointer-customization-on-macos",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Cat-cursor shows native pointer customization on macOS",
+      "summary": "An open-source Swift menu-bar application replaces the standard macOS pointer with animated character figures. The codebase provides patterns for handling system mouse events and rendering custom sprite assets natively.",
+      "why": "Useful reference code for desktop interaction developers exploring native pointer manipulation in Swift.",
+      "forTeam": "Review the Swift event tap implementation if building interactive desktop prototypes.",
+      "published": "2026-12-26",
+      "buzz": "1.5k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/brocketdesign/cat-cursor"
+        }
+      ]
+    },
+    {
+      "id": "real-time-procedural-character-rendering-with-webgpu-and-typ",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Real-time procedural character rendering with WebGPU and TypeScript",
+      "summary": "The open-source 'nobody' experiment renders a procedural human avatar directly in the browser using TypeScript, WebGPU, and Web Audio without external image textures or 3D scans. Users can manipulate facial physics and age progression in real time.",
+      "why": "Demonstrates modern client-side WebGPU physics and rendering capabilities without heavy static asset bundles.",
+      "forTeam": "Examine the WebGPU shader pipelines to benchmark next-generation browser rendering techniques.",
+      "published": "2026-12-28",
+      "buzz": "590 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/EddizEge/nobody"
+        }
+      ]
+    },
+    {
+      "id": "openfactory-coordinates-multi-agent-coding-sessions-in-termi",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenFactory coordinates multi-agent coding sessions in terminal",
+      "summary": "AgentlyLabs has released OpenFactory, an open-source terminal framework that orchestrates Claude Code, Codex, and Grok under existing subscription plans. It enables one model to write code while another performs review under human supervision.",
+      "why": "Automates dual-agent verification in software engineering workflows without incurring per-token enterprise API premiums.",
+      "forTeam": "Set up a dual-agent build-and-review pipeline on an internal repo using existing Claude and Codex seats.",
+      "published": "2026-12-28",
+      "buzz": "934 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/AgentlyLabs/OpenFactory"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: WorldFlowAI/everything-claude-code",
+          "url": "https://github.com/WorldFlowAI/everything-claude-code"
+        }
+      ]
+    },
+    {
+      "id": "agent-reach-enables-full-web-and-social-data-retrieval-for-l",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Agent Reach enables full web and social data retrieval for local agents",
+      "summary": "Agent Reach is an open-source CLI tool providing agents in Claude Code, Codex, and Cursor with scraping access across platforms like Reddit, GitHub, YouTube, and X without requiring third-party API keys.",
+      "why": "Expands the research capability of our local development agents during technical discovery and data ingestion.",
+      "forTeam": "Install the Agent Reach CLI into your local Cursor environment to test unauthenticated web context retrieval.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        }
+      ]
+    },
+    {
+      "id": "mineru-parses-complex-pdfs-and-office-files-into-clean-agent",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "MinerU parses complex PDFs and Office files into clean agent markdown",
+      "summary": "The open-source MinerU engine extracts text, tables, formulas, and structural figures from complex documents and image scans. It transforms multi-format documents into clean JSON and Markdown optimized for agentic RAG pipelines.",
+      "why": "Solves data extraction issues when parsing unstructured client documentation into SaaS knowledge bases.",
+      "forTeam": "Benchmark MinerU on dense financial and technical PDFs for active EdTech and FinTech client feeds.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/opendatalab/MinerU"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-hackathon-winner-publishes-production-claude-code-",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic hackathon winner publishes production Claude Code toolkit",
+      "summary": "The Everything Claude Code repository aggregates 10 months of production agent rules, MCP connectors, skills, and execution hooks. The collection addresses token optimization, workflow boundaries, and automated command safety.",
+      "why": "Standardizing agent prompts and hooks across the team directly improves code quality and reduces token expenditure.",
+      "forTeam": "Adopt the repository's baseline project rule configurations across active client repositories.",
+      "published": "2026-12-29",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/WorldFlowAI/everything-claude-code"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: AgentlyLabs/OpenFactory: The open standard for AI factories, running…",
+          "url": "https://github.com/AgentlyLabs/OpenFactory"
+        },
+        {
+          "name": "GitHub trending: affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        }
+      ]
+    },
+    {
+      "id": "adapty-releases-paywall-expert-skill-for-claude-code-pricing",
+      "section": "tools",
+      "team": "both",
+      "featured": false,
+      "title": "Adapty releases Paywall Expert skill for Claude Code pricing models",
+      "summary": "The Paywall Expert repository introduces a Claude Code skill dedicated to monetization strategy and in-app purchase rollouts. It assists product teams in evaluating subscription architectures, paywall experiments, and rollback decisions.",
+      "why": "Helps product designers and developers model subscription flows and revenue logic during client MVP scoping.",
+      "forTeam": "Load the skill into your terminal when drafting paywall variant wireframes for consumer mobile apps.",
+      "published": "2026-12-25",
+      "buzz": "1.3k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/adaptyteam/paywall-expert"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-blood-browser",
+      "name": "Blood Browser",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A headless browser implemented in a single file combining Playwright, Puppeteer, CDP, and MCP support for automated web tasks.",
+      "for": "Developers building lightweight web scraping or visual testing scripts without heavy headless runtimes.",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    },
+    {
+      "id": "tool-agent-reach",
+      "name": "Agent Reach",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A CLI tool that allows local agents in Cursor and Claude Code to search and read social networks and web content without external API fees.",
+      "for": "Developers needing fast, zero-configuration web context retrieval inside coding agent workflows.",
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "id": "tool-pi-web",
+      "name": "Pi Web",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "A browser workspace interface for managing, resuming, and reviewing coding sessions generated by the pi local agent.",
+      "for": "Developers who prefer a visual dashboard over terminal windows to inspect agent tasks and file trees.",
+      "url": "https://github.com/agegr/pi-web"
+    },
+    {
+      "id": "tool-rigby2d",
+      "name": "Rigby2D",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "A 2D skeletal animation editor that rigs layered PSD files, applies IK and physics, and exports lightweight JSON and .skel runtimes.",
+      "for": "Designers and developers building interactive animations and motion graphics for web and mobile interfaces.",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d"
+    },
+    {
+      "id": "tool-paywall-expert",
+      "name": "Paywall Expert",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "A Claude Code skill engineered to guide monetization, paywall design, and mobile subscription business decisions.",
+      "for": "Product designers and mobile developers defining in-app purchase architectures and pricing models for startups.",
+      "url": "https://github.com/adaptyteam/paywall-expert"
+    }
+  ]
+}

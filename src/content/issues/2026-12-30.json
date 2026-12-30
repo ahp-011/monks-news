@@ -1,0 +1,576 @@
+{
+  "number": 35,
+  "date": "2026-12-30",
+  "headline": "AI-assisted design speed demands intentional UX reviews over auto-generated layouts",
+  "dontMiss": [
+    "Test current web components for missing View Transitions to make screen swaps feel native.",
+    "Audit AI-generated Figma wireframes against user flow requirements before handing off to developers.",
+    "Combine automated accessibility scanning with manual keyboard navigation checks on all active SaaS builds."
+  ],
+  "brief": [
+    {
+      "story": "using-view-transitions-to-make-static-web-sites-feel-like-na",
+      "title": "Marina Aísa highlights View Transitions as the top detail for app-like web UX.",
+      "text": "Animating elements continuously from one screen to another bridges the gap between static websites and native mobile apps."
+    },
+    {
+      "story": "craft-taste-and-the-designer-in-the-age-of-generative-ai",
+      "title": "Craft, taste, and the designer in the age of generative AI.",
+      "text": "Generative tools can produce a plausible dashboard layout with sidebars and gradients in seconds, matching junior output quality. However, this ease creates a…"
+    },
+    {
+      "story": "cinematic-scroll-websites-built-automatically-via-ai-agent-s",
+      "title": "Cinematic scroll websites built automatically via AI agent skills.",
+      "text": "MotionSites released an open-source skill for Claude Code, Codex, and Cursor that guides AI agents to build interactive cinematic web experiences that animate…"
+    },
+    {
+      "story": "speed-without-testing-is-still-a-ux-failure",
+      "title": "Speed without testing is still a UX failure.",
+      "text": "AI compresses research, ideation, and iteration cycles down to minutes. While this dramatically accelerates delivery, it also makes it faster to ship…"
+    },
+    {
+      "story": "one-of-your-most-valuable-design-skills-is-explaining-what-y",
+      "title": "One of your most valuable design skills is explaining what you rejected.",
+      "text": "Articulating why specific directions were discarded helps clients and cross-functional partners understand the constraints of the problem space. What feels…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "craft-taste-and-the-designer-in-the-age-of-generative-ai",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Craft, taste, and the designer in the age of generative AI",
+      "summary": "Generative tools can produce a plausible dashboard layout with sidebars and gradients in seconds, matching junior output quality. However, this ease creates a trap where speed replaces genuine user research and rigorous design taste. Designers must retain ownership of strategic decisions while letting AI handle baseline mockups.",
+      "why": "When plausible interfaces are free, the value shifts entirely from execution speed to original problem framing and distinct taste.",
+      "forTeam": "Designers should use AI for initial iteration variants, then spend extra time refining typography and hierarchy manually.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/make-it-by-hand-574a84e8b658?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: I redesigned NASA’s Voyager website in 24 hours with Claude Opus 5.6",
+          "url": "https://medium.com/design-bootcamp/i-redesigned-nasas-voyager-website-in-24-hours-with-claude-opus-5-6-9051e9f9e650?source=rss----48e972f5c24e---4"
+        },
+        {
+          "name": "Bootcamp: Speed Without Testing Is Still a UX Failure: AI Just Made It Faster…",
+          "url": "https://medium.com/design-bootcamp/speed-without-testing-is-still-a-ux-failure-ai-just-made-it-faster-to-fail-70e4110e30ff?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "using-view-transitions-to-make-static-web-sites-feel-like-na",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "Using View Transitions to make static web sites feel like native mobile apps",
+      "summary": "Marina Aísa highlights View Transitions as a powerful CSS addition that elevates static sites. When users switch views, elements animate continuously across screen states in position and size, providing instant spatial context.",
+      "why": "Subtle motion details bridge the gap between traditional web pages and smooth app interfaces without heavy JavaScript overhead.",
+      "forTeam": "Add CSS view transition rules to your next Next.js or Framer build to improve perceived navigation speed.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on blog.master.dev",
+          "url": "https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/"
+        }
+      ]
+    },
+    {
+      "id": "cinematic-scroll-websites-built-automatically-via-ai-agent-s",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Cinematic scroll websites built automatically via AI agent skills",
+      "summary": "MotionSites released an open-source skill for Claude Code, Codex, and Cursor that guides AI agents to build interactive cinematic web experiences that animate as the user scrolls. The package includes ten preset scroll designs and prompt templates.",
+      "why": "Automates complex interactive storytelling layouts that typically require extensive manual front-end animation work.",
+      "forTeam": "Install the cinematic scroll skill into your local coding agent to prototype scrollytelling landing pages.",
+      "published": "2026-12-25",
+      "buzz": "508 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/Motionsites-AI/cinematic-scroll"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: garycaogan/gary-hometown-3d: 江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着…",
+          "url": "https://github.com/garycaogan/gary-hometown-3d"
+        }
+      ]
+    },
+    {
+      "id": "speed-without-testing-is-still-a-ux-failure",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Speed without testing is still a UX failure",
+      "summary": "AI compresses research, ideation, and iteration cycles down to minutes. While this dramatically accelerates delivery, it also makes it faster to ship unvalidated ideas that miss user intent. Teams must guard against skipping foundational usability checks just because code or screens appeared instantly.",
+      "why": "Fast failure is only useful if validation loops are fast enough to catch structural UX mistakes early.",
+      "forTeam": "Schedule a quick remote usability check for any design generated by AI before passing it to development.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/speed-without-testing-is-still-a-ux-failure-ai-just-made-it-faster-to-fail-70e4110e30ff?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Let Claude Duet Build It. Don’t Let It Decide What.",
+          "url": "https://medium.com/design-bootcamp/let-claude-duet-build-it-dont-let-it-decide-what-6e1a13f5d431?source=rss----48e972f5c24e---4"
+        },
+        {
+          "name": "Bootcamp: Your users do not need another AI button. They need AI in the flow",
+          "url": "https://medium.com/design-bootcamp/your-users-do-not-need-another-ai-button-they-need-ai-in-the-flow-4cf8f21545bf?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "one-of-your-most-valuable-design-skills-is-explaining-what-y",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "One of your most valuable design skills is explaining what you rejected",
+      "summary": "Articulating why specific directions were discarded helps clients and cross-functional partners understand the constraints of the problem space. What feels like intuitive decision-making to a senior designer is essential context for the rest of the product team.",
+      "why": "Transparent rationale builds client trust during branding and feature exploration phases.",
+      "forTeam": "Include a short 'paths not taken' slide in your next client design review.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: We Finished the PRD Before We Talked to Users",
+          "url": "https://medium.com/design-bootcamp/we-finished-the-prd-before-we-talked-to-users-dfda17748acf?source=rss----48e972f5c24e---4"
+        },
+        {
+          "name": "Bootcamp: What is Product Strategy?",
+          "url": "https://medium.com/design-bootcamp/what-is-product-strategy-af38c5a24559?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "redesigning-the-nasa-voyager-website-around-light-speed-cons",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Redesigning the NASA Voyager website around light-speed constraints with AI",
+      "summary": "A designer utilized Claude Opus 5.6 to generate 21 variants for a concept site based on the 24-hour radio signal delay from Voyager 1. The exercise demonstrated how AI can rapidly scaffold unconventional editorial layouts while leaving information architecture and spacing choices to the human designer.",
+      "why": "Shows how generative models can support conceptual, high-concept storytelling layouts when guided by a strong core constraint.",
+      "forTeam": "Experiment with prompting an LLM for extreme layout variations based on a single physical constraint of your client's product.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/i-redesigned-nasas-voyager-website-in-24-hours-with-claude-opus-5-6-9051e9f9e650?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "UX Collective: I wrote my own AI syllabus. Here’s what the second half taught me.",
+          "url": "https://uxdesign.cc/i-wrote-my-own-ai-syllabus-heres-what-the-second-half-taught-me-a07173be3b2d?source=rss----138adf9c44c---4"
+        }
+      ]
+    },
+    {
+      "id": "analyzing-online-star-ratings-and-review-bias-in-interface-d",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Analyzing online star ratings and review bias in interface design",
+      "summary": "Examining how e-commerce ratings function reveals that averages often reflect reviewer motivation rather than uniform satisfaction. Designers structuring rating modules should surface distribution breakdowns to help users evaluate products accurately.",
+      "why": "Transparent review components improve trust in e-commerce and SaaS dashboard marketplaces.",
+      "forTeam": "Review current review widget designs to ensure score distributions are clearly visible alongside aggregate averages.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/amazons-star-rating-isn-t-an-average-it-s-a-bet-on-who-bothered-to-review-5c28a6718905?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "behavioral-friction-in-checkout-tipping-screens",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Behavioral friction in checkout tipping screens",
+      "summary": "Small changes to checkout flow layouts, such as aggressive preset tipping options, can create immediate user friction and pushback. Behavioral analysis shows that extreme defaults damage customer sentiment even if conversion metrics remain steady in the short term.",
+      "why": "Checkout UX requires careful calibration of default values to protect brand trust in FinTech and retail apps.",
+      "forTeam": "Audit mobile checkout flows to ensure default tip or upsell selections do not penalize user goodwill.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "fastcompany.com",
+          "url": "https://www.fastcompany.com/91663625/starbucks-tipping-checkout-screen-backfiring?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss"
+        }
+      ]
+    },
+    {
+      "id": "ui-ux-design-roadmap-for-developers-moving-from-wireframes-t",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "UI/UX design roadmap for developers moving from wireframes to handoff",
+      "summary": "A structured overview highlights common pitfalls where developers build functional apps that lose users within the first ten seconds due to poor information hierarchy, hidden actions, or excessive form inputs. Clear handoff practices bridge the gap between engineering logic and user expectations.",
+      "why": "Helps multidisciplinary developers maintain strong UX principles when shipping MVPs independently.",
+      "forTeam": "Run a quick ten-second usability test with a colleague on any newly coded feature interface.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@info.fulcrumtechcbe/ui-ux-design-for-developers-a-2027-roadmap-from-wireframes-to-figma-handoff-764f73b61632?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: Six steps to a design system, for a team of students",
+          "url": "https://medium.com/@6733123921/six-steps-to-a-design-system-for-a-team-of-students-860e1d1872aa?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "dark-mode-framer-templates-for-ai-product-landing-pages",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Dark-mode Framer templates for AI product landing pages",
+      "summary": "Analysis of prominent AI startup websites reveals a consistent pattern of dark backgrounds paired with glowing accents and clean typography. Utilizing specialized Framer templates allows teams to deploy high-converting marketing sites quickly.",
+      "why": "Aligns with current client expectations for cutting-edge SaaS and AI brand aesthetics.",
+      "forTeam": "Keep dark-mode pattern guidelines handy when prototyping Webflow or Framer sites for AI clients.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@framerpicks/lights-off-conversions-up-6-dark-mode-framer-templates-for-ai-products-0dd68e53add9?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: Best UI/UX Design Tools in 2027: Figma vs Framer vs Adobe XD…",
+          "url": "https://medium.com/@deepnakv566/best-ui-ux-design-tools-in-2027-figma-vs-framer-vs-adobe-xd-alternatives-e54a26190bbc?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "tactile-editorial-design-and-translucent-overlays-in-futured",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Tactile editorial design and translucent overlays in FutureDeluxe X",
+      "summary": "filthymedia brought tactile editorial design to FutureDeluxe X using colored dividers, translucent overlays, and specialized print finishes to showcase a decade of moving-image work across digital presentations.",
+      "why": "Demonstrates how mixing physical editorial techniques into digital portfolios elevates brand presentation.",
+      "forTeam": "Incorporate translucent card overlays and textured dividers in digital case study layouts.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/futuredeluxe-x-editorial-design-filthymedia/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Heartland Book Design by Mother Design",
+          "url": "https://abduzeedo.com/heartland-book-design-mother-design/"
+        },
+        {
+          "name": "Abduzeedo: Packaging Design: Cash Pony Club by Foreign Policy",
+          "url": "https://abduzeedo.com/cash-pony-packaging-design/"
+        }
+      ]
+    },
+    {
+      "id": "architectural-coffee-packaging-design-inspired-by-amsterdam-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Architectural coffee packaging design inspired by Amsterdam School brickwork",
+      "summary": "Smörgåsbord anchored LOT61's coffee packaging in architectural brickwork patterns, pairing brick-shaped bags with sensory color coding to stand out in crowded specialty retail environments.",
+      "why": "Illustrates physical branding principles that translate well into packaging design projects for FMCG clients.",
+      "forTeam": "Use structural architectural motifs as inspiration when developing physical packaging or brand pattern systems.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/lot61-architectural-coffee-packaging-design-smorgasbord/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Packaging Design: Cash Pony Club by Foreign Policy",
+          "url": "https://abduzeedo.com/cash-pony-packaging-design/"
+        }
+      ]
+    },
+    {
+      "id": "phs-rebrand-features-animated-logos-and-garden-inspired-illu",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "PHS rebrand features animated logos and garden-inspired illustrations",
+      "summary": "The PHS rebrand stood out by encouraging audiences to disconnect, utilizing flipbooks, animated vector logos, and brand illustrations that grow visually like a garden.",
+      "why": "Shows the effectiveness of organic, hand-drawn brand assets in counteracting sterile digital aesthetics.",
+      "forTeam": "Explore organic vector illustration styles when branding wellness, health, or fitness projects.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass"
+        }
+      ]
+    },
+    {
+      "id": "typography-trends-for-2027-point-toward-bespoke-blackletter-",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Typography trends for 2027 point toward bespoke blackletter and hand-built type",
+      "summary": "Design experts predict an increase in bespoke lettering, custom blackletter adaptations, and human-crafted typography as a direct counter-response to automated digital fonts.",
+      "why": "Typography choices set brand tone apart in competitive FinTech and lifestyle markets.",
+      "forTeam": "Incorporate custom or non-standard display typefaces into brand identity proposals.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "creativebloq.com",
+          "url": "https://www.creativebloq.com/features/blackletter-bespoke-and-built-by-hand-typography-trends-for-2027"
+        }
+      ]
+    },
+    {
+      "id": "consumer-studies-show-shoppers-tune-out-brands-that-feel-too",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Consumer studies show shoppers tune out brands that feel too AI-made",
+      "summary": "Recent market research indicates that audiences increasingly lean toward a human touch in branding, actively tuning out commercial touchpoints that rely on obvious AI-generated aesthetics.",
+      "why": "Agencies must balance efficiency with authentic human creative direction to maintain client brand trust.",
+      "forTeam": "Review client brand assets to ensure they retain distinct human craftsmanship rather than generic synthetic output.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ec0pha3gyOUprTjIwZXAxQ0s3MjBjTjQ2WTVVVjNYX2JnTmo5MTgwMThWdDM1eUs3TXRKUk81N0cyRGY5ZDc5SElDZ2t1NldfMXc?oc=5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Inc.com: Canva Just Confirmed What Everyone Already Knew: People Hate Stuff…",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0NnWGozZEV6dDA4b05adTBtTFh0YTJfWUNlZGZwMFNrVGd3SFJDbXVZbXFoNUlzbW5BYmFZOXJHM3IyYVZHRW80V1FUTlIyOF9HRlNzdkl2OWZWSmZzZUhxNXlQSEtnUTZhZEtCT1k1ckNCekk2c0VyR2dhb0FaeGViY0FvRVNOOFhCcG5fY3RyUncwZTdpdm5WSzVUSTZwVGRsRFJkd1BlWG4xWkpjMWs5SjRiVjVkbzNkWEVNNEEwdw?oc=5"
+        }
+      ]
+    },
+    {
+      "id": "building-native-ios-and-android-apps-with-expo-and-blood",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Building native iOS and Android apps with Expo and Blood",
+      "summary": "The blood-native framework allows developers to build cross-platform mobile apps using Expo and TypeScript with claims of significantly faster build execution compared to standard React Native workflows.",
+      "why": "Alternative cross-platform runtimes impact how mobile teams prototype and ship MVP applications.",
+      "forTeam": "Evaluate cross-platform build speeds when planning mobile app architecture for SaaS clients.",
+      "published": "2026-12-30",
+      "buzz": "596 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/erkamyaman/blood-native"
+        }
+      ]
+    },
+    {
+      "id": "where-manual-and-automated-accessibility-testing-fall-short",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Where manual and automated accessibility testing fall short",
+      "summary": "While automated tools quickly catch structural HTML errors and contrast issues, they miss nuanced keyboard navigation traps and dynamic screen reader flows. Combining automated scripts with manual accessibility walkthroughs uncovers significantly more real-world compliance issues.",
+      "why": "Essential for delivering inclusive, production-ready web platforms for enterprise and edtech clients.",
+      "forTeam": "Incorporate a manual keyboard-only navigation pass alongside your automated CI accessibility checks.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "smashingmagazine.com",
+          "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+        }
+      ]
+    },
+    {
+      "id": "andromedus-real-time-database-for-typescript",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Andromedus: Real-time database for TypeScript",
+      "summary": "Andromedus provides a real-time data persistence layer built specifically for TypeScript environments, streamlining live state synchronization in modern web applications.",
+      "why": "Simplifies backend data wiring for front-end developers building collaborative tools or live dashboards.",
+      "forTeam": "Test Andromedus in a small prototype requiring real-time multi-tenant data sync.",
+      "published": "2026-12-29",
+      "sources": [
+        {
+          "name": "producthunt.com",
+          "url": "https://www.producthunt.com/products/andromedus"
+        }
+      ]
+    },
+    {
+      "id": "openhawk-open-source-product-analytics-alternative-to-postho",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenHawk: Open-source product analytics alternative to PostHog",
+      "summary": "OpenHawk offers an open-source analytics and error-tracking alternative built on TypeScript and Cloudflare Workers, designed for straightforward self-hosting.",
+      "why": "Provides a cost-effective, self-hosted telemetry option for agency client projects requiring strict data privacy.",
+      "forTeam": "Review OpenHawk as an alternative telemetry stack for upcoming SaaS client deployments.",
+      "published": "2026-12-29",
+      "buzz": "478 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/every-app/openhawk"
+        }
+      ]
+    },
+    {
+      "id": "llada3-0-live-open-source-full-duplex-speech-to-speech-model",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "LLaDA3.0-Live: Open-source full-duplex speech-to-speech model",
+      "summary": "LLaDA3.0-Live combines a streaming audio encoder, a 7.9B mixture-of-experts Thinker backbone, and an expressive Talker decoder. It aligns perception and generation on a unified causal timeline to support real-time voice interactions.",
+      "why": "Enables open-source implementation of low-latency conversational voice interfaces for mobile apps.",
+      "forTeam": "Review the LLaDA3.0-Live repository if your client roadmap requires real-time voice agent integration.",
+      "published": "2026-12-28",
+      "buzz": "63 upvotes on Hugging Face Papers",
+      "sources": [
+        {
+          "name": "huggingface.co",
+          "url": "https://huggingface.co/papers/2612.44721"
+        }
+      ]
+    },
+    {
+      "id": "gemini-demolab-library-of-frontend-agent-skills-and-prompts",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Gemini DemoLab library of frontend agent skills and prompts",
+      "summary": "Google's Gemini team published DemoLab, a repository containing lightweight skills, prompts, and scripts designed to inject reusable craft and design direction into coding agents without bloating context windows.",
+      "why": "Equips coding agents with better design awareness and frontend guidelines during automated code generation.",
+      "forTeam": "Import DemoLab skills into your coding agent workspace to improve the quality of AI-generated UI code.",
+      "published": "2026-12-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/google-gemini/demolab"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: garrytan/gbrain",
+          "url": "https://github.com/garrytan/gbrain"
+        }
+      ]
+    },
+    {
+      "id": "freellmapi-aggregates-free-llm-providers-behind-a-single-ope",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "FreeLLMAPI aggregates free LLM providers behind a single OpenAI endpoint",
+      "summary": "An open-source aggregation tool combines dozens of free LLM providers and model endpoints behind a standard OpenAI-compatible API route with smart routing and failover capabilities for personal experimentation.",
+      "why": "Reduces prototyping costs when testing multiple models across experimental front-end applications.",
+      "forTeam": "Configure FreeLLMAPI for local sandbox environments to test multi-model fallback behaviors.",
+      "published": "2026-12-30",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/tashfeenahmed/freellmapi"
+        }
+      ]
+    },
+    {
+      "id": "vibe-coding-an-smb-erp-system-with-ai-agents",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Vibe coding an SMB ERP system with AI agents",
+      "summary": "A developer documented building a live SMB ERP platform using 138 prompts, 7.5 hours of AI compute, and minimal cost, replacing traditional enterprise software configuration with direct natural language generation.",
+      "why": "Highlights how rapidly full-stack business tools can be prototyped using conversational agent workflows.",
+      "forTeam": "Test generating a functional internal dashboard backend using an agentic coding workflow.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "geonolis.medium.com",
+          "url": "https://geonolis.medium.com/erp-software-from-business-software-vendors-to-vibe-coding-8c13fb3e2b0c?source=rss------vibe_coding-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: vibe coding: Your AI-Built App Works. Now Who Looks After It?",
+          "url": "https://medium.com/@luciano.barbosa19/your-ai-built-app-works-now-who-looks-after-it-9b6e900e8638?source=rss------vibe_coding-5"
+        },
+        {
+          "name": "Medium: vibe coding: Dinosaurs vs AI-Native ERPs: What Happens When You Build Artificial…",
+          "url": "https://geonolis.medium.com/dinosaurs-vs-c21bbaa36553?source=rss------vibe_coding-5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-nuko",
+      "name": "Nuko",
+      "kind": "ai",
+      "team": "design",
+      "rating": 8,
+      "text": "Browser-based motion design tool optimized for AI workflows and rapid interaction prototyping.",
+      "for": "UI/UX designers creating animated product transitions.",
+      "url": "https://www.producthunt.com/products/nuko"
+    },
+    {
+      "id": "tool-gflow-for-ai-agents",
+      "name": "GFlow for AI Agents",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 7,
+      "text": "Open-source Windows studio enabling MCP and REST agents to generate images and videos.",
+      "for": "Developers building automated multimedia generation pipelines.",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "id": "tool-after-effects-mcp-server",
+      "name": "After Effects MCP Server",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Model Context Protocol server enabling AI assistants to control compositions and properties in Adobe After Effects.",
+      "for": "Motion designers automating repetitive video production tasks.",
+      "url": "https://github.com/DaxPerera/after-effects-mcp"
+    },
+    {
+      "id": "tool-magic-scraper",
+      "name": "Magic Scraper",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "Local Python web scraper designed for terminals and AI assistants to extract clean JSON and CSV data.",
+      "for": "Developers and researchers gathering structured data for client projects.",
+      "url": "https://github.com/Abomination81/magic-scraper"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "number": 36,
+  "date": "2026-12-31",
+  "headline": "Design vocabulary for AI agents and open generative UI standards",
+  "dontMiss": [
+    "Run 'npx impeccable install' in a project root to add automated UI visual critique rules to your coding agent.",
+    "Refactor core color swatches in an active Figma component library into semantic variables.",
+    "Audit CSS shadow elevation rules on dropdown and modal components to fix unnatural overlapping shadow artifacts."
+  ],
+  "brief": [
+    {
+      "story": "impeccable-provides-design-vocabulary-tools-for-ai-coding-ag",
+      "title": "Impeccable brings design critique tools to AI coding agents.",
+      "text": "The open-source CLI tool installs visual auditing, slop removal, and critique features directly into agent project roots."
+    },
+    {
+      "story": "openui-standardizes-generative-ui-across-front-end-framework",
+      "title": "OpenUI standardizes generative component streaming across UI frameworks.",
+      "text": "The framework-agnostic language provides native runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose."
+    },
+    {
+      "story": "css-technique-creates-realistic-shadows-on-overlapping-eleme",
+      "title": "CSS shadow layering technique eliminates artifacts on overlapping UI elements.",
+      "text": "A technical guide details how to calculate multi-layered elevation shadows in standard CSS."
+    },
+    {
+      "story": "addy-osmani-releases-production-engineering-skills-for-ai-ag",
+      "title": "Addy Osmani open-sources production engineering skills for AI agents.",
+      "text": "The repository packages senior engineering workflows and quality gates across the full software lifecycle."
+    },
+    {
+      "story": "figma-variables-guide-breaks-down-setup-for-practical-workfl",
+      "title": "Practical Figma variables guide simplifies design system migration.",
+      "text": "The walkthrough shows designers how to replace static color styles with dynamic variable structures."
+    }
+  ],
+  "stories": [
+    {
+      "id": "css-technique-creates-realistic-shadows-on-overlapping-eleme",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "CSS technique creates realistic shadows on overlapping elements",
+      "summary": "Standard single box-shadow rules produce unnatural visual artifacts when elevated UI elements overlap. A detailed technical guide demonstrates how to calculate and layer dynamic CSS shadows to accurately reflect multi-element elevation depth.",
+      "why": "Elevates front-end UI visual quality for complex dashboard interfaces and layered component libraries.",
+      "forTeam": "Update shared CSS utility classes to use multi-layered shadow definitions on popovers, dropdowns, and modal overlays.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on blog.master.dev",
+          "url": "https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/"
+        }
+      ]
+    },
+    {
+      "id": "openui-standardizes-generative-ui-across-front-end-framework",
+      "section": "development",
+      "team": "both",
+      "featured": true,
+      "title": "OpenUI standardizes generative UI across front-end frameworks",
+      "summary": "OpenUI presents an open, framework-agnostic standard for streaming generative user interfaces. It provides native runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose through a unified streaming language.",
+      "why": "Enables multi-platform applications to render dynamic, AI-generated components natively without framework lock-in.",
+      "forTeam": "Test rendering dynamic UI payloads using OpenUI components in React and cross-platform app builds.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/thesysdev/openui"
+        }
+      ]
+    },
+    {
+      "id": "impeccable-provides-design-vocabulary-tools-for-ai-coding-ag",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Impeccable provides design vocabulary tools for AI coding agents",
+      "summary": "Impeccable is an open-source tool that injects design polish and critique capabilities into AI coding agents. Executing npx impeccable install adds automated visual critique, slop removal, and UI auditing directly into local agent workflows.",
+      "why": "Helps developers ensure AI-generated user interfaces adhere to high aesthetic standards and design system consistency.",
+      "forTeam": "Run impeccable audits on agent-generated front-end components to flag visual inconsistencies before code review.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/pbakaus/impeccable"
+        }
+      ]
+    },
+    {
+      "id": "analyst-warns-of-growing-backlash-against-speculative-ai-pro",
+      "section": "industry",
+      "team": "both",
+      "featured": false,
+      "title": "Analyst warns of growing backlash against speculative AI promises",
+      "summary": "A write-up by Nate Silver argues that major AI laboratories are promising future capabilities that few users outside tech circles actually want. The commentary predicts a substantial public backlash by 2027 as corporate product roadmaps diverge from user desires.",
+      "why": "Helps agency teams set realistic expectations with clients when evaluating AI features versus core product usability.",
+      "forTeam": "Focus client product discussions on concrete software capabilities available today rather than speculative multi-year AI roadmaps.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261230/p31#a261230p31"
+        }
+      ]
+    },
+    {
+      "id": "figma-variables-guide-breaks-down-setup-for-practical-workfl",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Figma variables guide breaks down setup for practical workflows",
+      "summary": "A practical guide strips away the hype surrounding Figma variables and walks designers through concrete setup steps. It focuses on replacing static color styles with dynamic variable structures for scalable design system architectures.",
+      "why": "Improves design system maintainability and reduces duplicate work across dark mode and multi-brand client projects.",
+      "forTeam": "Refactor core color palettes in active Figma libraries into semantic variables with multi-mode support.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/the-designlore/figma-variables-explained-for-designers-who-keep-putting-them-off-1dd444fe3d79?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "seven-checklist-items-before-handoff-from-figma-to-webflow",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Seven checklist items before handoff from Figma to Webflow",
+      "summary": "Design files that look finished on screen often cause multi-day delays during Webflow builds due to unorganized layers and misconfigured auto-layouts. A seven-point checklist highlights critical file cleanup steps required prior to developer handoff.",
+      "why": "Saves design and development time during site builds by catching structural issues before implementation starts.",
+      "forTeam": "Audit all auto-layout constraints and layer naming conventions against the checklist before passing Figma frames to front-end developers.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@recycling-media/how-long-does-figma-to-webflow-conversion-really-take-208ea2732778?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "layout-and-content-strategies-for-functional-faq-pages",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Layout and content strategies for functional FAQ pages",
+      "summary": "Best practices for planning, writing, and laying out FAQ sections focus on reducing repetitive support requests while building user trust. Strategic content structuring and scannable visual layout ensure visitors find critical information quickly.",
+      "why": "Enhances user experience across SaaS and FinTech client platforms by resolving friction points directly on key conversion pages.",
+      "forTeam": "Review client FAQ wireframes to ensure questions are grouped logically with high-contrast, scannable typography.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@mehmetkirlangic/faq-page-design-best-practices-for-faqs-that-actually-answer-questions-6fa6464ed89c?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "interactive-3d-visuals-reduce-ecommerce-product-return-rates",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Interactive 3D visuals reduce ecommerce product return rates",
+      "summary": "E-commerce product returns frequently stem from mismatches between static images and physical reality. Implementing interactive 3D and augmented reality models allows users to inspect scale and materials accurately prior to purchase.",
+      "why": "Provides FMCG and retail clients with a clear UX strategy to directly reduce operational return costs.",
+      "forTeam": "Propose 3D web viewers for hero product pages during upcoming client design pitches.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/how-3d-product-visuals-can-cut-returns-before-they-happen-309a95825c6c?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "unfound-studio-redefines-oral-care-packaging-for-thredy",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Unfound Studio redefines oral-care packaging for Thredy",
+      "summary": "Unfound Studio created a matchbox-style container with bright pink accents for dental floss brand Thredy. The tactile design aims to move flossers out of hidden cabinets and onto open counters to encourage daily usage habits.",
+      "why": "Demonstrates how innovative physical packaging mechanics can drive daily user habit formation.",
+      "forTeam": "Explore unboxing interactions and structural packaging forms when designing physical brand touchpoints.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/thredy-tactile-oral-care-packaging-design-unfound/"
+        }
+      ]
+    },
+    {
+      "id": "superior-type-introduces-brutalist-grotesque-typeface-heaven",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Superior Type introduces brutalist grotesque typeface Heaven",
+      "summary": "Type designer Petr Kucera released Heaven, a brutalist grotesque font built on oversized rounded geometry. The display typeface spans four distinct font families and includes a continuous variable axis.",
+      "why": "Gives branding teams a distinct, highly expressive typographic option for bold brand identity projects.",
+      "forTeam": "Test the variable axis of Heaven on key visual concepts for edgy branding or event design briefs.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-superior-types-brutalist-grotesque-heaven/"
+        }
+      ]
+    },
+    {
+      "id": "mother-design-refreshes-usdc-brand-identity-with-financial-m",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Mother Design refreshes USDC brand identity with financial motifs",
+      "summary": "Mother Design rebuilt the visual identity for Circle's USDC stablecoin around intricate guilloche patterns, Baskervville serif typography, and subtle color tones drawn from physical US dollar bills.",
+      "why": "Illustrates how modern FinTech branding can merge traditional financial trust cues with digital currency design.",
+      "forTeam": "Reference traditional security engraving techniques and classical typography when creating premium FinTech brand assets.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/how-mother-design-reimagined-usdc-brand-identity/"
+        }
+      ]
+    },
+    {
+      "id": "democorder-format-enables-reproducible-web-demo-recordings",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Democorder format enables reproducible web demo recordings",
+      "summary": "The Democorder introduces an open script format and web-based studio app for creating reproducible web demo videos. Developers can script UI interactions programmatically to produce consistent product walkthroughs directly in the browser.",
+      "why": "Simplifies creating pixel-perfect product walkthroughs and feature teasers without manual screen recording software.",
+      "forTeam": "Integrate Democorder scripts into staging workflows to automate video asset generation for client sign-offs.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "bram.us",
+          "url": "https://www.bram.us/2026/12/30/the-democorder/"
+        }
+      ]
+    },
+    {
+      "id": "remotion-framework-renders-programmatic-video-using-react",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Remotion framework renders programmatic video using React",
+      "summary": "Remotion allows developers to build and animate videos programmatically using standard React components, CSS, and web technology. It supports interactive editing, design system animation libraries, and headless server-side batch rendering.",
+      "why": "Allows teams to leverage existing web engineering skills to generate dynamic video motion graphics at scale.",
+      "forTeam": "Build a prototype animated motion graphic component in React using Remotion for dynamic video exports.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/remotion-dev/remotion"
+        }
+      ]
+    },
+    {
+      "id": "matter-js-brings-2d-rigid-body-physics-to-web-applications",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Matter.js brings 2D rigid body physics to web applications",
+      "summary": "Matter.js is a client-side JavaScript 2D physics engine designed for web applications. It supports rigid body collisions, compound shapes, SVG path decomposition, and real-time canvas rendering.",
+      "why": "Provides developers with an open-source solution for building rich, interactive web animations and gamified landing pages.",
+      "forTeam": "Implement interactive physical element interactions on web promotional pages using Matter.js canvas scenes.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/liabru/matter-js"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Codrops: New on the Creative Web: Blender to the Web, a Motion-First Astro…",
+          "url": "https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/"
+        }
+      ]
+    },
+    {
+      "id": "addy-osmani-releases-production-engineering-skills-for-ai-ag",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Addy Osmani releases production engineering skills for AI agents",
+      "summary": "Addy Osmani open-sourced a collection of production-grade engineering skills for AI coding agents. The skills package workflows, quality gates, and architectural best practices across define, plan, build, verify, review, and ship phases.",
+      "why": "Enforces senior engineering standards and prevents regression issues when delegating code creation to autonomous agents.",
+      "forTeam": "Add the agent skills package to local Claude Code or Cursor project configurations to enforce strict build verification steps.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "matt-pocock-shares-daily-engineering-agent-skills-directory",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Matt Pocock shares daily engineering agent skills directory",
+      "summary": "TypeScript instructor Matt Pocock published his personal repository of AI agent skills refined for real-world software engineering. The skills prioritize direct control and bug prevention over fully automated process ownership.",
+      "why": "Gives front-end engineers proven prompt templates and workflow constraints to improve AI code output quality.",
+      "forTeam": "Review the skills repository and copy relevant code generation guidelines into workspace settings.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
+    },
+    {
+      "id": "minimax-code-launches-agentic-coding-harness-and-runtime",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "MiniMax Code launches agentic coding harness and runtime",
+      "summary": "MiniMax released MiniMax Code, an open-source agentic coding harness equipped with a terminal TUI, headless CLI, and SDKs in TypeScript and Python. It features the Bunny multi-workline coordinator to manage parallel task execution under token constraints.",
+      "why": "Provides developers with lightweight tools to coordinate multi-step coding workflows efficiently across projects.",
+      "forTeam": "Install the MCode CLI tool to evaluate multi-task parallel code refactoring on internal web app modules.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/MiniMax-AI/minimax-code"
+        }
+      ]
+    },
+    {
+      "id": "hyperclova-x-omni-multimodal-agent-achieves-high-benchmark-s",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "HyperCLOVA X OMNI multimodal agent achieves high benchmark score",
+      "summary": "Researchers detailed HyperCLOVA X OMNI, a multimodal agent model built for real-world web interactions using text, images, video, and audio inputs. On the K-OnlineWebArena benchmark of 692 live tasks, it achieved an 88.3% task completion rate.",
+      "why": "Highlights advancing capabilities in computer-use vision models for automating multi-step web application testing.",
+      "forTeam": "Evaluate multimodal agent vision capabilities for automated end-to-end user experience testing on web portals.",
+      "published": "2026-12-29",
+      "buzz": "32 upvotes on Hugging Face Papers",
+      "sources": [
+        {
+          "name": "huggingface.co",
+          "url": "https://huggingface.co/papers/2612.43893"
+        }
+      ]
+    },
+    {
+      "id": "after-effects-mcp-server-enables-ai-remote-control-of-motion",
+      "section": "tools",
+      "team": "design",
+      "featured": false,
+      "title": "After Effects MCP server enables AI remote control of motion graphics",
+      "summary": "An open-source Model Context Protocol server for Adobe After Effects allows AI assistants to manipulate compositions, text layers, vector shapes, and keyframe properties remotely using ExtendScript automation.",
+      "why": "Connects generative AI agent workflows directly to industry-standard desktop motion graphics tools.",
+      "forTeam": "Connect Claude or Cursor to After Effects via MCP to automate repetitive layer batching and text updates.",
+      "published": "2026-12-31",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DaxPerera/after-effects-mcp"
+        }
+      ]
+    },
+    {
+      "id": "thirty-trending-fonts-cleared-for-commercial-use-published-f",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Thirty trending fonts cleared for commercial use published for 2027",
+      "summary": "A curated list identifies 30 trending open-source fonts selected based on Google Fonts request volume and usage across 2,190 design gallery sites. Every font is licensed under the SIL Open Font License for unrestricted commercial client use.",
+      "why": "Expands agency typographic options with royalty-free options verified for production client projects.",
+      "forTeam": "Download the specimen collection and add recommended open-source display fonts to active design tool kits.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/30-free-trendy-fonts-for-2027-every-one-cleared-for-commercial-use-7708dbc1dfbc?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "creative-studios-publish-interactive-web-mini-games-and-holi",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Creative studios publish interactive web mini-games and holiday toys",
+      "summary": "Design studios released interactive browser experiences including Daiki Fujita's first-person keepy-uppy game built in WebGL. Other featured projects highlight physical packaging concepts and custom slider-driven 3D charms.",
+      "why": "Provides creative visual inspiration for playful micro-interactions and high-performance browser graphics.",
+      "forTeam": "Study the WebGL rendering techniques and physical interaction physics used in the featured keepy-uppy browser game.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/weekly-designers-update-573-9d5805f060f9?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "defining-craft-and-sensibility-in-the-era-of-automated-ui-ge",
+      "section": "trends",
+      "team": "design",
+      "featured": false,
+      "title": "Defining craft and sensibility in the era of automated UI generation",
+      "summary": "An industry essay explores how the definition of design craft shifts as AI agents take over interface layout generation. It argues that core designer value now rests in sensibility—noticing subtle interaction friction and articulating precise visual corrections.",
+      "why": "Helps designers reframe their role from manual interface assembly to critical visual judgment and direction.",
+      "forTeam": "Focus design reviews on subtle micro-interactions, pacing, and visual hierarchy rather than basic grid layout setup.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/what-is-craft-in-design-when-ai-builds-the-screen-62af16f6c749?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "building-a-scalable-design-system-with-ai-from-initial-color",
+      "section": "learning",
+      "team": "design",
+      "featured": false,
+      "title": "Building a scalable design system with AI from initial color swatches",
+      "summary": "A practical case study outlines how a designer built a full web design system starting from two HEX color codes, a rough logo, and basic guidelines. Using AI tools, the author expanded core tokens into complete UI component specifications over eight weeks.",
+      "why": "Offers a step-by-step roadmap for rapidly bootstrapping comprehensive design systems for early-stage startup clients.",
+      "forTeam": "Use AI token generation prompts to accelerate baseline color palette and spacing scale expansion for new client projects.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@joy9887/from-two-colour-codes-to-a-design-system-how-i-built-it-with-ai-65748239d6b1?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "kaban-open-source-browser-highlights-custom-desktop-webkit-o",
+      "section": "opportunities",
+      "team": "dev",
+      "featured": false,
+      "title": "Kaban open-source browser highlights custom desktop WebKit opportunities",
+      "summary": "Kaban is an open-source macOS desktop browser built natively using Swift and WebKit. It integrates isolated profiles alongside document management, tables, notes, and email directly inside a single native interface.",
+      "why": "Shows growing demand for specialized, profile-aware client tools and custom web runtimes for productivity apps.",
+      "forTeam": "Explore native Swift and WebKit wrapper architecture when building multi-account client desktop portals.",
+      "published": "2026-12-30",
+      "buzz": "737 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/AffPapa/Kaban"
+        }
+      ]
+    },
+    {
+      "id": "connect-figma-mcp-with-claude-code-to-generate-live-react-pr",
+      "section": "experiment",
+      "team": "both",
+      "featured": false,
+      "title": "Connect Figma MCP with Claude Code to generate live React prototypes",
+      "summary": "By connecting Figma's Model Context Protocol server with Claude Code, team members can extract design tokens, layout trees, and component definitions directly into live React prototype code without manual slicing.",
+      "why": "Demonstrates an immediate, practical workflow to eliminate manual front-end code translation from design specs.",
+      "forTeam": "Set up the Figma MCP plugin on a sample UI component and prompt Claude Code to output a matching React component in under 30 minutes.",
+      "published": "2026-12-30",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@snaptolive/figma-mcp-claude-code-how-designers-ship-live-react-prototypes-without-writing-code-45a70c3ad023?source=rss------figma-5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-impeccable",
+      "name": "Impeccable",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "A design vocabulary tool for AI coding agents that adds visual critique, audit, and slop removal directly to project roots via CLI.",
+      "for": "Designers and developers reviewing agent-generated UI components.",
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "id": "tool-after-effects-mcp-server",
+      "name": "After Effects MCP Server",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "An MCP server for Adobe After Effects that allows AI assistants to manipulate compositions, text, shapes, and properties remotely via ExtendScript.",
+      "for": "Motion designers automating repetitive visual layer work.",
+      "url": "https://github.com/DaxPerera/after-effects-mcp"
+    },
+    {
+      "id": "tool-openui",
+      "name": "OpenUI",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "An open, framework-agnostic generative UI engine that streams interactive UI payloads across React, Vue, Svelte, SwiftUI, and Jetpack Compose.",
+      "for": "Front-end and mobile developers building AI-driven generative UI flows.",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "id": "tool-render-anything-engine-raea",
+      "name": "Render Anything Engine (raea)",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A local TypeScript engine using Solid and Three.js that enables AI agents to generate and render videos, ads, motion graphics, and games on GPU.",
+      "for": "Developers and designers creating automated web motion graphics.",
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "id": "tool-codex-host",
+      "name": "Codex-host",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A desktop GUI for multi-agent coding that manages cross-harness delegation and multi-agent collaboration across Claude Code, Codex, and Cursor.",
+      "for": "Developers running multiple AI coding agents in parallel.",
+      "url": "https://github.com/BytePioneer-AI/codex-host"
+    }
+  ]
+}

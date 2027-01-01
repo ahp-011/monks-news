@@ -1,0 +1,640 @@
+{
+  "number": 37,
+  "date": "2027-01-01",
+  "headline": "SpaceX SI debuts Grok 5 alongside River AI's 2.66T open-weight model",
+  "dontMiss": [
+    "Test unslop or Ponytail skills in Claude Code to eliminate boilerplate and clean up generated interfaces.",
+    "Review Auto Layout setups to handle dynamic content edge cases rather than using them purely as static spacers.",
+    "Integrate Motion into React or Vue components for lightweight interaction states without bulky dependencies."
+  ],
+  "brief": [
+    {
+      "story": "grok-5-and-river-1-base-release-at-the-close-of-2026",
+      "title": "SpaceX SI announced Grok 5 on engineering benchmarks.",
+      "text": "The release claims Grok 5 exceeds public frontier models on internal SpaceX and Tesla engineering tasks."
+    },
+    {
+      "story": "bleed-merges-ui-layout-live-shaders-and-code-into-an-open-br",
+      "title": "Bleed launched an in-browser local canvas for layout, live shaders, and code.",
+      "text": "The editor provides shared canvas capabilities for human designers and autonomous agents without an account requirement."
+    },
+    {
+      "story": "react-bits-introduces-220-animated-components-for-next-js-bu",
+      "title": "React Bits published over 220 animated components for React and Next.js.",
+      "text": "The open-source library supplies interactive UI elements and backgrounds tailored for both human developers and agents."
+    },
+    {
+      "story": "openai-disables-codex-feature-following-unintended-code-tele",
+      "title": "OpenAI addressed an uncommitted code upload bug in Codex.",
+      "text": "A bug originating in June sent local changes to servers despite analytics toggles being off, leading OpenAI to disable the feature."
+    },
+    {
+      "story": "unslop-removes-generic-ai-patterns-from-generated-interfaces",
+      "title": "Unslop removes generic AI patterns from generated interfaces.",
+      "text": "Created by Damir Sokolovsky, unslop is an agent skill for Claude Code, Codex, and Google Antigravity designed to turn generic, AI-styled interfaces into…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "grok-5-and-river-1-base-release-at-the-close-of-2026",
+      "section": "industry",
+      "team": "both",
+      "featured": true,
+      "title": "Grok 5 and River-1-Base release at the close of 2026",
+      "summary": "SpaceX Super Intelligence unveiled Grok 5, stating it surpasses existing models on SpaceX and Tesla engineering benchmarks. Simultaneously, Artificial Analysis placed Grok 5 fourth on its Intelligence Index, 25 points over Grok 4.7. River AI, founded by xAI co-founder Igor Babuschkin, introduced River-1-Base, an open-weight 2.66T-parameter model with 52.8B active parameters and a 1M-token context window.",
+      "why": "Frontier intelligence jumps and large open-weight releases directly affect which base models the team targets for agency RAG and automation pipelines.",
+      "forTeam": "Evaluate River-1-Base and Grok 5 APIs against existing client benchmarks for complex coding and agent reasoning workflows.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Techmeme: Artificial Analysis says Grok 5 ranks fourth on its Intelligence…",
+          "url": "https://www.techmeme.com/261231/p22#a261231p22"
+        },
+        {
+          "name": "Techmeme: xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an…",
+          "url": "https://www.techmeme.com/261231/p14#a261231p14"
+        }
+      ]
+    },
+    {
+      "id": "bleed-merges-ui-layout-live-shaders-and-code-into-an-open-br",
+      "section": "tools",
+      "team": "both",
+      "featured": true,
+      "title": "Bleed merges UI layout, live shaders, and code into an open browser canvas",
+      "summary": "Bleed is a free, local-first browser design tool requiring no account creation. It unifies layout design, photo editing, live shaders, and code on a single canvas built to be operated by both people and AI agents via MCP.",
+      "why": "Having design tooling directly exposed to agents enables automated component tweaking and shader prototyping without manual export steps.",
+      "forTeam": "Test Bleed in a browser tab to evaluate whether its unified canvas and agent connectivity improve rapid asset preparation.",
+      "published": "2027-01-01",
+      "buzz": "980 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/anomalyco/bleed"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Read the full story on GitHub",
+          "url": "https://github.com/anomalyco/bleed"
+        }
+      ]
+    },
+    {
+      "id": "react-bits-introduces-220-animated-components-for-next-js-bu",
+      "section": "development",
+      "team": "dev",
+      "featured": true,
+      "title": "React Bits introduces 220+ animated components for Next.js builds",
+      "summary": "React Bits released an open-source library of over 220 animated, interactive components and backgrounds for React and Next.js. The elements are built for direct implementation or agent-assisted injection using MCP tooling.",
+      "why": "Client web builds regularly need expressive animations and backgrounds that can be dropped into Next.js projects without building custom physics from scratch.",
+      "forTeam": "Browse the component catalogue and test dropping animated cards into your current React web application.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DavidHDev/react-bits"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: motiondivision/motion",
+          "url": "https://github.com/motiondivision/motion"
+        }
+      ]
+    },
+    {
+      "id": "unslop-removes-generic-ai-patterns-from-generated-interfaces",
+      "section": "design-ux",
+      "team": "both",
+      "featured": false,
+      "title": "Unslop removes generic AI patterns from generated interfaces",
+      "summary": "Created by Damir Sokolovsky, unslop is an agent skill for Claude Code, Codex, and Google Antigravity designed to turn generic, AI-styled interfaces into intentional designs. It detects repetitive AI habits like generic purple gradients, harsh glows, and templated structures, then replaces them with tailored UI patterns.",
+      "why": "Prototypes generated via LLM coding agents often suffer from visual homogeneity that requires tedious manual cleanup.",
+      "forTeam": "Install unslop into your agent environment to automatically clean up client-facing front-end mockups.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/heydamir/unslop"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: farrashaykar/not-just-x: Anti-slop and humanizer skill for every…",
+          "url": "https://github.com/farrashaykar/not-just-x"
+        }
+      ]
+    },
+    {
+      "id": "auto-layout-requires-treating-frames-as-behavioral-systems",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Auto Layout requires treating frames as behavioral systems",
+      "summary": "Designers frequently use Figma's Auto Layout solely as an alignment ruler rather than a responsive layout engine. The tool's primary purpose is defining how components behave dynamically when textual content expands, contracts, or adapts across screen viewports.",
+      "why": "Static component frames cause visual breakage during development handoff when live localized text or varying API responses populate UI containers.",
+      "forTeam": "Audit design system card components in Figma and set explicit horizontal and vertical resizing constraints against long dynamic strings.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/the-designlore/auto-layout-is-a-behavior-tool-stop-using-it-like-a-ruler-b3f99cd458eb?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "system-wide-undo-patterns-are-required-for-agentic-workflows",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "System-wide undo patterns are required for agentic workflows",
+      "summary": "Automated AI agents operating across CRMs, billing systems, and email tools frequently complete complex cross-service actions in under a minute without partial recovery mechanisms. When an automated refund or ticket state fails, standard single-surface undo actions cannot revert distributed state changes.",
+      "why": "Designing agent-driven SaaS tools requires handling cross-platform error states rather than relying on conventional client-side undo buttons.",
+      "forTeam": "Map out multi-system rollback confirmations in dashboard flows where autonomous actions mutate external platforms.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-undo-button-ends-where-the-workflow-spreads-376bc1fc8698?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Your AI handoff makes users start over. That is the real failure",
+          "url": "https://medium.com/design-bootcamp/your-ai-handoff-makes-users-start-over-that-is-the-real-failure-f385d8c5bd79?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "ux-navigation-shifts-from-predefined-paths-to-intent-based-o",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "UX navigation shifts from predefined paths to intent-based outcomes",
+      "summary": "Interfaces are expanding from traditional structured trees into experiences where users specify intended outcomes rather than manual steps. Jakob Nielsen categorizes this shift as intent-based outcome specification, altering standard navigation and UI component roles.",
+      "why": "Understanding intent-driven design allows designers to create input paradigms that balance open text prompts with structured guardrails.",
+      "forTeam": "Sketch alternative dashboard views that let users type desired data outcomes alongside traditional table filters.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "UX Collective: Designing for intentionality in the post-interface era",
+          "url": "https://uxdesign.cc/designing-for-intentionality-in-the-post-interface-era-3d69110eed15?source=rss----138adf9c44c---4"
+        },
+        {
+          "name": "Bootcamp: Your next user might be an AI: 8 innovations designers should know…",
+          "url": "https://medium.com/design-bootcamp/your-next-user-might-be-an-ai-8-innovations-designers-should-know-in-2027-d8685bb13c26?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "analyzing-retention-mechanics-and-friction-in-consumer-engag",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Analyzing retention mechanics and friction in consumer engagement loops",
+      "summary": "A deep UX retrospective on Duolingo examines the balance between genuine learning outcomes and gamified engagement strategies like streak maintenance, gem economies, and guilt triggers. The breakdown highlights how aggressive retention mechanics can eventually overshadow the user's core intent.",
+      "why": "Consumer mobile apps built for EdTech and fitness clients often over-index on gamification, causing long-term churn.",
+      "forTeam": "Review onboarding and re-engagement loops in current mobile projects to ensure notification and reward mechanisms support user goals.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "uxdesign.cc",
+          "url": "https://uxdesign.cc/gems-games-and-guilt-my-year-of-duolingo-dbb677a000bb?source=rss----138adf9c44c---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Fake timers and broken checkouts: how brands lose customers without…",
+          "url": "https://medium.com/design-bootcamp/fake-timers-and-broken-checkouts-how-brands-lose-customers-without-noticing-a318abd30eac?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "koto-redesigns-workday-brand-identity-with-daylight-palettes",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Koto redesigns Workday brand identity with daylight palettes",
+      "summary": "Branding agency Koto refreshed Workday's corporate identity to soften its enterprise image for an AI-enabled workplace. The identity features a redrawn sunrise mark, daylight gradients, and playful office iconography across digital surfaces.",
+      "why": "Modern enterprise SaaS platforms increasingly shift toward approachable, human-centric visual languages away from stiff corporate palettes.",
+      "forTeam": "Examine Koto's icon system and gradient hierarchy when structuring branding and design tokens for enterprise SaaS clients.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/workday-human-centric-brand-identity-koto/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Abduzeedo: Principal’s Editorial Design Refresh for Magazine Ligne",
+          "url": "https://abduzeedo.com/principals-editorial-design-refresh-magazine-ligne/"
+        }
+      ]
+    },
+    {
+      "id": "alt-picaro-combines-geometric-structure-with-ghost-sign-typo",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "ALT Picaro combines geometric structure with ghost-sign typography",
+      "summary": "Designer Ellen Jonsson created ALT Picaro, a sans-serif typeface pairing geometric structures with vintage ghost-sign details and raised crossbars. The typeface provides broad multilingual utility with support for 219 languages.",
+      "why": "Distinctive display typography helps agency web and mobile builds establish personality while maintaining robust international character coverage.",
+      "forTeam": "Check ALT Picaro's glyph set for potential display headline use in upcoming web lifestyle and SaaS projects.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/typography-ellen-jonssons-rogue-sans-serif-alt-picaro/"
+        }
+      ]
+    },
+    {
+      "id": "porto-rocha-builds-archival-identity-for-tom-of-finland-foun",
+      "section": "branding",
+      "team": "design",
+      "featured": false,
+      "title": "Porto Rocha builds archival identity for Tom of Finland Foundation",
+      "summary": "Porto Rocha developed a comprehensive identity system drawing directly from Touko Laaksonen's archive logos. The branding utilizes a bold 1970s slab serif paired with physical textures of leather and metal.",
+      "why": "Grounding a brand in archival source material provides authentic visual anchors rather than following transient design fads.",
+      "forTeam": "Study the identity's typography pairings to see how heavy retro slab serifs can work cleanly in modern responsive layouts.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-tom-finland-foundation-identity-porto-rocha/"
+        }
+      ]
+    },
+    {
+      "id": "motion-provides-unified-declarative-animations-across-react-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Motion provides unified declarative animations across React and Vue",
+      "summary": "Motion, the modern animation library formerly known as Framer Motion, provides native packages for React, Vue, and vanilla JavaScript. It offers declarative animation primitives, studio tools, and agent-compatible syntax for production front ends.",
+      "why": "Standardizing interaction libraries across multiple agency front-end frameworks avoids maintaining disparate animation dependencies.",
+      "forTeam": "Use the updated Motion package to animate route transitions and micro-interactions on client React and Vue sites.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/motiondivision/motion"
+        }
+      ]
+    },
+    {
+      "id": "heygen-open-sources-hyperframes-programmatic-video-editor",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "HeyGen open-sources HyperFrames programmatic video editor",
+      "summary": "HeyGen launched HyperFrames, an open-source video editing engine where developers write HTML and render MP4 outputs. The framework is engineered for autonomous coding agents, Claude Code, and Codex, as well as the HyperFrames Studio application.",
+      "why": "Dynamic video generation from HTML templates lets developers build automated media pipelines directly inside SaaS portals.",
+      "forTeam": "Set up a test script using HyperFrames to programmatically render promotional video assets from standard HTML and CSS components.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/heygen-com/hyperframes"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        }
+      ]
+    },
+    {
+      "id": "render-anything-engine-creates-gpu-rendered-motion-graphics-",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Render Anything Engine creates GPU-rendered motion graphics in TypeScript",
+      "summary": "The Render Anything Engine (RAEA) allows developers and AI agents to create motion graphics, ads, 3D scenes, and interactive games using TypeScript, Solid, and Three.js. Rendering is processed locally on the developer's GPU across macOS, Linux, and Windows.",
+      "why": "Building 3D browser graphics and motion assets directly through TypeScript streamlines interactive agency web experiences.",
+      "forTeam": "Run the RAEA CLI locally to test rendering Three.js motion graphics without depending on proprietary cloud rendering farms.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/shinyobjectz/raea"
+        }
+      ]
+    },
+    {
+      "id": "pooya-parsa-introduces-unkernel-a-linux-kernel-in-webassembl",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Pooya Parsa introduces unkernel: a Linux kernel in WebAssembly",
+      "summary": "UnJS and Nitro creator Pooya Parsa released unkernel, which compiles a functional Linux kernel into WebAssembly. Unlike full machine emulators like v86, unkernel handles system calls directly to provide a smaller, faster runtime inside the browser or Node environments.",
+      "why": "Running lightweight sandboxed environments directly in the browser unlocks advanced client-side code execution for developer tooling.",
+      "forTeam": "Experiment with unkernel in a WebAssembly test harness to evaluate in-browser execution speeds for client sandbox features.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+        }
+      ]
+    },
+    {
+      "id": "pocketnt-executes-windows-binaries-natively-on-arm64-android",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "PocketNT executes Windows binaries natively on ARM64 Android",
+      "summary": "PocketNT is a user-mode NT kernel for Android written in C++ that runs Windows binaries directly without a virtual machine. It runs ARM64 programs natively and translates x64 and 32-bit x86 instructions using Windows' built-in translation mechanisms alongside Direct3D support.",
+      "why": "Compatibility layers that eliminate virtual machines point toward unified cross-platform runtimes on high-end mobile hardware.",
+      "forTeam": "Examine the PocketNT repository to inspect how user-mode translation layers manage Direct3D graphics pipelines on ARM devices.",
+      "published": "2027-01-01",
+      "buzz": "4.3k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/everettjf/PocketNT"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: WindySha/WinDroid: Run unmodified Windows 10 Mobile (ARM64) natively…",
+          "url": "https://github.com/WindySha/WinDroid"
+        }
+      ]
+    },
+    {
+      "id": "marked-markdown-parser-emphasizes-non-blocking-speed-and-com",
+      "section": "open-source",
+      "team": "dev",
+      "featured": false,
+      "title": "Marked markdown parser emphasizes non-blocking speed and compiler hooks",
+      "summary": "Marked remains an open-source, low-level compiler focused on parsing markdown quickly without caching or blocking the main thread. It supports major specifications, offers custom extension hooks, and runs across browser runtimes, servers, and command-line interfaces.",
+      "why": "Fast, lightweight markdown rendering is foundational when streaming LLM responses into chat interfaces and documentation viewers.",
+      "forTeam": "Verify whether existing streaming AI chat interfaces use non-blocking parsers like Marked to prevent UI thread stutter.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/markedjs/marked"
+        }
+      ]
+    },
+    {
+      "id": "cursor-opens-official-plugin-repository-and-specification",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Cursor opens official plugin repository and specification",
+      "summary": "Cursor released its official plugin specification alongside open-source plugins for developer frameworks, utilities, and SaaS services. Each plugin functions as a standalone root directory governed by a standard `.cursor-plugin/plugin.json` manifest.",
+      "why": "Standardizing agent extensions allows development teams to build company-specific tooling and scaffolding into Cursor workflows.",
+      "forTeam": "Review the `.cursor-plugin/plugin.json` schema to package the agency's internal front-end boilerplate as a private plugin.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/cursor/plugins"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ]
+    },
+    {
+      "id": "vercel-labs-releases-skills-cli-for-managing-cross-agent-ins",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Vercel Labs releases Skills CLI for managing cross-agent instructions",
+      "summary": "Vercel Labs introduced the `skills` CLI, accessible via `npx skills`, providing an open ecosystem for discovering and sharing agent instructions at skills.sh. The framework supports Claude Code, Codex, Cursor, and OpenCode, requiring Node.js 22.20 or newer.",
+      "why": "Centralizing instruction sets across diverse coding agents ensures consistent linting, framework rules, and design tokens across developers.",
+      "forTeam": "Run `npx skills` locally to inspect how shared prompts and coding guidelines can be version-controlled across project repositories.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/vercel-labs/skills"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "t3-code-delivers-open-source-mobile-and-desktop-agent-contro",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "T3 Code delivers open-source mobile and desktop agent control plane",
+      "summary": "Pingdotgg launched T3 Code, an open-source orchestration plane that connects to Claude Code and Codex running on local machines. Developers can initiate tasks from their desktop and monitor or approve agent actions remotely from web, iOS, and Android clients.",
+      "why": "Long-running agentic tasks require reliable oversight without forcing developers to stay tethered to terminal windows.",
+      "forTeam": "Install T3 Code on a development workstation to test approving background agent refactoring steps from mobile.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/pingdotgg/t3code"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: flyhero/antumi",
+          "url": "https://github.com/flyhero/antumi"
+        }
+      ]
+    },
+    {
+      "id": "ponytail-skill-reduces-redundant-code-generation-in-claude-c",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "Ponytail skill reduces redundant code generation in Claude Code",
+      "summary": "Ponytail v5 is an agent instruction skill designed to make coding agents write minimal, precise code. Internal benchmarks reported in the project show a 53% code reduction, 41% faster completion time, and 45% fewer tokens consumed, while increasing test coverage on critical logic from 68% to 98%.",
+      "why": "Unchecked AI coding agents frequently hallucinate sprawling wrapper functions that increase technical debt and inflate API costs.",
+      "forTeam": "Inject Ponytail into your Claude Code workspace to curb verbose code generation during component implementation.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills"
+        }
+      ]
+    },
+    {
+      "id": "opencli-converts-logged-in-chrome-sessions-into-deterministi",
+      "section": "tools",
+      "team": "dev",
+      "featured": false,
+      "title": "OpenCLI converts logged-in Chrome sessions into deterministic agent CLIs",
+      "summary": "OpenCLI provides over 170 built-in site adapters and browser primitives that transform web sessions into deterministic command-line tools for AI agents and developers. It supports MCP, Claude Code, and Cursor, allowing agents to navigate, fill forms, and automate tasks inside authenticated browsers.",
+      "why": "Many modern client platforms lack official REST APIs, requiring browser automation for QA and workflow integration.",
+      "forTeam": "Use OpenCLI to test automated form validation across authenticated client portals during QA staging.",
+      "published": "2027-01-01",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/jackwener/OpenCLI"
+        }
+      ]
+    },
+    {
+      "id": "openai-disables-codex-feature-following-unintended-code-tele",
+      "section": "social",
+      "team": "both",
+      "featured": false,
+      "title": "OpenAI disables Codex feature following unintended code telemetry report",
+      "summary": "OpenAI addressed disclosures showing that a bug dating back to June caused the Codex desktop application to transmit local uncommitted code and untracked files to servers even when model training and telemetry settings were turned off. OpenAI stated it has deactivated the affected functionality.",
+      "why": "Proprietary client codebases must be protected against accidental data transmission when using desktop AI helpers.",
+      "forTeam": "Verify that team members have updated the Codex app and adhere to agency privacy configurations on enterprise projects.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/261231/p16#a261231p16"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Techmeme: Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted…",
+          "url": "https://www.techmeme.com/261231/p15#a261231p15"
+        }
+      ]
+    },
+    {
+      "id": "software-ui-endures-as-conversational-chat-models-add-back-i",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Software UI endures as conversational chat models add back interfaces",
+      "summary": "An essay on interface trends examines how pure conversational prompts fail to replace structured software. The analysis points out that even AI-first platforms continue shipping complex graphical interfaces because visual manipulation remains essential for productive user interaction.",
+      "why": "Reassures product designers that intuitive visual ergonomics remain irreplaceable even as back-end intelligence becomes commoditized.",
+      "forTeam": "Read the essay to gather architectural arguments for clients pushing to replace standard dashboards with single chat inputs.",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/software-is-not-dying-the-competition-is-28d7e7d73678?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Muzli: I Paint Little Worlds, and It Changes How I Design Digital Ones",
+          "url": "https://medium.muz.li/i-paint-little-worlds-and-it-changes-how-i-design-digital-ones-bb6711e49b4a?source=rss----5969bf7021a3---4"
+        }
+      ]
+    },
+    {
+      "id": "connect-claude-code-to-gflow-for-programmatic-media-generati",
+      "section": "experiment",
+      "team": "dev",
+      "featured": false,
+      "title": "Connect Claude Code to GFlow for programmatic media generation",
+      "summary": "GFlow for AI Agents is an open-source Windows application that bridges Claude, ChatGPT, Cursor, or MCP agents to Google Flow accounts for generating image and video assets directly via API and desktop automation.",
+      "why": "Automating design asset generation from agent instructions speeds up mockup rendering and placeholder creation.",
+      "forTeam": "Set up GFlow with an MCP-enabled agent and run a prompt to automatically generate three promotional product backdrops.",
+      "published": "2026-12-29",
+      "buzz": "2.2k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/andrew-babo/gflow4ai"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub: DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic…",
+          "url": "https://github.com/DeadInternetStudios/wet-pixels"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-bleed",
+      "name": "Bleed",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 9,
+      "text": "An in-browser design canvas combining layout tools, photo manipulation, live shaders, and code with agent support.",
+      "for": "Designers and developers building interactive shaders and experimental layouts without heavy desktop tools.",
+      "url": "https://github.com/anomalyco/bleed"
+    },
+    {
+      "id": "tool-react-bits",
+      "name": "React Bits",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "A collection of 220+ animated, interactive components and backgrounds built for modern React and Next.js applications.",
+      "for": "Front-end developers looking to rapidly integrate micro-interactions and animated canvas elements.",
+      "url": "https://github.com/DavidHDev/react-bits"
+    },
+    {
+      "id": "tool-unslop",
+      "name": "unslop",
+      "kind": "open-source",
+      "team": "both",
+      "rating": 8,
+      "text": "An agent skill that refactors generic AI-generated interfaces by eliminating repetitive gradients and restoring design hierarchy.",
+      "for": "Developers and designers using Claude Code or Codex to scaffold functional UI without generic aesthetics.",
+      "url": "https://github.com/heydamir/unslop"
+    },
+    {
+      "id": "tool-ponytail",
+      "name": "Ponytail",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A Claude Code skill engineered to force agents to write concise, minimal code with higher test coverage on critical logic.",
+      "for": "Engineers wanting to cut token bloat and prevent redundant boilerplate in AI-generated code.",
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "id": "tool-opencli",
+      "name": "OpenCLI",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 8,
+      "text": "A utility converting authenticated web browser sessions into structured command-line interfaces for human and agent workflows.",
+      "for": "Full-stack developers needing to automate testing and scraping across complex web platforms without APIs.",
+      "url": "https://github.com/jackwener/OpenCLI"
+    }
+  ]
+}

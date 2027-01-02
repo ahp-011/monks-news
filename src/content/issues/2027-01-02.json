@@ -1,0 +1,596 @@
+{
+  "number": 38,
+  "date": "2027-01-02",
+  "headline": "Morning Brief: AI Coding Tools, Figma Workflows, and 2027 Web Standards",
+  "dontMiss": [
+    "Run an automated security and stability audit on your latest vibe-coded app codebase.",
+    "Review your form field architecture to ensure users retain control instead of automated AI fills.",
+    "Test your design system colors against code tokens to eliminate visual drift."
+  ],
+  "brief": [
+    {
+      "story": "arcee-ai-releases-open-weight-base-models",
+      "title": "Arcee AI releases open-weight base models.",
+      "text": "The company launched the 426B parameter Neo-Flash and 206B parameter Neo-Lite models."
+    },
+    {
+      "story": "anthropic-discloses-unintended-data-sharing-with-vendor",
+      "title": "Anthropic discloses data-sharing mistake.",
+      "text": "The company unintentionally sent Claude chat, project, and artifact titles to Sift from June 2024 to December 2026."
+    },
+    {
+      "story": "ai-agents-create-new-mathematical-concepts",
+      "title": "OpenAI agents tackle advanced math.",
+      "text": "Researchers used AI agents to create new ideas like tensor geometry and solve complex math problems."
+    },
+    {
+      "story": "auditing-ai-built-app-codebases-safely",
+      "title": "Auditing AI-built app codebases safely.",
+      "text": "Running full-codebase security and stability X-rays on applications built via generative coding tools helps catch potential vulnerabilities. Developers can…"
+    },
+    {
+      "story": "designing-recommendation-ui-that-users-own",
+      "title": "Designing recommendation UI that users own.",
+      "text": "Form fields have an implicit user contract where filled values should be explicitly acknowledged. Automated AI filling without clear user visibility can lead…"
+    }
+  ],
+  "stories": [
+    {
+      "id": "auditing-ai-built-app-codebases-safely",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": true,
+      "title": "Auditing AI-built app codebases safely",
+      "summary": "Running full-codebase security and stability X-rays on applications built via generative coding tools helps catch potential vulnerabilities. Developers can evaluate large code outputs without disrupting production environments.",
+      "why": "As agencies ship more AI-assisted prototypes, automated safety checks protect client applications from hidden instability.",
+      "forTeam": "Run an automated code review on your latest AI-assisted project today.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@jack_15413/your-ai-built-app-is-80-done-heres-how-to-audit-it-in-30-seconds-without-breaking-production-950bd3ee85b6?source=rss------vibe_coding-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "name": "Supabase: The attacks aren't slowing down. Five-minute security checks to do…",
+          "url": "https://supabase.com/blog/five-minute-security-checks"
+        }
+      ]
+    },
+    {
+      "id": "designing-recommendation-ui-that-users-own",
+      "section": "design-ux",
+      "team": "design",
+      "featured": true,
+      "title": "Designing recommendation UI that users own",
+      "summary": "Form fields have an implicit user contract where filled values should be explicitly acknowledged. Automated AI filling without clear user visibility can lead to broken intent and poor form completion UX.",
+      "why": "Preventing accidental AI overrides in data input fields maintains user trust across client SaaS and FinTech platforms.",
+      "forTeam": "Review your data input components to ensure users clearly approve auto-suggested values.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@johnsonzagazor06/dont-let-the-ai-fill-the-field-recommendation-ui-that-users-actually-own-6e78a721638d?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: What AI agents actually are (and how to design for them before your…",
+          "url": "https://medium.com/design-bootcamp/what-ai-agents-actually-are-and-how-to-design-for-them-before-your-next-project-asks-for-one-b599b47f2ac6?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "fixing-color-drift-between-design-and-code",
+      "section": "design-ux",
+      "team": "both",
+      "featured": true,
+      "title": "Fixing color drift between design and code",
+      "summary": "Design systems often experience discrepancies between Figma style libraries and production CSS tokens. Establishing automated synchronization prevents brand color drift across web and mobile builds.",
+      "why": "Keeping design tokens aligned between Figma and front-end code saves hours of manual QA for agency developers and UI designers.",
+      "forTeam": "Audit your primary color tokens against your repository stylesheet today.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/@team_91549/why-design-and-code-colours-drift-apart-and-the-fix-7e5836e567f3?source=rss------figma-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: Figma: The Hidden Complexity of Naming: Building a Context-Aware AI Design…",
+          "url": "https://medium.com/@nedazamani.design/the-hidden-complexity-of-naming-building-a-context-aware-ai-design-agent-4697ac996498?source=rss------figma-5"
+        }
+      ]
+    },
+    {
+      "id": "ordering-product-page-content-for-high-value-buyers",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Ordering product page content for high-value buyers",
+      "summary": "High-end product pages require a specific information hierarchy where pricing and core specifications follow a detailed auditing sequence. Buyers evaluating luxury goods scrutinize utility before cost.",
+      "why": "Understanding luxury buyer behavior improves conversion layouts for high-ticket e-commerce and portfolio projects.",
+      "forTeam": "Restructure your high-end product page wireframes to place pricing details deeper in the evaluation flow.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463?source=rss------ui_design-5"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: A Good UX Portfolio Does Not Need a Big Budget",
+          "url": "https://medium.com/design-bootcamp/how-to-create-an-attractive-portfolio-for-on-a-budget-a726bfe00d71?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "applying-behavioural-economics-to-ux-decisions",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Applying behavioural economics to UX decisions",
+      "summary": "Combining psychological insights with economic principles helps structure user choices and decision-making paths. Usability improvements often stem from reducing cognitive friction rather than adding visual elements.",
+      "why": "Applying behavioral insights helps design teams build higher-converting onboarding and checkout flows for clients.",
+      "forTeam": "Map out the decision friction points in your current onboarding flow.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/the-power-of-behavioural-economics-how-it-can-help-improve-decision-making-2226e4e59bdd?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: Neuro-Inclusive UX: The Trend That Should Outlast All the Others",
+          "url": "https://medium.com/design-bootcamp/neuro-inclusive-ux-the-trend-that-should-outlast-all-the-others-ad1287507750?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "reflections-on-design-leadership-and-management",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Reflections on Design Leadership and management",
+      "summary": "Managing creative teams across multiple organizational structures highlights the importance of adaptable leadership. Scaling design operations requires balancing individual mentorship with systemic delivery standards.",
+      "why": "Good leadership practices help studio leads scale design output and maintain team morale.",
+      "forTeam": "Schedule a 15-minute check-in with a junior designer on your team this week.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/20-bosses-later-what-i-learned-about-design-leadership-db8b6015046c?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Your Design Salary Has a Ceiling: 8 Income Streams UI/UX Designers…",
+          "url": "https://javascript.plainenglish.io/your-design-salary-has-a-ceiling-8-income-streams-ui-ux-designers-can-build-on-the-side-5627d62ef0bb?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "building-effective-ux-portfolios-without-high-budgets",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Building effective UX portfolios without high budgets",
+      "summary": "Clear case studies and focused project narratives outperform expensive custom websites with minimal substance. Designers can showcase problem-solving abilities effectively using standard free publishing tools.",
+      "why": "Prioritizing content clarity over flashy web templates helps designers present case studies more effectively.",
+      "forTeam": "Streamline your portfolio case studies to focus strictly on problem statements and measurable outcomes.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/how-to-create-an-attractive-portfolio-for-on-a-budget-a726bfe00d71?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Put the Price Fourth: The Order a Five-Figure Watch Buyer Reads a…",
+          "url": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "prioritizing-neuro-inclusive-ux-in-product-design",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Prioritizing neuro-inclusive UX in product design",
+      "summary": "Designing digital products for diverse cognitive processing styles moves beyond basic accessibility checklists. Inclusive patterns accommodate users whose cognitive workflows differ from standard averages.",
+      "why": "Neuro-inclusive design patterns ensure digital products remain usable and welcoming for all audience segments.",
+      "forTeam": "Check your typography contrast and layout density against basic neuro-inclusivity guidelines.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/neuro-inclusive-ux-the-trend-that-should-outlast-all-the-others-ad1287507750?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: The Power of Behavioural Economics: How it Can Help Improve…",
+          "url": "https://medium.com/design-bootcamp/the-power-of-behavioural-economics-how-it-can-help-improve-decision-making-2226e4e59bdd?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "optimizing-software-pricing-pages-for-ai-evaluation-agents",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Optimizing software pricing pages for AI evaluation agents",
+      "summary": "AI agents are increasingly used by buyers to evaluate and shortlist enterprise software based on structured pricing and feature limits. Making pricing tiers and trial rules easily parseable helps automated procurement bots assess products correctly.",
+      "why": "Structuring SaaS pricing tables for machine readability ensures client platforms pass automated procurement filters.",
+      "forTeam": "Ensure your SaaS pricing pages feature clean semantic markup and transparent limits.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/ai-is-picking-the-shortlist-before-you-get-to-demo-02b47ce6f86a?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Bootcamp: What AI agents actually are (and how to design for them before your…",
+          "url": "https://medium.com/design-bootcamp/what-ai-agents-actually-are-and-how-to-design-for-them-before-your-next-project-asks-for-one-b599b47f2ac6?source=rss----48e972f5c24e---4"
+        }
+      ]
+    },
+    {
+      "id": "designing-for-the-exit-in-local-software-utilities",
+      "section": "design-ux",
+      "team": "design",
+      "featured": false,
+      "title": "Designing for the exit In local software utilities",
+      "summary": "Maximizing user session duration is not always the ideal metric when efficient task completion is the primary product goal. Helping users accomplish tasks quickly and leave the app often indicates superior utility.",
+      "why": "Designing efficient exit flows improves perceived product quality for productivity and utility apps.",
+      "forTeam": "Evaluate whether your app's core utility helps users complete tasks without unnecessary friction.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/designing-for-the-exit-why-good-local-software-gets-out-of-the-way-c92347665131?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Put the Price Fourth: The Order a Five-Figure Watch Buyer Reads a…",
+          "url": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463?source=rss------ui_design-5"
+        }
+      ]
+    },
+    {
+      "id": "animating-navigational-notches-in-css-and-javascript",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Animating Navigational notches in CSS and JavaScript",
+      "summary": "Creating and animating custom layout shapes like carved navigation notches requires careful coordination of CSS properties and dynamic positioning. Developers can achieve smooth transitions for complex UI shapes using modern layout techniques.",
+      "why": "Advanced navigation animations elevate the polish of custom web builds and marketing sites.",
+      "forTeam": "Test a CSS clip-path transition for your next custom menu component.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "blog.master.dev",
+          "url": "https://blog.master.dev/animating-a-navigational-notch/"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: withastro/astro",
+          "url": "https://github.com/withastro/astro"
+        }
+      ]
+    },
+    {
+      "id": "building-content-driven-websites-with-astro",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Building content-driven websites with Astro",
+      "summary": "Modern web development frameworks focus on lightweight output and robust developer experiences for content-heavy sites. Utilizing optimized build tools reduces initial load times for client web applications.",
+      "why": "Fast-loading web frameworks improve SEO performance and user retention for content sites.",
+      "forTeam": "Review your current static site build pipeline for potential asset optimization.",
+      "published": "2027-01-02",
+      "buzz": "Trending on GitHub today",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/withastro/astro"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Frontend Masters: Animating a Navigational “Notch”",
+          "url": "https://blog.master.dev/animating-a-navigational-notch/"
+        }
+      ]
+    },
+    {
+      "id": "executing-rapid-security-checks-on-web-applications",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Executing rapid security checks on web applications",
+      "summary": "Routine five-minute security audits help catch common vulnerabilities before deployment cycles finalize. Regular preventative checks minimize exposure to automated web threats.",
+      "why": "Maintaining baseline security habits protects client SaaS applications from common attack vectors.",
+      "forTeam": "Run a quick dependency vulnerability scan on your active project repository.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com/blog/five-minute-security-checks"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        }
+      ]
+    },
+    {
+      "id": "open-source-video-editors-built-in-rust",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Open-source video editors built in Rust",
+      "summary": "Cross-platform video editing tools built using Rust provide efficient native performance across Windows and Android devices without watermarks. Utilizing low-level system languages enables high-performance media manipulation in desktop and mobile applications.",
+      "why": "Rust-based multimedia tooling offers high-performance options for desktop and mobile utility apps.",
+      "forTeam": "Explore Rust GUI crates for high-performance desktop utility projects.",
+      "published": "2027-01-01",
+      "buzz": "831 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/thumanggors/cancut"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: nexu-io/openmotion",
+          "url": "https://github.com/nexu-io/openmotion"
+        }
+      ]
+    },
+    {
+      "id": "rendering-interactive-digital-humans-with-webgpu",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Rendering interactive digital humans with WebGPU",
+      "summary": "Using TypeScript, WebGPU, and Web Audio allows developers to render interactive digital characters directly in the browser without static image files or 3D scans. Procedural physics simulation enables real-time manipulation of digital models.",
+      "why": "WebGPU capabilities unlock advanced browser-based graphics without relying on heavy external media assets.",
+      "forTeam": "Experiment with basic WebGPU shader code to test browser rendering performance.",
+      "published": "2026-12-28",
+      "buzz": "1.3k GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/EddizEge/nobody"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: bilawalsidhu/gods-eye-view",
+          "url": "https://github.com/bilawalsidhu/gods-eye-view"
+        }
+      ]
+    },
+    {
+      "id": "building-lightweight-web-browsers-in-assembly",
+      "section": "development",
+      "team": "dev",
+      "featured": false,
+      "title": "Building lightweight web browsers in assembly",
+      "summary": "Assembling minimal browser engines in pure x86-64 assembly demonstrates how low-overhead systems can handle complex web standards, TLS protocols, and media streaming. Ultra-lightweight binaries illustrate extreme optimization principles.",
+      "why": "Studying minimalist browser architectures deepens understanding of underlying web rendering pipelines.",
+      "forTeam": "Review your browser rendering assumptions when profiling heavy web applications.",
+      "published": "2026-12-29",
+      "buzz": "594 GitHub stars in its first week",
+      "sources": [
+        {
+          "name": "GitHub",
+          "url": "https://github.com/abedelez/assemblium"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "GitHub trending: cloudflare/kitesurf",
+          "url": "https://github.com/cloudflare/kitesurf"
+        }
+      ]
+    },
+    {
+      "id": "arcee-ai-releases-open-weight-base-models",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Arcee AI releases open-weight base models",
+      "summary": "Arcee AI released the 426B parameter Neo-Flash and 206B parameter Neo-Lite open-weight models, trained on massive token datasets to improve foundational performance. These models offer new options for teams building custom local AI pipelines.",
+      "why": "Open-weight foundational models give developers flexible options for local AI integrations and customized applications.",
+      "forTeam": "Review the benchmark specifications of the Neo-Flash model for your upcoming AI agent projects.",
+      "published": "2027-01-02",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/270101/p13#a270101p13"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Techmeme: Anthropic says it mistakenly shared Claude chat, project, and…",
+          "url": "https://www.techmeme.com/270101/p10#a270101p10"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-discloses-unintended-data-sharing-with-vendor",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Anthropic discloses unintended data sharing with vendor",
+      "summary": "Anthropic confirmed that chat, project, and artifact titles were unintentionally shared with a fraud prevention vendor over a multi-year period. The incident highlights the importance of rigorous data governance when integrating third-party services.",
+      "why": "Data privacy transparency is critical when handling sensitive client project files within AI environments.",
+      "forTeam": "Review your team's AI platform data-sharing settings and enterprise privacy policies.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/270101/p10#a270101p10"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "The Verge: Anthropic says it ‘unintentionally’ sent chat and location data to a…",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+        }
+      ]
+    },
+    {
+      "id": "practical-guide-to-designing-for-ai-agents",
+      "section": "ai-engineering",
+      "team": "both",
+      "featured": false,
+      "title": "Practical guide to designing for AI agents",
+      "summary": "Integrating AI agents into product workflows requires defining clear autonomy boundaries and designing reliable user trust mechanisms. Moving beyond basic chatbots involves structuring workflows where agents operate safely with human oversight.",
+      "why": "Understanding agent autonomy boundaries helps design teams build intuitive agentic interfaces for client products.",
+      "forTeam": "Define clear fallback states for any agentic workflow you are designing this week.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.com",
+          "url": "https://medium.com/design-bootcamp/what-ai-agents-actually-are-and-how-to-design-for-them-before-your-next-project-asks-for-one-b599b47f2ac6?source=rss----48e972f5c24e---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: vibe coding: Your AI-Built App Is 80% Done — Here’s How to Audit It in 30 Seconds…",
+          "url": "https://medium.com/@jack_15413/your-ai-built-app-is-80-done-heres-how-to-audit-it-in-30-seconds-without-breaking-production-950bd3ee85b6?source=rss------vibe_coding-5"
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-create-new-mathematical-concepts",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "AI agents create new mathematical concepts",
+      "summary": "Researchers successfully utilized AI agents to formulate novel concepts like tensor geometry to solve complex problems in computer science and mathematics. This demonstrates the capacity of advanced models to assist in deep theoretical research.",
+      "why": "Advanced reasoning models expand the boundaries of what developers can automate in complex technical workflows.",
+      "forTeam": "Test advanced reasoning prompts on complex logic problems in your current development sprint.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "techmeme.com",
+          "url": "https://www.techmeme.com/270101/p4#a270101p4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Hugging Face Papers: DreamOne: Video-Only Dreaming Enables Self-Improving Unified…",
+          "url": "https://huggingface.co/papers/2612.51192"
+        }
+      ]
+    },
+    {
+      "id": "self-improving-world-action-models-in-ai",
+      "section": "ai-engineering",
+      "team": "dev",
+      "featured": false,
+      "title": "Self-improving world-action models in AI",
+      "summary": "World-action models can improve robotic and agentic action predictions by imagining successful video futures of physical interactions. Self-improving simulation loops enhance generalization across unseen operational tasks.",
+      "why": "Simulated future-state prediction helps improve the reliability of autonomous agent workflows.",
+      "forTeam": "Incorporate multi-step simulation checks into your automated testing workflows.",
+      "published": "2026-12-31",
+      "buzz": "33 upvotes on Hugging Face Papers",
+      "sources": [
+        {
+          "name": "huggingface.co",
+          "url": "https://huggingface.co/papers/2612.51192"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Hugging Face Papers: It Takes Two: Learning from Replayed Robot Failures via Proactive…",
+          "url": "https://huggingface.co/papers/2612.51119"
+        }
+      ]
+    },
+    {
+      "id": "practical-guide-to-thirty-design-styles",
+      "section": "inspiration",
+      "team": "design",
+      "featured": false,
+      "title": "Practical guide to thirty design styles",
+      "summary": "Matching visual design languages to appropriate project contexts prevents aesthetic mismatch across brand identities. Choosing between brutalist, minimalist, or expressive styles requires aligning visual tone with audience expectations.",
+      "why": "Selecting the correct visual style ensures agency branding and UI concepts resonate with target audiences.",
+      "forTeam": "Audit your current project's visual style against its brand positioning goals.",
+      "published": "2027-01-01",
+      "sources": [
+        {
+          "name": "medium.muz.li",
+          "url": "https://medium.muz.li/stop-guessing-30-design-styles-and-when-to-use-them-7b5dbbe14d00?source=rss----5969bf7021a3---4"
+        }
+      ],
+      "deeper": [
+        {
+          "name": "Medium: UI design: Put the Price Fourth: The Order a Five-Figure Watch Buyer Reads a…",
+          "url": "https://medium.com/design-bootcamp/put-the-price-fourth-the-order-a-five-figure-watch-buyer-reads-a-product-page-in-7cafa0a65463?source=rss------ui_design-5"
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-9router",
+      "name": "9Router",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Unified local AI router and token saver that connects coding agents to multiple LLM providers with automatic fallback.",
+      "for": "Developers looking to optimize token usage and connect coding assistants to free or low-cost model providers.",
+      "url": "https://github.com/decolua/9router"
+    },
+    {
+      "id": "tool-taste-skill",
+      "name": "Taste Skill",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Coding agent skill that provides art direction, reference image selection, and automated browser validation for web builds.",
+      "for": "Designers and developers wanting AI-generated web interfaces to adhere to strict visual standards.",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "id": "tool-mineru",
+      "name": "MinerU",
+      "kind": "open-source",
+      "team": "dev",
+      "rating": 9,
+      "text": "Transforms complex documents and PDFs into clean LLM-ready markdown and structured JSON for agentic workflows.",
+      "for": "Developers building RAG pipelines and document processing systems for enterprise clients.",
+      "url": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "id": "tool-unslop-dashboard",
+      "name": "Unslop Dashboard",
+      "kind": "open-source",
+      "team": "design",
+      "rating": 8,
+      "text": "Claude skill that transforms raw vibe-coded dashboards into professionally designed user interfaces.",
+      "for": "UI designers tasked with cleaning up prototype dashboards generated by AI coding tools.",
+      "url": "https://github.com/yasirnoori/unslop-dashboard"
+    }
+  ]
+}
